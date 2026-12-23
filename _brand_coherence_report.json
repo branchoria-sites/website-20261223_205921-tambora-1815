@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Tambora 1815",
+ "brand_tokens_searched": [
+  "tambora",
+  "1815"
+ ],
+ "full_phrase_match_count": 7,
+ "generated_at": "2026-12-23T20:57:09",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...nd-the-year/' | relative_url }}\" title=\"tambora 1815\"> <div class=\"ct-node-thumb\">...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94.md: \"...e_url }}\" alt=\"overview image for mount tambora 1815 eruption and the year without a\" width=...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_index.md: \"## explore topics in mount tambora 1815 eruption and the year without a the fo...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md: \"...class=\"article-branch-link-short\">mount tambora 1815 eruption and the year without a</span><...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md: \"...low\" aria-label=\"[2] view source: mount tambora 1815: the largest eruption in recorded histo...\"; +2 more",
+ "page_sources_scanned": 7,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

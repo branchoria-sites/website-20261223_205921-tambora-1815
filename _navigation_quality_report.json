@@ -1,0 +1,694 @@
+{
+  "generated_at_utc": "2026-12-23T20:57:09.205289Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 6,
+    "visible_pages": 6,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 15,
+    "inline_internal_target_page_count": 5,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 6,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.5,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 25,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 6,
+    "visible_pages_with_related_report_panel": 5,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 83.33,
+    "average_related_report_links_per_visible_page": 4.17,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 67
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "title": "All Topics",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "title": "All Topics",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "title": "Aerosol Cooling",
+        "permalink": "/how-did-tamboras-haze-cool-the-whole/",
+        "inline_inbound_count": 5
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "title": "Tambora Eruption",
+        "permalink": "/what-happened-when-mount-tambora-blew/",
+        "inline_inbound_count": 5
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "title": "Hunger and Migration",
+        "permalink": "/hunger-and-migration/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "title": "Evidence and Models",
+        "permalink": "/evidence-and-models/",
+        "inline_inbound_count": 1
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "title": "All Topics",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "title": "Aerosol Cooling",
+        "permalink": "/how-did-tamboras-haze-cool-the-whole/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "title": "Tambora Eruption",
+        "permalink": "/what-happened-when-mount-tambora-blew/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "title": "Evidence and Models",
+        "permalink": "/evidence-and-models/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "title": "Hunger and Migration",
+        "permalink": "/hunger-and-migration/",
+        "related_panel_inbound_count": 4
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "child"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "child"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "child"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "child"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "child"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "parent"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "ancestor"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "parent"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "ancestor"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "parent"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "ancestor"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "parent"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "sibling"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "ancestor"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "parent"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "ancestor"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

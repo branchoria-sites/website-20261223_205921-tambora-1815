@@ -1,0 +1,136 @@
+{
+ "nodes": [
+  {
+   "id": "/mount-tambora-1815-eruption-and-the-year/",
+   "label": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+   "kind": "page",
+   "words": 2816
+  },
+  {
+   "id": "/how-did-tamboras-haze-cool-the-whole/",
+   "label": "How Did Tambora's Haze Cool the Whole Planet?",
+   "kind": "page",
+   "words": 1500
+  },
+  {
+   "id": "/what-happened-when-mount-tambora-blew/",
+   "label": "What Happened When Mount Tambora Blew Apart?",
+   "kind": "page",
+   "words": 1666
+  },
+  {
+   "id": "/evidence-and-models/",
+   "label": "How Do We Know Tambora Caused the Year Without a Summer?",
+   "kind": "page",
+   "words": 1657
+  },
+  {
+   "id": "/hunger-and-migration/",
+   "label": "Who Paid the Price for the Year Without a Summer?",
+   "kind": "page",
+   "words": 1541
+  }
+ ],
+ "edges": [
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "/evidence-and-models/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "/how-did-tamboras-haze-cool-the-whole/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "/hunger-and-migration/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "/what-happened-when-mount-tambora-blew/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-did-tamboras-haze-cool-the-whole/",
+   "target": "/evidence-and-models/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-did-tamboras-haze-cool-the-whole/",
+   "target": "/hunger-and-migration/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-did-tamboras-haze-cool-the-whole/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-did-tamboras-haze-cool-the-whole/",
+   "target": "/what-happened-when-mount-tambora-blew/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "/evidence-and-models/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "/how-did-tamboras-haze-cool-the-whole/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "/hunger-and-migration/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "/how-did-tamboras-haze-cool-the-whole/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "/hunger-and-migration/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "/what-happened-when-mount-tambora-blew/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "/evidence-and-models/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "/how-did-tamboras-haze-cool-the-whole/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "/what-happened-when-mount-tambora-blew/",
+   "kind": "links_to"
+  }
+ ]
+}

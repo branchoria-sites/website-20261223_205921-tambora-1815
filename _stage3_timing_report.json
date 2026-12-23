@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "page_count": 5,
+  "total_page_seconds": 124.0149,
+  "average_page_seconds": 24.803,
+  "phase_totals_seconds": {
+    "media_svg": 92.2324,
+    "monetization": 27.9891,
+    "quality_write": 1.5892,
+    "content_assembly": 1.4161,
+    "internal_links": 0.2758,
+    "preparation": 0.2646,
+    "content_cleanup_final": 0.2093,
+    "youtube": 0.0352,
+    "content_cleanup_initial": 0.0032
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.188,
+      "phases": {
+        "preparation": 0.0499,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0739,
+        "content_cleanup_final": 0.0339,
+        "media_svg": 22.3715,
+        "youtube": 0.0039,
+        "content_assembly": 0.2519,
+        "monetization": 3.9463,
+        "quality_write": 0.456
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 24.9079,
+      "phases": {
+        "preparation": 0.0501,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0711,
+        "content_cleanup_final": 0.0334,
+        "media_svg": 17.8773,
+        "youtube": 0.0029,
+        "content_assembly": 0.228,
+        "monetization": 6.4609,
+        "quality_write": 0.1834
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 24.6086,
+      "phases": {
+        "preparation": 0.0478,
+        "content_cleanup_initial": 0.0012,
+        "internal_links": 0.0866,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 16.8153,
+        "youtube": 0.0193,
+        "content_assembly": 0.4262,
+        "monetization": 6.5489,
+        "quality_write": 0.5974
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 24.029,
+      "phases": {
+        "preparation": 0.0349,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0167,
+        "content_cleanup_final": 0.0294,
+        "media_svg": 17.7649,
+        "youtube": 0.0022,
+        "content_assembly": 0.2298,
+        "monetization": 5.7931,
+        "quality_write": 0.1578
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 23.2814,
+      "phases": {
+        "preparation": 0.0819,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0275,
+        "content_cleanup_final": 0.0467,
+        "media_svg": 17.4034,
+        "youtube": 0.0069,
+        "content_assembly": 0.2802,
+        "monetization": 5.2399,
+        "quality_write": 0.1946
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 24.6086,
+      "phases": {
+        "preparation": 0.0478,
+        "content_cleanup_initial": 0.0012,
+        "internal_links": 0.0866,
+        "content_cleanup_final": 0.0659,
+        "media_svg": 16.8153,
+        "youtube": 0.0193,
+        "content_assembly": 0.4262,
+        "monetization": 6.5489,
+        "quality_write": 0.5974
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 24.9079,
+      "phases": {
+        "preparation": 0.0501,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0711,
+        "content_cleanup_final": 0.0334,
+        "media_svg": 17.8773,
+        "youtube": 0.0029,
+        "content_assembly": 0.228,
+        "monetization": 6.4609,
+        "quality_write": 0.1834
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.188,
+      "phases": {
+        "preparation": 0.0499,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0739,
+        "content_cleanup_final": 0.0339,
+        "media_svg": 22.3715,
+        "youtube": 0.0039,
+        "content_assembly": 0.2519,
+        "monetization": 3.9463,
+        "quality_write": 0.456
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 24.029,
+      "phases": {
+        "preparation": 0.0349,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0167,
+        "content_cleanup_final": 0.0294,
+        "media_svg": 17.7649,
+        "youtube": 0.0022,
+        "content_assembly": 0.2298,
+        "monetization": 5.7931,
+        "quality_write": 0.1578
+      }
+    },
+    {
+      "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 23.2814,
+      "phases": {
+        "preparation": 0.0819,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0275,
+        "content_cleanup_final": 0.0467,
+        "media_svg": 17.4034,
+        "youtube": 0.0069,
+        "content_assembly": 0.2802,
+        "monetization": 5.2399,
+        "quality_write": 0.1946
+      }
+    }
+  ],
+  "timed_pages": 5,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 5,
+    "reused_pages": 0,
+    "rebuilt_pages": 5,
+    "error_pages": 0,
+    "page_work_wall_seconds": 60.9312,
+    "rebuilt_pages_per_minute": 4.9236,
+    "queued_rebuild_pages_per_minute": 4.9236,
+    "apparent_page_work_speedup": 2.0353,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 58.6407,
+    "worker_process_cpu_seconds": 58.6407,
+    "worker_thread_cpu_seconds": 58.4845,
+    "worker_cpu_to_wall_ratio": 0.9624,
+    "page_work_parallel_efficiency": 0.6784,
+    "worker_cpu_per_slot": 0.3208,
+    "youtube_cache_prepare": {
+      "entries": 0,
+      "updated": false,
+      "elapsed_seconds": 0.0005
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 5,
+      "successful_pages": 5,
+      "failed_pages": 0,
+      "worker_summary": {
+        "42132": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 48.6673,
+          "max_worker_seconds": 24.6309,
+          "total_worker_process_cpu_seconds": 23.375,
+          "total_worker_thread_cpu_seconds": 23.3282,
+          "total_worker_cpu_seconds": 23.375,
+          "last_base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375"
+        },
+        "34976": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 48.2636,
+          "max_worker_seconds": 24.9714,
+          "total_worker_process_cpu_seconds": 23.1719,
+          "total_worker_thread_cpu_seconds": 23.0625,
+          "total_worker_cpu_seconds": 23.1719,
+          "last_base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578"
+        },
+        "13100": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 27.2144,
+          "max_worker_seconds": 27.2144,
+          "total_worker_process_cpu_seconds": 12.0938,
+          "total_worker_thread_cpu_seconds": 12.0938,
+          "total_worker_cpu_seconds": 12.0938,
+          "last_base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+          "level": 2,
+          "success": true,
+          "worker_pid": 13100,
+          "worker_duration_seconds": 27.2144,
+          "worker_process_cpu_seconds": 12.0938,
+          "worker_thread_cpu_seconds": 12.0938,
+          "total_seconds": 27.188,
+          "worker_started_at_utc": "2026-12-23T20:55:53.330181Z",
+          "worker_finished_at_utc": "2026-12-23T20:56:20.518617Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+          "level": 2,
+          "success": true,
+          "worker_pid": 34976,
+          "worker_duration_seconds": 24.9714,
+          "worker_process_cpu_seconds": 11.6719,
+          "worker_thread_cpu_seconds": 11.6719,
+          "total_seconds": 24.9079,
+          "worker_started_at_utc": "2026-12-23T20:55:46.814150Z",
+          "worker_finished_at_utc": "2026-12-23T20:56:11.722576Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94",
+          "level": 1,
+          "success": true,
+          "worker_pid": 42132,
+          "worker_duration_seconds": 24.6309,
+          "worker_process_cpu_seconds": 11.8594,
+          "worker_thread_cpu_seconds": 11.8594,
+          "total_seconds": 24.6086,
+          "worker_started_at_utc": "2026-12-23T20:55:41.182030Z",
+          "worker_finished_at_utc": "2026-12-23T20:56:05.791106Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+          "level": 2,
+          "success": true,
+          "worker_pid": 42132,
+          "worker_duration_seconds": 24.0364,
+          "worker_process_cpu_seconds": 11.5156,
+          "worker_thread_cpu_seconds": 11.4688,
+          "total_seconds": 24.029,
+          "worker_started_at_utc": "2026-12-23T20:56:05.813348Z",
+          "worker_finished_at_utc": "2026-12-23T20:56:29.842374Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+          "level": 2,
+          "success": true,
+          "worker_pid": 34976,
+          "worker_duration_seconds": 23.2922,
+          "worker_process_cpu_seconds": 11.5,
+          "worker_thread_cpu_seconds": 11.3906,
+          "total_seconds": 23.2814,
+          "worker_started_at_utc": "2026-12-23T20:56:11.790987Z",
+          "worker_finished_at_utc": "2026-12-23T20:56:35.072491Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 58.6407,
+      "total_worker_cpu_seconds": 58.6407,
+      "worker_process_cpu_seconds": 58.6407,
+      "worker_thread_cpu_seconds": 58.4845,
+      "total_worker_process_cpu_seconds": 58.6407,
+      "total_worker_thread_cpu_seconds": 58.4845
+    }
+  }
+}

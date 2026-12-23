@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "site_id": "captain-20261222-tambora-1815",
+  "within_scope_groups": {
+    "captain-20261222-tambora-1815::mount tambora": [
+      {
+        "path": "/mount-tambora-1815-eruption-and-the-year/",
+        "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+        "property_id": "captain-20261222-tambora-1815"
+      },
+      {
+        "path": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/",
+        "title": "Mount Tambora 1815 eruption and the Year Without a: All Topics",
+        "property_id": "captain-20261222-tambora-1815"
+      }
+    ]
+  },
+  "across_scope_groups": {},
+  "summary": {
+    "total_records": 6,
+    "records_parsed": 6,
+    "skipped_records": 0,
+    "present_titles": 6,
+    "absent_titles": 0,
+    "short_titles": 0,
+    "absent_or_short_titles": 0,
+    "within_scope_duplicate_groups": 1,
+    "across_scope_duplicate_groups": 0
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-23T20:57:09.091736Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 5,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_index",
+      "title": "Mount Tambora 1815 eruption and the Year Without a: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94",
+      "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "process_steps",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "process",
+        "summary"
+      ],
+      "titles": [
+        "Mount Tambora 1815 Eruption Time line",
+        "Atmospheric Cooling Mechanism",
+        "1816 Year Without a Summer Impacts"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+      "title": "How Did Tambora's Haze Cool the Whole Planet?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "versus",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Tambora Stratospheric Sulfur Cycle",
+        "Tambora Sulfate Radiative Forcing",
+        "Tambora Reconstruction Data Sources"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+      "title": "What Happened When Mount Tambora Blew Apart?",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "comparison_columns",
+        "grid_stats"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "data"
+      ],
+      "titles": [
+        "Mount Tambora 1815 Eruption Time line",
+        "Tambora Pre and Post Eruption Profile",
+        "Tambora Mortality and Scale Estimates"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.222,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+      "title": "How Do We Know Tambora Caused the Year Without a Summer?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_horizon",
+        "tug_of_war",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "other",
+        "summary"
+      ],
+      "titles": [
+        "Reconstructing the 1815 Tambora Eruption",
+        "Evidence Limits in Tambora Studies",
+        "Pitfalls in Volcanic Reconstruction"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+      "title": "Who Paid the Price for the Year Without a Summer?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "quadrant",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "The 1816 Famine Cascade",
+        "Swiss Hungerjahr vs German Shortages",
+        "Year Without a Summer Misconceptions"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

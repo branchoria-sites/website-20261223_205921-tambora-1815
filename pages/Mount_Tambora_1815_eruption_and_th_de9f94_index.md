@@ -1,0 +1,39 @@
+---
+logical_id: mount-tambora-1815-eruption-and-th-de9f94:index
+identity_source: generated_parent_logical_id
+title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
+title_full: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
+display_title: All Topics
+display_title_short: All Topics
+heading_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
+page_heading_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
+nav_short_title: All Topics
+permalink: /mount-tambora-1815-eruption-and-the-year-without-a/contents/
+description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Year
+  Without a, covering Aerosol Cooling, Tambora Eruption and Evidence and Models and
+  more.
+breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
+date: '2026'
+media_optional: true
+layout: default
+is_topic_index: true
+parent_basename: Mount_Tambora_1815_eruption_and_th_de9f94
+parent_title: Mount Tambora 1815 eruption and the Year Without a
+parent_nav_short_title: Mount Tambora 1815 eruption and the Year Without a
+parent_permalink: /mount-tambora-1815-eruption-and-the-year/
+seo_title: 'Mount Tambora 1815 eruption and the Year Without a: All'
+header:
+  og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
+social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stole
+  a Summer", with Aerial view of Mount Tambora''s wide caldera with layered volcanic
+  ridges, a pale mist rising from the crater floor beside the title.'
+---
+
+## Explore Topics in Mount Tambora 1815 eruption and the Year Without a
+
+The following pages expand on the main **[Mount Tambora 1815 eruption and the Year Without a]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }})** page and cover its key branches in.
+
+- [Aerosol Cooling]({{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }})
+- [Tambora Eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }})
+- [Evidence and Models]({{ '/evidence-and-models/' | relative_url }})
+- [Hunger and Migration]({{ '/hunger-and-migration/' | relative_url }})

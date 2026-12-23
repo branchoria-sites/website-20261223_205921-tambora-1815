@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-12-23T20:57:11",
+  "passed": true,
+  "baseline": {
+    "article_pages": 6,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Mount_Tambora_1815_eruption_and_th_de9f94": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 6,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Mount_Tambora_1815_eruption_and_th_de9f94": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 6,
+  "regressions": []
+}
