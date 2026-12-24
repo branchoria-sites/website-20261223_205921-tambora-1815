@@ -3,31 +3,50 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-23 20:56:38"
+last_modified_at: "2026-12-24 21:12:52"
 structured_data_article: false
+toc_items:
+  - level: 2
+    text: "No professional advice"
+    id: "no-professional-advice"
+  - level: 2
+    text: "AI-assisted content"
+    id: "ai-assisted-content"
+  - level: 2
+    text: "External links"
+    id: "external-links"
+  - level: 2
+    text: "Intellectual property"
+    id: "intellectual-property"
+  - level: 2
+    text: "Limitation of liability"
+    id: "limitation-of-liability"
+  - level: 2
+    text: "Changes"
+    id: "changes"
 ---
 The information on Tambora 1815 is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 
-## No professional advice
+## No professional advice {#no-professional-advice}
 
 Content on this site is not professional, legal, medical, financial or other specialist advice. Consult a qualified professional before making decisions that could have significant consequences.
 
-## AI-assisted content
+## AI-assisted content {#ai-assisted-content}
 
 Articles are researched and drafted with AI assistance and may contain errors or omissions, despite review. Wherever practical, sources are cited so that claims can be checked against the original material.
 
-## External links
+## External links {#external-links}
 
 Links to third-party sites (including retailer and video sites) are provided for convenience. We do not control and are not responsible for their content, terms or privacy practices, and linking does not imply endorsement.
 
-## Intellectual property
+## Intellectual property {#intellectual-property}
 
 The compilation, original text and design of Tambora 1815 are © 2026 Tambora 1815. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
 
-## Limitation of liability
+## Limitation of liability {#limitation-of-liability}
 
 To the maximum extent permitted by law, the site's operators are not liable for any loss or damage arising from use of, or reliance on, the site or its content, or from external sites reached through it.
 
-## Changes
+## Changes {#changes}
 
 These terms may be updated over time; the version published on this page applies to your visit.

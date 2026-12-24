@@ -7,7 +7,7 @@
    "url": "/mount-tambora-1815-eruption-and-the-year/",
    "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
    "description": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period.",
-   "word_count": 2816,
+   "word_count": 2854,
    "section_count": 22,
    "sections": [
     {
@@ -102,7 +102,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 97,
+    "statement": 100,
     "reported_fact": 5,
     "inference": 16,
     "speculation": 2
@@ -112,7 +112,7 @@
    "url": "/how-did-tamboras-haze-cool-the-whole/",
    "title": "How Did Tambora's Haze Cool the Whole Planet?",
    "description": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.",
-   "word_count": 1500,
+   "word_count": 1541,
    "section_count": 12,
    "sections": [
     {
@@ -167,7 +167,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 49,
+    "statement": 52,
     "inference": 5,
     "reported_fact": 6
    }
@@ -176,7 +176,7 @@
    "url": "/what-happened-when-mount-tambora-blew/",
    "title": "What Happened When Mount Tambora Blew Apart?",
    "description": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.",
-   "word_count": 1666,
+   "word_count": 1707,
    "section_count": 12,
    "sections": [
     {
@@ -231,7 +231,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 60,
+    "statement": 63,
     "inference": 13,
     "reported_fact": 4
    }
@@ -240,7 +240,7 @@
    "url": "/evidence-and-models/",
    "title": "How Do We Know Tambora Caused the Year Without a Summer?",
    "description": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.",
-   "word_count": 1657,
+   "word_count": 1698,
    "section_count": 10,
    "sections": [
     {
@@ -287,7 +287,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 57,
+    "statement": 60,
     "inference": 7,
     "reported_fact": 3,
     "speculation": 3
@@ -297,7 +297,7 @@
    "url": "/hunger-and-migration/",
    "title": "Who Paid the Price for the Year Without a Summer?",
    "description": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.",
-   "word_count": 1541,
+   "word_count": 1582,
    "section_count": 9,
    "sections": [
     {
@@ -340,7 +340,7 @@
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 67,
+    "statement": 70,
     "inference": 3,
     "reported_fact": 2
    }
@@ -804,7 +804,7 @@
    "modality": "statement",
    "markers": [
     1,
-    3
+    2
    ],
    "refs": []
   },
@@ -813,7 +813,7 @@
    "text": "The resulting negative radiative forcing is commonly estimated to have lowered global mean surface temperature by roughly 0.4–0.7 °C, with much larger regional anomalies, especially in the Northern Hemisphere summer of 1816 .",
    "modality": "inference",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -822,8 +822,8 @@
    "text": "The mechanism matters beyond this one eruption: Tambora is the best-documented natural experiment in how a short-lived atmospheric aerosol layer can cool a planet, and it is used to test climate models and to reason about deliberate stratospheric aerosol injection .",
    "modality": "inference",
    "markers": [
-    9,
-    11
+    6,
+    8
    ],
    "refs": []
   },
@@ -841,7 +841,7 @@
    "text": "Once in the stratosphere, sulfur dioxide is oxidised to sulfuric acid, chiefly through reaction with the hydroxyl radical and through aqueous chemistry inside existing droplets and particles .",
    "modality": "statement",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -850,7 +850,7 @@
    "text": "Because these particles are comparable in size to the wavelengths of visible light, they scatter sunlight efficiently rather than simply absorbing it — which is why a modest mass of sulfur can produce a visible, planet-wide haze .",
    "modality": "statement",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -859,7 +859,7 @@
    "text": "They grow by coagulation, settle under gravity and are gradually removed, giving the stratospheric aerosol layer a characteristic residence time of roughly one to two years after a large eruption .",
    "modality": "inference",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -868,7 +868,7 @@
    "text": "A tropical eruption such as Tambora delivers aerosol into the tropical stratosphere, from where the large-scale overturning known as the Brewer–Dobson circulation spreads it towards both poles over months to a year .",
    "modality": "statement",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -877,7 +877,7 @@
    "text": "This is a key contrast with high-latitude eruptions such as Laki in 1783, whose aerosol largely stayed in the Northern Hemisphere and whose climatic fingerprint was correspondingly more regional .",
    "modality": "statement",
    "markers": [
-    7
+    5
    ],
    "refs": []
   },
@@ -886,7 +886,7 @@
    "text": "The cooling is best described in terms of radiative forcing: a change in the balance between incoming sunlight and outgoing energy at the top of the atmosphere, measured in watts per square metre .",
    "modality": "reported_fact",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -895,7 +895,7 @@
    "text": "For volcanic sulfate the scattering effect dominates, so the net forcing is negative and the surface cools while the lower stratosphere warms .",
    "modality": "statement",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -904,8 +904,8 @@
    "text": "Three properties control how strong that forcing is: the mass of sulfur injected, the height at which the aerosol sits, and the size distribution of the particles .",
    "modality": "statement",
    "markers": [
-    9,
-    12
+    6,
+    9
    ],
    "refs": []
   },
@@ -914,7 +914,7 @@
    "text": "Volcanic aerosol forcing is spatially patterned: it is strongest where the aerosol optical depth is highest, it cools land more than ocean because land has a smaller heat capacity, and it cools summers more than winters because the shortwave effect is greatest when sunlight is strong .",
    "modality": "statement",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -923,7 +923,7 @@
    "text": "Cooling the surface while warming the lower stratosphere also changes vertical temperature gradients and can shift atmospheric circulation patterns, which is why some regions experience anomalous wetness or drought rather than a simple temperature drop .",
    "modality": "statement",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -932,7 +932,7 @@
    "text": "Part of the explanation is physical: the aerosol layer needed time to spread from the tropics into both hemispheres and to grow to its optically most effective size, so the hemisphere-wide forcing peaked after the eruption rather than on the day of it .",
    "modality": "statement",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -941,7 +941,7 @@
    "text": "The first full Northern Hemisphere summer beneath a fully developed veil was therefore 1816 .",
    "modality": "inference",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -950,7 +950,7 @@
    "text": "The 1810s were already cool, and an earlier, unidentified eruption in 1808 had left its own sulfate signature in Greenland ice cores, so Tambora's aerosol was superimposed on an atmosphere that was not clean to begin with .",
    "modality": "statement",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -959,7 +959,7 @@
    "text": "The decade also fell within the Dalton Minimum, a period of reduced solar activity that added a small additional cooling influence .",
    "modality": "statement",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -969,7 +969,7 @@
    "modality": "statement",
    "markers": [
     1,
-    7
+    5
    ],
    "refs": []
   },
@@ -978,7 +978,7 @@
    "text": "Tree rings record the growing-season consequences, and documentary sources record the weather people experienced .",
    "modality": "statement",
    "markers": [
-    3
+    2
    ],
    "refs": []
   },
@@ -987,7 +987,7 @@
    "text": "A dedicated model intercomparison — the VolMIP-Tambora Interactive Stratospheric Aerosol ensemble — found that different models produce materially different aerosol optical depths and radiative forcing for the same nominal eruption, because they treat aerosol microphysics, oxidation and transport differently .",
    "modality": "reported_fact",
    "markers": [
-    9
+    6
    ],
    "refs": []
   },
@@ -996,7 +996,7 @@
    "text": "That disagreement is the most honest statement of uncertainty available: the sign and rough magnitude of Tambora's cooling are well established, but the precise forcing is model-dependent .",
    "modality": "statement",
    "markers": [
-    9
+    6
    ],
    "refs": []
   },
@@ -1005,7 +1005,7 @@
    "text": "Research on the stratospheric sulfur cycle shows that background climate and atmospheric composition modulate how volcanic sulfate aerosol forms, evolves and forces climate, so a Tambora-scale injection into a warmer, more heavily loaded atmosphere would produce a different radiative response .",
    "modality": "statement",
    "markers": [
-    10
+    7
    ],
    "refs": []
   },
@@ -1014,7 +1014,7 @@
    "text": "Historical eruptions give climate models a natural perturbation with a known approximate timing, and the match between simulated and reconstructed post-eruption cooling is one line of evidence used in assessing how strongly the climate system responds to radiative forcing .",
    "modality": "statement",
    "markers": [
-    9
+    6
    ],
    "refs": []
   },
@@ -1023,8 +1023,8 @@
    "text": "Studies of the 1257 Samalas eruption and the volcanic winter of 536 use the same logic on older events, where the written record is thinner and the ice-core and tree-ring evidence carries more of the argument .",
    "modality": "statement",
    "markers": [
-    4,
-    5
+    3,
+    4
    ],
    "refs": []
   },
@@ -1033,7 +1033,7 @@
    "text": "The same physics underlies proposals for stratospheric aerosol injection, in which sulfate or other particles would be deliberately released to offset some warming .",
    "modality": "reported_fact",
    "markers": [
-    11
+    8
    ],
    "refs": []
   },
@@ -1042,7 +1042,7 @@
    "text": "Volcanic eruptions are the closest natural analogue, but the analogy has limits: a continuous engineered injection would produce a different particle size distribution and lifetime from a single explosive pulse, and would carry additional risks such as stratospheric ozone perturbation through chemistry on particle surfaces .",
    "modality": "reported_fact",
    "markers": [
-    12
+    9
    ],
    "refs": []
   },
@@ -1105,7 +1105,7 @@
    "text": "The mountain's human geography has to be reconstructed from Dutch colonial correspondence, later accounts such as Stamford Raffles's History of Java (1817), and archaeology .",
    "modality": "statement",
    "markers": [
-    5
+    4
    ],
    "refs": []
   },
@@ -1168,7 +1168,7 @@
    "text": "Ash fell in thick layers, collapsing roofs, burying fields and contaminating water supplies .",
    "modality": "statement",
    "markers": [
-    5
+    4
    ],
    "refs": []
   },
@@ -1204,7 +1204,7 @@
    "text": "Caldera collapse of this kind is a standard consequence of very large explosive eruptions, but Tambora's scale made the change unusually dramatic .",
    "modality": "statement",
    "markers": [
-    9
+    7
    ],
    "refs": []
   },
@@ -1222,7 +1222,7 @@
    "text": "The Volcanic Explosivity Index ranks eruptions from 0 to 8 using the volume of ejected material, the height of the eruption column and other indicators .",
    "modality": "statement",
    "markers": [
-    10
+    8
    ],
    "refs": []
   },
@@ -1240,8 +1240,8 @@
    "text": "Prehistoric eruptions such as the Bronze Age Minoan eruption in the Aegean and the eruption that formed Mount Mazama in Oregon were of comparable or greater magnitude .",
    "modality": "statement",
    "markers": [
-    7,
-    8
+    5,
+    6
    ],
    "refs": []
   },
@@ -1332,7 +1332,7 @@
    "text": "The most detailed near-contemporary accounts come from colonial officials and traders, who were often based at a distance and whose priorities were administrative rather than scientific .",
    "modality": "statement",
    "markers": [
-    5
+    4
    ],
    "refs": []
   },
@@ -1341,7 +1341,7 @@
    "text": "Raffles's History of Java is a key source, but it was written after the event and reflects the information available to a colonial administrator, not a modern volcanological survey .",
    "modality": "statement",
    "markers": [
-    5
+    4
    ],
    "refs": []
   },
@@ -1395,7 +1395,7 @@
    "text": "This explains why the mountain lost its top rather than merely being eroded .",
    "modality": "statement",
    "markers": [
-    9
+    7
    ],
    "refs": []
   },
@@ -1873,7 +1873,7 @@
    "text": "Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level: people starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses, not only when the granary is empty .",
    "modality": "statement",
    "markers": [
-    11
+    4
    ],
    "refs": []
   },
@@ -1927,7 +1927,7 @@
    "text": "The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go .",
    "modality": "statement",
    "markers": [
-    12
+    5
    ],
    "refs": []
   },
@@ -1936,8 +1936,8 @@
    "text": "Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute .",
    "modality": "statement",
    "markers": [
-    9,
-    10
+    2,
+    3
    ],
    "refs": []
   },
@@ -2001,7 +2001,7 @@
    "modality": "statement",
    "markers": [
     1,
-    11
+    4
    ],
    "refs": []
   },
@@ -2019,7 +2019,7 @@
    "text": "Emigration statistics capture those who could afford to leave, not those in greatest danger .",
    "modality": "statement",
    "markers": [
-    12
+    5
    ],
    "refs": []
   },

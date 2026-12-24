@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'cluster'
 hierarchy_viz_mode: 'tree-diagram'
-ui_bundle_version: 'build-1798059397'
+ui_bundle_version: 'build-1798146771'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -350,12 +350,14 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Topics
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Guides
+  home_stat_widest_layer: Sections
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
+  topics_label: topics
+  guides_label: guides
   levels_label: levels
   items_label: items
   sections_label: sections

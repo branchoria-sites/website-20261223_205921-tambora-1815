@@ -13,10 +13,15 @@ description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Yea
   Without a, covering Aerosol Cooling, Tambora Eruption and Evidence and Models and
   more.
 breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
-date: '2026'
+date: '2026-12-24 21:11:33'
+last_modified_at: '2026-12-24 21:11:33'
 media_optional: true
 layout: default
 is_topic_index: true
+toc_items:
+- level: 2
+  text: Explore Topics in Mount Tambora 1815 eruption and the Year Without a
+  id: explore-topics-in-mount-tambora-1815-eruption-and-the-year-without-a
 parent_basename: Mount_Tambora_1815_eruption_and_th_de9f94
 parent_title: Mount Tambora 1815 eruption and the Year Without a
 parent_nav_short_title: Mount Tambora 1815 eruption and the Year Without a
@@ -28,10 +33,9 @@ social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stol
   a Summer", with Aerial view of Mount Tambora''s wide caldera with layered volcanic
   ridges, a pale mist rising from the crater floor beside the title.'
 ---
+## Explore Topics in Mount Tambora 1815 eruption and the Year Without a {#explore-topics-in-mount-tambora-1815-eruption-and-the-year-without-a}
 
-## Explore Topics in Mount Tambora 1815 eruption and the Year Without a
-
-The following pages expand on the main **[Mount Tambora 1815 eruption and the Year Without a]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }})** page and cover its key branches in.
+The following pages expand on the main [Mount Tambora 1815 eruption and the Year Without a]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}) page and cover its key branches in.
 
 - [Aerosol Cooling]({{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }})
 - [Tambora Eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }})

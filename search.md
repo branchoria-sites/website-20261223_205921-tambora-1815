@@ -7,7 +7,6 @@ robots: noindex, nofollow
 sitemap: false
 description: "Practical guides on Tambora 1815, organized for fast browsing and comparison."
 ---
-
 <section class="search-page" data-search-page>
 <h1 class="search-page-title">Search</h1>
 <form class="search-page-form" role="search" data-search-page-form>

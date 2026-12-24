@@ -20,7 +20,7 @@
   },
   "release_id": "release-33e1dd983f4bbbec97e2",
   "previous_release_id": "release-33e1dd983f4bbbec97e2",
-  "generated_at": "2026-12-23T20:56:37Z",
+  "generated_at": "2026-12-24T21:12:51Z",
   "entity_entrypoints": [
     {
       "entity_id": "event:mount-tambora-1815",
@@ -92,7 +92,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4cf51dbce646fb8a244d5d5e1ddb0c9ae4750a5ff35be1270d5743726d6bbb86",
       "reconciliation_fingerprint": "sha256:b7c123d146be8b8fa32ccd00c907266ed1d1e69e071b3828235abfeff873fc51",
-      "updated_at": "2026-12-23",
+      "updated_at": "2026-12-24T21:11:33Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"

@@ -1,0 +1,52 @@
+{
+  "pages": [
+    {
+      "archetype": "historical",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 3,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "How Did Tambora's Haze Cool the Whole Planet?"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 2,
+      "page_role": "timeline",
+      "source": "front_matter",
+      "title": "What Happened When Mount Tambora Blew Apart?"
+    },
+    {
+      "archetype": "historical",
+      "item_count": 6,
+      "page_role": "context_map",
+      "source": "front_matter",
+      "title": "Who Paid the Price for the Year Without a Summer?"
+    }
+  ],
+  "role_counts": {
+    "cause_effect": 1,
+    "context_map": 1,
+    "overview": 1,
+    "timeline": 1
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "historical",
+    "brief_chars": 1280,
+    "confidence": "high",
+    "scores": {
+      "consumer_research": 1.7999999999999998,
+      "decision": 0.0,
+      "educational": 0.5,
+      "historical": 13.9
+    },
+    "source": "brief",
+    "workflow_config_found": true
+  }
+}

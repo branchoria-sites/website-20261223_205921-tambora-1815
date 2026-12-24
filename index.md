@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-23 20:56:39"
+last_modified_at: "2026-12-24 21:12:53"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -299,12 +299,14 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Topics
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Guides
+  home_stat_widest_layer: Sections
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
+  topics_label: topics
+  guides_label: guides
   levels_label: levels
   items_label: items
   sections_label: sections
@@ -375,12 +377,11 @@ site_image_description: Aerial view of Mount Tambora's wide caldera with layered
 social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stole a Summer", with the article title in Tambora 1815 branding.'
 social_card_layout: image
 ---
-
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
 <p class="home-structure-intro-kicker">Topic guide</p>
 <h1 class="home-structure-intro-title">Mount Tambora, 1815: The Eruption That Stole a Summer</h1>
-<p class="home-structure-intro-summary">A practical guide to Mount Tambora, 1815: The Eruption That Stole a Summer, from the main overview to focused routes through the topic.</p>
+<p class="home-structure-intro-summary">How one Indonesian volcano chilled the world and reshaped 1816.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
 <a class="home-structure-action home-structure-action-primary" href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}">Start here</a>
 <a class="home-structure-action home-structure-action-secondary" href="#browse-reports">Browse or search</a>
@@ -395,20 +396,20 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Shape</dt>
-<dd>L1 4</dd>
+<dt>Topics</dt>
+<dd>1 topic</dd>
 </div>
 <div class="home-structure-stat">
 <dt>Pages</dt>
 <dd>5 pages</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Depth</dt>
-<dd>2 levels</dd>
+<dt>Guides</dt>
+<dd>4 guides</dd>
 </div>
 <div class="home-structure-stat">
-<dt>Widest layer</dt>
-<dd>4 items</dd>
+<dt>Sections</dt>
+<dd>4 sections</dd>
 </div>
 </dl>
 </section>

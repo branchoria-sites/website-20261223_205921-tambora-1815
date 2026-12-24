@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 63,
+  "links_scanned": 49,
   "unreadable_destination_total": 12,
   "links": [
     {
@@ -103,13 +103,6 @@
     },
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
-      "anchor": "https://en.wikipedia.org/wiki/Climate\\_variability\\_and\\_change",
-      "target": "https://en.wikipedia.org/wiki/Climate_variability_and_change",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "anchor": "https://en.wikipedia.org/wiki/Year\\_Without\\_a\\_Summer",
       "target": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
       "generic": false,
@@ -131,22 +124,8 @@
     },
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
-      "anchor": "https://en.wikipedia.org/wiki/Nuclear\\_winter",
-      "target": "https://en.wikipedia.org/wiki/Nuclear_winter",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "anchor": "https://en.wikipedia.org/wiki/Little\\_Ice\\_Age\\_volcanism",
       "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
-      "anchor": "https://openalex.org/W2883870131",
-      "target": "https://openalex.org/W2883870131",
       "generic": false,
       "probable_mismatch": false
     },
@@ -208,22 +187,8 @@
     },
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
-      "anchor": "https://www.jstor.org/stable/3351140",
-      "target": "https://www.jstor.org/stable/3351140",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
       "anchor": "https://www.thoughtco.com/mount-tambora-1773768",
       "target": "https://www.thoughtco.com/mount-tambora-1773768",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
-      "anchor": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
-      "target": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -252,20 +217,6 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
       "anchor": "https://en.wikipedia.org/wiki/Volcano",
       "target": "https://en.wikipedia.org/wiki/Volcano",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
-      "anchor": "https://www.britannica.com/place/Mount-Tambora",
-      "target": "https://www.britannica.com/place/Mount-Tambora",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
-      "anchor": "https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption",
-      "target": "https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption",
       "generic": false,
       "probable_mismatch": false
     },
@@ -364,55 +315,6 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
       "anchor": "https://en.wikipedia.org/wiki/Year\\_Without\\_a\\_Summer",
       "target": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Chinese\\_famine\\_of\\_1942%E2%80%931943",
-      "target": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Holodomor",
-      "target": "https://en.wikipedia.org/wiki/Holodomor",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Great\\_Famine\\_%28Ireland%29",
-      "target": "https://en.wikipedia.org/wiki/Great_Famine_%28Ireland%29",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Soviet\\_famine\\_of\\_1930%E2%80%931933",
-      "target": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Bengal\\_famine\\_of\\_1943",
-      "target": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/List\\_of\\_famines",
-      "target": "https://en.wikipedia.org/wiki/List_of_famines",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
-      "anchor": "https://en.wikipedia.org/wiki/Famine\\_in\\_India",
-      "target": "https://en.wikipedia.org/wiki/Famine_in_India",
       "generic": false,
       "probable_mismatch": false
     },
