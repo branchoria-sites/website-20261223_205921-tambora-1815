@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -503,8 +503,8 @@ next_link:
   permalink: /what-was-the-weather-like-in-1816/
   short_title: Weather and Records
   heading_title: What Was the Weather Like in 1816?
-date: '2026-12-25 15:26:16'
-last_modified_at: '2026-12-25 15:26:16'
+date: '2026-12-25 20:06:36'
+last_modified_at: '2026-12-25 20:06:36'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview-social-2a7f0a7ff9.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp
@@ -522,9 +522,8 @@ overview_data:
   - Mary Shelley later recalled that the weather and the ghost-story challenge prompted her to imagine the story that became Frankenstein; or, The Modern Prometheus.
   - Later writers have often simplified the episode into "bad weather caused Frankenstein".
   - 'The evidence is more interesting: the weather set the scene and shaped the mood, while the novel''s ideas drew on science, philosophy, Romanticism and the political anxieties of the post-Napoleonic world.'
-  - The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors.
-  summary: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside. Mary Shelley later recalled that the weather and the ghost-story challenge…
-  intro: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside. Mary Shelley later recalled that the weather and the ghost-story challenge…
+  summary: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside.
+  intro: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside.
   heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 archetype: historical
 page_role: cause_effect
@@ -549,11 +548,10 @@ role_data:
   - Mary Shelley later recalled that the weather and the ghost-story challenge prompted her to imagine the story that became Frankenstein; or, The Modern Prometheus.
   - Later writers have often simplified the episode into "bad weather caused Frankenstein".
   - 'The evidence is more interesting: the weather set the scene and shaped the mood, while the novel''s ideas drew on science, philosophy, Romanticism and the political anxieties of the post-Napoleonic world.'
-  - The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors.
   heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 source_count: 17
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -569,10 +567,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
+<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>
@@ -582,7 +580,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp" | relative_url }}" alt="Overview image for The Most Famous Literary Response To Tambora" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp" | relative_url }}" alt="How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron&#x27;s Darkness." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron&#x27;s Darkness.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -621,7 +619,7 @@ The relationship between weather and writing was not mechanical. The writers wer
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QYfBY1qgD2I" title="What Really Happened In The Year Without A Summer?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer">What Really Happened In The Year Without A Summer?</a></p><p class="youtube-embed-meta">Channel: History Peaks &amp; Pitfalls</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QYfBY1qgD2I">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/kuGzyFW6kno" title="The Year Without a Summer — How One Volcano Froze 1816" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer">The Year Without a Summer — How One Volcano Froze 1816</a></p><p class="youtube-embed-meta">Channel: Forgotten Fronts</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=kuGzyFW6kno">Open on YouTube</a></p></div></div></div>
 
 ## Frankenstein's afterlife {#frankensteins-afterlife}
 
@@ -641,6 +639,7 @@ Contemporary newspapers and weather reports from 1816 give a sense of how the co
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/5EicRBJKtW8" title="Mount Tambora 1815 and the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer">Mount Tambora 1815 and the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: Annals Of The Odd</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=5EicRBJKtW8">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

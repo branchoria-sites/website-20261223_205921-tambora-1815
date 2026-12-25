@@ -65,7 +65,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -511,8 +511,8 @@ next_link:
   permalink: /evidence-and-models/
   short_title: Evidence and Models
   heading_title: How Do We Know Tambora Caused the Year Without a Summer?
-date: '2026-12-25 15:25:32'
-last_modified_at: '2026-12-25 15:25:32'
+date: '2026-12-25 20:05:56'
+last_modified_at: '2026-12-25 20:05:56'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview-social-d4f8ee7b1d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview.webp
@@ -530,9 +530,8 @@ overview_data:
   - There it oxidised into tiny sulfate droplets.
   - These droplets reflected a small fraction of incoming sunlight back to space.
   - The resulting negative radiative forcing is commonly estimated to have lowered global mean surface temperature by roughly 0.4–0.7 °C.
-  - Regional anomalies were much larger, especially in the Northern Hemisphere summer of 1816.
-  summary: Tambora's effect on global climate came not from the ash that fell on Sumbawa but from the sulfur that stayed in the sky. The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere. There it oxidised into tiny sulfate droplets. These droplets reflected a small fraction of incoming sunlight back to space. The resulting negative radiative forcing is commonly estimated to have…
-  intro: Tambora's effect on global climate came not from the ash that fell on Sumbawa but from the sulfur that stayed in the sky. The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere. There it oxidised into tiny sulfate droplets. These droplets reflected a small fraction of incoming sunlight back to space. The resulting negative radiative forcing is commonly estimated to have…
+  summary: Tambora's effect on global climate came not from the ash that fell on Sumbawa but from the sulfur that stayed in the sky. The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere. There it oxidised into tiny sulfate droplets. These droplets reflected a small fraction of incoming sunlight back to space.
+  intro: Tambora's effect on global climate came not from the ash that fell on Sumbawa but from the sulfur that stayed in the sky. The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere. There it oxidised into tiny sulfate droplets. These droplets reflected a small fraction of incoming sunlight back to space.
   heading: How Did Tambora's Haze Cool the Whole Planet?
 archetype: historical
 page_role: cause_effect
@@ -561,11 +560,10 @@ role_data:
   - There it oxidised into tiny sulfate droplets.
   - These droplets reflected a small fraction of incoming sunlight back to space.
   - The resulting negative radiative forcing is commonly estimated to have lowered global mean surface temperature by roughly 0.4–0.7 °C.
-  - Regional anomalies were much larger, especially in the Northern Hemisphere summer of 1816.
   heading: How Did Tambora's Haze Cool the Whole Planet?
 source_count: 16
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -573,7 +571,7 @@ For the wider context, see [What Happened When Mount Tambora Blew Apart]({{ 'wha
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview.webp" | relative_url }}" alt="Overview image for Aerosol Cooling" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview.webp" | relative_url }}" alt="Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.</span></figcaption></figure>
 
 
 
@@ -628,7 +626,6 @@ Three properties control how strong that forcing is: the mass of sulfur injected
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tDcyn7q90D0" title="Tambora 1815: The Volcano Behind the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tDcyn7q90D0" target="_blank" rel="noopener noreferrer">Tambora 1815: The Volcano Behind the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: The Story Door</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tDcyn7q90D0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tDcyn7q90D0">Open on YouTube</a></p></div></div></div>
 
 ### Why the cooling is uneven {#why-the-cooling-is-uneven}
 
@@ -663,7 +660,6 @@ The same physics underlies proposals for stratospheric aerosol injection, in whi
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/kuGzyFW6kno" title="The Year Without a Summer — How One Volcano Froze 1816" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer">The Year Without a Summer — How One Volcano Froze 1816</a></p><p class="youtube-embed-meta">Channel: Forgotten Fronts</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=kuGzyFW6kno">Open on YouTube</a></p></div></div></div>
 
 ## From Tambora to the observational era {#from-tambora-to-the-observational-era}
 

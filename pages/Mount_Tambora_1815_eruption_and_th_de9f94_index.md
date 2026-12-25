@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Yea
   Without a, covering The Most Famous Literary Response To Tambora, Sumbawa Aftermath
   and Aerosol Cooling and more.
 breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
-date: '2026-12-25 15:22:49'
-last_modified_at: '2026-12-25 15:22:49'
+date: '2026-12-25 20:04:31'
+last_modified_at: '2026-12-25 20:04:31'
 media_optional: true
 layout: default
 is_topic_index: true

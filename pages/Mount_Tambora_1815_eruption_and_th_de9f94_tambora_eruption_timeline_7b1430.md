@@ -65,7 +65,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -462,9 +462,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  title: Mount Tambora 1815 eruption and the Year Without a
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  short_title: Mount Tambora 1815 eruption and the Year Without a
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -520,8 +520,8 @@ next_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 15:25:10'
-last_modified_at: '2026-12-25 15:25:10'
+date: '2026-12-25 20:05:52'
+last_modified_at: '2026-12-25 20:05:52'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview-social-ea5b7c3536.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp
@@ -534,14 +534,13 @@ social_card_layout: image
 social_image_alt: Preview card for "What Happened When Mount Tambora Blew Apart?", with the selected article image beside the title.
 overview_data:
   key_facts:
-  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several…
-  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in…
-  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far…'
+  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide.
+  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in geological history.
+  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far higher.'
   - The timeline matters because it separates what contemporaries observed, what geologists have reconstructed from deposits, and what remains uncertain.
   - Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region.
-  - Its slopes were not wilderness.
-  summary: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest…
-  intro: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest…
+  summary: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in geological history.
+  intro: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in geological history.
   heading: What Happened When Mount Tambora Blew Apart?
 archetype: historical
 page_role: timeline
@@ -578,16 +577,15 @@ role_data:
     significance: The human consequences on Sumbawa were concentrated in those hours.
   count: 9
   key_facts:
-  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several…
-  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in…
-  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far…'
+  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide.
+  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in geological history.
+  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far higher.'
   - The timeline matters because it separates what contemporaries observed, what geologists have reconstructed from deposits, and what remains uncertain.
   - Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region.
-  - Its slopes were not wilderness.
   heading: What Happened When Mount Tambora Blew Apart?
 source_count: 19
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -595,7 +593,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp" | relative_url }}" alt="Overview image for Tambora Eruption" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp" | relative_url }}" alt="The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 

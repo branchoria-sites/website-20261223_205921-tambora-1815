@@ -3,7 +3,7 @@ layout: default
 title: "About Tambora 1815"
 permalink: /about/
 description: "What Tambora 1815 covers and how its content is produced."
-last_modified_at: "2026-12-25 15:26:46"
+last_modified_at: "2026-12-25 20:07:14"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,6 +27,16 @@ toc_items:
   - level: 2
     text: "Contact"
     id: "contact"
+overview_data:
+  heading: "About Tambora 1815"
+  intro: "Published by Tambora 1815. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
+  summary: "Published by Tambora 1815. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
+  key_facts:
+    - "2026-12-25: Site generated and published. See the project repository for the source history."
+    - "Published by Tambora 1815."
+    - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
+    - "No individual byline is used; the publisher named here is accountable for the site."
+    - "Research starts from primary and secondary sources, and each page cites its sources in endnotes so claims can be checked against the original material."
 ---
 Tambora 1815 is an independently published reference site.
 

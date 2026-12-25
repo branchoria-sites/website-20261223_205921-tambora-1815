@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -463,9 +463,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  title: Mount Tambora 1815 eruption and the Year Without a
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  short_title: Mount Tambora 1815 eruption and the Year Without a
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -503,8 +503,8 @@ next_link:
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
-date: '2026-12-25 15:26:26'
-last_modified_at: '2026-12-25 15:26:26'
+date: '2026-12-25 20:06:40'
+last_modified_at: '2026-12-25 20:06:40'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview-social-0dd5a86e0b.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp
@@ -522,9 +522,8 @@ overview_data:
   - The local story is less well known, and it was far worse.
   - On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom.
   - It killed a large share of the island's people.
-  - Recovery took decades.
-  summary: The world remembers Tambora for the cold year that followed. Books on 1816 tell that global story. The local story is less well known, and it was far worse. On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom. It killed a large share of the island's people. Recovery took decades. The archaeology and the written records are still being pieced together.
-  intro: The world remembers Tambora for the cold year that followed. Books on 1816 tell that global story. The local story is less well known, and it was far worse. On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom. It killed a large share of the island's people. Recovery took decades. The archaeology and the written records are still being pieced together.
+  summary: The world remembers Tambora for the cold year that followed. Books on 1816 tell that global story. The local story is less well known, and it was far worse. On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom.
+  intro: The world remembers Tambora for the cold year that followed. Books on 1816 tell that global story. The local story is less well known, and it was far worse. On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom.
   heading: What Happened to Sumbawa After Tambora?
 archetype: historical
 page_role: context_map
@@ -565,11 +564,10 @@ role_data:
   - The local story is less well known, and it was far worse.
   - On Sumbawa, in what is now Indonesia, the eruption destroyed towns and buried a kingdom.
   - It killed a large share of the island's people.
-  - Recovery took decades.
   heading: What Happened to Sumbawa After Tambora?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -585,11 +583,11 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/how-did-tambora-shape-climate-science/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Science Legacy</span><span class="article-branch-link-heading">How Did Tambora Shape Climate Science?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
+<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
+<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
 </ul>
 </section>
 </div>
@@ -598,7 +596,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp" | relative_url }}" alt="Overview image for Sumbawa Aftermath" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp" | relative_url }}" alt="The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 

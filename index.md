@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 15:26:49"
+last_modified_at: "2026-12-25 20:07:17"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -26,7 +26,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -379,7 +379,7 @@ social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Topic guide</p>
+<p class="home-structure-intro-kicker">History guide</p>
 <h1 class="home-structure-intro-title">Mount Tambora, 1815: The Eruption That Stole a Summer</h1>
 <p class="home-structure-intro-summary">How one Indonesian volcano chilled the world and reshaped 1816.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -396,10 +396,6 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Coverage</dt>
-<dd>1 topic</dd>
-</div>
-<div class="home-structure-stat">
 <dt>Length</dt>
 <dd>9 pages</dd>
 </div>
@@ -414,11 +410,80 @@ social_card_layout: image
 </dl>
 </section>
 
+<section class="ed-home ed-home--historical" data-editorial-home data-editorial-archetype="historical" aria-labelledby="ed-home-title">
+<header class="ed-home-head">
+<h2 class="ed-home-title" id="ed-home-title">Where to start with the evidence</h2>
+<p class="ed-home-lede">Begin with the overview and the chronology, then follow the causes, the primary sources and the people involved.</p>
+</header>
+<ol class="ed-home-route">
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-1-dark.svg' | relative_url }}" alt="In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}">Mount Tambora 1815 eruption and the Year Without a</a></h3>
+<p class="ed-home-card-summary">In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-Illustration-1-dark.svg' | relative_url }}" alt="Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}">Aerosol Cooling</a></h3>
+<p class="ed-home-card-summary">Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-Illustration-1-dark.svg' | relative_url }}" alt="The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}">Tambora Eruption</a></h3>
+<p class="ed-home-card-summary">The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-1-dark.svg' | relative_url }}" alt="Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/hunger-and-migration/' | relative_url }}">Hunger and Migration</a></h3>
+<p class="ed-home-card-summary">Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-Illustration-1-dark.svg' | relative_url }}" alt="Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/evidence-and-models/' | relative_url }}">Evidence and Models</a></h3>
+<p class="ed-home-card-summary">Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability.</p>
+</div>
+</article>
+</li>
+</ol>
+</section>
+
 <section class="home-adaptive-home home-adaptive-home--branch-explorer" data-home-archetype="branch-explorer" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="many" data-home-max-breadth="8" data-home-max-depth="1">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="8" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">The full archive</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-mount-tambora-1815-eruption-and-th-de9f94" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-mount-tambora-1815-eruption-and-th-de9f94">
@@ -437,7 +502,7 @@ social_card_layout: image
 </a>
 <span class="ct-node-badge" title="9 pages" aria-label="9 pages">9 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'mount-tambora-1815-eruption-and-the-year/' | relative_url }}" title="Tambora 1815" aria-label="Browse the topic hub for Tambora 1815">Browse the topic hub for Tambora 1815</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'mount-tambora-1815-eruption-and-the-year/' | relative_url }}" title="Tambora 1815" aria-label="See everything in Tambora 1815">See everything in Tambora 1815</a>
 </div>
 </div>
 </div>
@@ -457,7 +522,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}" title="How Did Tambora&#x27;s Haze Cool the Whole Planet? | Tambora 1815" aria-label="Browse the topic hub for Aerosol Cooling">Browse the topic hub for Aerosol Cooling</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}" title="How Did Tambora&#x27;s Haze Cool the Whole Planet? | Tambora 1815" aria-label="See everything in Aerosol Cooling">See everything in Aerosol Cooling</a>
 </div>
 </div>
 </div>
@@ -477,7 +542,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'evidence-and-models/' | relative_url }}" title="How Do We Know Tambora Caused the Year Without a Summer? | Tambora 1815" aria-label="Browse the topic hub for Evidence and Models">Browse the topic hub for Evidence and Models</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'evidence-and-models/' | relative_url }}" title="How Do We Know Tambora Caused the Year Without a Summer? | Tambora 1815" aria-label="See everything in Evidence and Models">See everything in Evidence and Models</a>
 </div>
 </div>
 </div>
@@ -497,7 +562,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'hunger-and-migration/' | relative_url }}" title="Who Paid the Price for the Year Without a Summer? | Tambora 1815" aria-label="Browse the topic hub for Hunger and Migration">Browse the topic hub for Hunger and Migration</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'hunger-and-migration/' | relative_url }}" title="Who Paid the Price for the Year Without a Summer? | Tambora 1815" aria-label="See everything in Hunger and Migration">See everything in Hunger and Migration</a>
 </div>
 </div>
 </div>
@@ -517,7 +582,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'how-did-tambora-shape-climate-science/' | relative_url }}" title="How Did Tambora Shape Climate Science? | Tambora 1815" aria-label="Browse the topic hub for Science Legacy">Browse the topic hub for Science Legacy</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'how-did-tambora-shape-climate-science/' | relative_url }}" title="How Did Tambora Shape Climate Science? | Tambora 1815" aria-label="See everything in Science Legacy">See everything in Science Legacy</a>
 </div>
 </div>
 </div>
@@ -537,7 +602,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'what-happened-to-sumbawa-after-tambora/' | relative_url }}" title="What Happened to Sumbawa After Tambora? | Tambora 1815" aria-label="Browse the topic hub for Sumbawa Aftermath">Browse the topic hub for Sumbawa Aftermath</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-happened-to-sumbawa-after-tambora/' | relative_url }}" title="What Happened to Sumbawa After Tambora? | Tambora 1815" aria-label="See everything in Sumbawa Aftermath">See everything in Sumbawa Aftermath</a>
 </div>
 </div>
 </div>
@@ -557,7 +622,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'what-happened-when-mount-tambora-blew/' | relative_url }}" title="What Happened When Mount Tambora Blew Apart? | Tambora 1815" aria-label="Browse the topic hub for Tambora Eruption">Browse the topic hub for Tambora Eruption</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-happened-when-mount-tambora-blew/' | relative_url }}" title="What Happened When Mount Tambora Blew Apart? | Tambora 1815" aria-label="See everything in Tambora Eruption">See everything in Tambora Eruption</a>
 </div>
 </div>
 </div>
@@ -577,7 +642,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'the-most-famous-literary-response/' | relative_url }}" title="How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron? | Tambora 1815" aria-label="Browse the topic hub for The Most Famous Literary Response To Tambora">Browse the topic hub for The Most Famous…</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'the-most-famous-literary-response/' | relative_url }}" title="How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron? | Tambora 1815" aria-label="See everything in The Most Famous Literary Response To Tambora">See everything in The Most Famous Literary…</a>
 </div>
 </div>
 </div>
@@ -597,7 +662,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'what-was-the-weather-like-in-1816/' | relative_url }}" title="What Was the Weather Like in 1816? | Tambora 1815" aria-label="Browse the topic hub for Weather and Records">Browse the topic hub for Weather and Records</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'what-was-the-weather-like-in-1816/' | relative_url }}" title="What Was the Weather Like in 1816? | Tambora 1815" aria-label="See everything in Weather and Records">See everything in Weather and Records</a>
 </div>
 </div>
 </div>
@@ -605,7 +670,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-mount-tambora-1815-eruption-and-th-de9f94", "kind": "root", "depth": 0, "level": 1, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94", "label": "Tambora 1815", "display_label": "Tambora 1815", "full_label": "Tambora 1815", "catchy_title": "Mount Tambora, 1815: The Eruption That Stole a Summer", "url": "{{ 'mount-tambora-1815-eruption-and-the-year/' | relative_url }}", "parent_id": "", "count": 9, "semantic_level": "root", "child_total": 8, "level_label": "Overview", "summary": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Tambora 1815"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-aerosol-cooling-2dd504", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504", "label": "Aerosol Cooling", "display_label": "Aerosol Cooling", "full_label": "How Did Tambora's Haze Cool the Whole Planet? | Tambora 1815", "catchy_title": "How Did Tambora's Haze Cool the Whole Planet?", "url": "{{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Aerosol Cooling"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-evidence-attribution-4f4578", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578", "label": "Evidence and Models", "display_label": "Evidence and Models", "full_label": "How Do We Know Tambora Caused the Year Without a Summer? | Tambora 1815", "catchy_title": "How Do We Know Tambora Caused the Year Without a Summer?", "url": "{{ 'evidence-and-models/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Evidence and Models"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-hunger-edc375", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375", "label": "Hunger and Migration", "display_label": "Hunger and Migration", "full_label": "Who Paid the Price for the Year Without a Summer? | Tambora 1815", "catchy_title": "Who Paid the Price for the Year Without a Summer?", "url": "{{ 'hunger-and-migration/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Hunger and Migration"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-climate-science-legacy-b2d3f4", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4", "label": "Science Legacy", "display_label": "Science Legacy", "full_label": "How Did Tambora Shape Climate Science? | Tambora 1815", "catchy_title": "How Did Tambora Shape Climate Science?", "url": "{{ 'how-did-tambora-shape-climate-science/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Science Legacy"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-sumbawa-local-aftermath-and-archaeology-d4f5b6", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6", "label": "Sumbawa Aftermath", "display_label": "Sumbawa Aftermath", "full_label": "What Happened to Sumbawa After Tambora? | Tambora 1815", "catchy_title": "What Happened to Sumbawa After Tambora?", "url": "{{ 'what-happened-to-sumbawa-after-tambora/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Sumbawa Aftermath"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-eruption-timeline-7b1430", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430", "label": "Tambora Eruption", "display_label": "Tambora Eruption", "full_label": "What Happened When Mount Tambora Blew Apart? | Tambora 1815", "catchy_title": "What Happened When Mount Tambora Blew Apart?", "url": "{{ 'what-happened-when-mount-tambora-blew/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Tambora Eruption"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-frankenstein-and-literary-aftermath-c3e4a5", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5", "label": "The Most Famous Literary Response To Tambora", "display_label": "The Most Famous Literary Response To Tambora", "full_label": "How Did Tambora's Summer Haunt Frankenstein and Byron? | Tambora 1815", "catchy_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?", "url": "{{ 'the-most-famous-literary-response/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for The Most Famous…", "cta_aria": "Browse the topic hub for The Most Famous Literary Response To Tambora"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-weather-records-1816-a1c2e3", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3", "label": "Weather and Records", "display_label": "Weather and Records", "full_label": "What Was the Weather Like in 1816? | Tambora 1815", "catchy_title": "What Was the Weather Like in 1816?", "url": "{{ 'what-was-the-weather-like-in-1816/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Weather and Records"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-mount-tambora-1815-eruption-and-th-de9f94", "kind": "root", "depth": 0, "level": 1, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94", "label": "Tambora 1815", "display_label": "Tambora 1815", "full_label": "Tambora 1815", "catchy_title": "Mount Tambora, 1815: The Eruption That Stole a Summer", "url": "{{ 'mount-tambora-1815-eruption-and-the-year/' | relative_url }}", "parent_id": "", "count": 9, "semantic_level": "root", "child_total": 8, "level_label": "Overview", "summary": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Tambora 1815"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-aerosol-cooling-2dd504", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504", "label": "Aerosol Cooling", "display_label": "Aerosol Cooling", "full_label": "How Did Tambora's Haze Cool the Whole Planet? | Tambora 1815", "catchy_title": "How Did Tambora's Haze Cool the Whole Planet?", "url": "{{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Aerosol Cooling"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-evidence-attribution-4f4578", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578", "label": "Evidence and Models", "display_label": "Evidence and Models", "full_label": "How Do We Know Tambora Caused the Year Without a Summer? | Tambora 1815", "catchy_title": "How Do We Know Tambora Caused the Year Without a Summer?", "url": "{{ 'evidence-and-models/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Evidence and Models"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-hunger-edc375", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375", "label": "Hunger and Migration", "display_label": "Hunger and Migration", "full_label": "Who Paid the Price for the Year Without a Summer? | Tambora 1815", "catchy_title": "Who Paid the Price for the Year Without a Summer?", "url": "{{ 'hunger-and-migration/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Hunger and Migration"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-climate-science-legacy-b2d3f4", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4", "label": "Science Legacy", "display_label": "Science Legacy", "full_label": "How Did Tambora Shape Climate Science? | Tambora 1815", "catchy_title": "How Did Tambora Shape Climate Science?", "url": "{{ 'how-did-tambora-shape-climate-science/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Science Legacy"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-sumbawa-local-aftermath-and-archaeology-d4f5b6", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6", "label": "Sumbawa Aftermath", "display_label": "Sumbawa Aftermath", "full_label": "What Happened to Sumbawa After Tambora? | Tambora 1815", "catchy_title": "What Happened to Sumbawa After Tambora?", "url": "{{ 'what-happened-to-sumbawa-after-tambora/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Sumbawa Aftermath"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-tambora-eruption-timeline-7b1430", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430", "label": "Tambora Eruption", "display_label": "Tambora Eruption", "full_label": "What Happened When Mount Tambora Blew Apart? | Tambora 1815", "catchy_title": "What Happened When Mount Tambora Blew Apart?", "url": "{{ 'what-happened-when-mount-tambora-blew/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Tambora Eruption"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-frankenstein-and-literary-aftermath-c3e4a5", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5", "label": "The Most Famous Literary Response To Tambora", "display_label": "The Most Famous Literary Response To Tambora", "full_label": "How Did Tambora's Summer Haunt Frankenstein and Byron? | Tambora 1815", "catchy_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?", "url": "{{ 'the-most-famous-literary-response/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 6, "summary": "How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in The Most Famous Literary…", "cta_aria": "See everything in The Most Famous Literary Response To Tambora"}, {"id": "node-mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-weather-records-1816-a1c2e3", "kind": "branch", "depth": 1, "level": 2, "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3", "label": "Weather and Records", "display_label": "Weather and Records", "full_label": "What Was the Weather Like in 1816? | Tambora 1815", "catchy_title": "What Was the Weather Like in 1816?", "url": "{{ 'what-was-the-weather-like-in-1816/' | relative_url }}", "parent_id": "node-mount-tambora-1815-eruption-and-th-de9f94", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 7, "summary": "How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?", "image": "{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Weather and Records"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

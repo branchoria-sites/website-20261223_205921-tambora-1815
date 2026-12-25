@@ -65,7 +65,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -462,9 +462,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: Mount Tambora 1815 eruption and the Year Without a
+  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: Mount Tambora 1815 eruption and the Year Without a
+  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -511,8 +511,8 @@ next_link:
   permalink: /how-did-tambora-shape-climate-science/
   short_title: Science Legacy
   heading_title: How Did Tambora Shape Climate Science?
-date: '2026-12-25 15:25:46'
-last_modified_at: '2026-12-25 15:25:46'
+date: '2026-12-25 20:06:13'
+last_modified_at: '2026-12-25 20:06:13'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp
@@ -530,8 +530,8 @@ overview_data:
   - Entitlement collapse — households that spent most of their income on food could no longer buy enough, even where grain existed.
   - Migration — families moved to find work, cheaper land or relief, internally and across the Atlantic.
   - Epidemic disease — typhus and dysentery spread through weakened, crowded and mobile populations, killing more people than hunger alone.
-  summary: 'The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed. Understanding the crisis therefore means following a chain rather than pointing at a thermometer: harvest loss, then price shock, then…'
-  intro: 'The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed. Understanding the crisis therefore means following a chain rather than pointing at a thermometer: harvest loss, then price shock, then…'
+  summary: The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed.
+  intro: The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed.
   heading: Who Paid the Price for the Year Without a Summer?
 archetype: historical
 page_role: context_map
@@ -617,7 +617,7 @@ role_data:
   heading: Who Paid the Price for the Year Without a Summer?
 source_count: 15
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -625,7 +625,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp" | relative_url }}" alt="Overview image for Hunger and Migration" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp" | relative_url }}" alt="Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -641,11 +641,11 @@ The cold, wet summer of 1816 ruined harvests across much of Europe and north-eas
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
+<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 <li><a href="{{ '/what-happened-to-sumbawa-after-tambora/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sumbawa Aftermath</span><span class="article-branch-link-heading">What Happened to Sumbawa After Tambora?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
 </ul>
 </section>
 </div>

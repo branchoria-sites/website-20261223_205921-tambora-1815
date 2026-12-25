@@ -66,7 +66,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -500,8 +500,8 @@ prev_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 15:26:07'
-last_modified_at: '2026-12-25 15:26:07'
+date: '2026-12-25 20:06:24'
+last_modified_at: '2026-12-25 20:06:24'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview-social-1dc6670ed4.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp
@@ -514,11 +514,11 @@ social_card_layout: image
 social_image_alt: Preview card for "What Was the Weather Like in 1816?", with A historical weather map of the North Atlantic and Europe for 1816, with rain clouds over fields and a frost-covered beside the title.
 overview_data:
   key_facts:
-  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements. They are precise for their locations but…
-  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied…'
+  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements.
+  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied reports from one newspaper to another.'
   - Natural proxies. Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
-  summary: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather. Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded…
-  intro: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather. Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded…
+  summary: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather.
+  intro: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather.
   heading: What Was the Weather Like in 1816?
 archetype: historical
 page_role: primary_sources
@@ -550,13 +550,13 @@ role_data:
     shows: Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
   count: 3
   key_facts:
-  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements. They are precise for their locations but…
-  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied…'
+  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements.
+  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied reports from one newspaper to another.'
   - Natural proxies. Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
   heading: What Was the Weather Like in 1816?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -564,7 +564,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp" | relative_url }}" alt="Overview image for Weather and Records" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp" | relative_url }}" alt="How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?</span></figcaption></figure>
 
 
 

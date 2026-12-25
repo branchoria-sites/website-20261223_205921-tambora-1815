@@ -65,7 +65,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -462,9 +462,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  title: Mount Tambora 1815 eruption and the Year Without a
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  short_title: Mount Tambora 1815 eruption and the Year Without a
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -514,8 +514,8 @@ next_link:
   permalink: /hunger-and-migration/
   short_title: Hunger and Migration
   heading_title: Who Paid the Price for the Year Without a Summer?
-date: '2026-12-25 15:25:40'
-last_modified_at: '2026-12-25 15:25:40'
+date: '2026-12-25 20:06:19'
+last_modified_at: '2026-12-25 20:06:19'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview-social-036ae82a0a.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview.webp
@@ -533,9 +533,8 @@ overview_data:
   - Translate sulfur into forcing using aerosol microphysics and radiative transfer in climate models.
   - Test attribution by comparing simulated cooling against that reconstructed anomaly and against competing causes.
   - Dating precision. Counting annual layers back to 1815 is accurate to roughly a year in most cores, but not always exactly one year, so the exact assignment of a peak to 1815 rather than 1816 can shift.
-  - Sulfate is not sulfur dioxide. Cores measure deposited sulfate, not the mass of sulfur injected into the stratosphere. Converting one to the other requires assumptions about transport, deposition efficiency and the balance between polar…
-  summary: 'Scientists cannot measure 1815 directly: there were no weather stations across most of the world, no satellites and no instruments on Sumbawa. The reconstruction therefore works as a four-step chain, and each link uses a different kind of evidence. Ice cores fix the date and the quantity of sulfate that reached the poles. Tree rings and documentary records establish how unusual the following summer was, and where.…'
-  intro: 'Scientists cannot measure 1815 directly: there were no weather stations across most of the world, no satellites and no instruments on Sumbawa. The reconstruction therefore works as a four-step chain, and each link uses a different kind of evidence. Ice cores fix the date and the quantity of sulfate that reached the poles. Tree rings and documentary records establish how unusual the following summer was, and where.…'
+  summary: 'Scientists cannot measure 1815 directly: there were no weather stations across most of the world, no satellites and no instruments on Sumbawa. The reconstruction therefore works as a four-step chain, and each link uses a different kind of evidence. Ice cores fix the date and the quantity of sulfate that reached the poles. Tree rings and documentary records establish how unusual the following summer was, and where.'
+  intro: 'Scientists cannot measure 1815 directly: there were no weather stations across most of the world, no satellites and no instruments on Sumbawa. The reconstruction therefore works as a four-step chain, and each link uses a different kind of evidence. Ice cores fix the date and the quantity of sulfate that reached the poles. Tree rings and documentary records establish how unusual the following summer was, and where.'
   heading: How Do We Know Tambora Caused the Year Without a Summer?
 archetype: historical
 page_role: cause_effect
@@ -584,11 +583,10 @@ role_data:
   - Translate sulfur into forcing using aerosol microphysics and radiative transfer in climate models.
   - Test attribution by comparing simulated cooling against that reconstructed anomaly and against competing causes.
   - Dating precision. Counting annual layers back to 1815 is accurate to roughly a year in most cores, but not always exactly one year, so the exact assignment of a peak to 1815 rather than 1816 can shift.
-  - Sulfate is not sulfur dioxide. Cores measure deposited sulfate, not the mass of sulfur injected into the stratosphere. Converting one to the other requires assumptions about transport, deposition efficiency and the balance between polar…
   heading: How Do We Know Tambora Caused the Year Without a Summer?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -596,7 +594,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 
 
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview.webp" | relative_url }}" alt="Overview image for Evidence and Models" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview.webp" | relative_url }}" alt="Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability." width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Overview illustration</span><span class="article-media-caption-text">Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability.</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -613,10 +611,10 @@ Scientists cannot measure 1815 directly: there were no weather stations across m
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
+<li><a href="{{ '/what-happened-to-sumbawa-after-tambora/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sumbawa Aftermath</span><span class="article-branch-link-heading">What Happened to Sumbawa After Tambora?</span></a></li>
 </ul>
 </section>
 </div>
