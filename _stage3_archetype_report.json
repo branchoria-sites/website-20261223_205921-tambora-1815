@@ -16,6 +16,13 @@
     },
     {
       "archetype": "historical",
+      "item_count": 6,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "What Happened to Sumbawa After Tambora?"
+    },
+    {
+      "archetype": "historical",
       "item_count": 4,
       "page_role": "cause_effect",
       "source": "front_matter",
@@ -37,6 +44,13 @@
     },
     {
       "archetype": "historical",
+      "item_count": 9,
+      "page_role": "cause_effect",
+      "source": "front_matter",
+      "title": "How Do We Know Tambora Caused the Year Without a Summer?"
+    },
+    {
+      "archetype": "historical",
       "item_count": 6,
       "page_role": "context_map",
       "source": "front_matter",
@@ -51,7 +65,7 @@
     }
   ],
   "role_counts": {
-    "cause_effect": 3,
+    "cause_effect": 5,
     "context_map": 1,
     "overview": 1,
     "primary_sources": 1,

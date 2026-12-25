@@ -520,8 +520,8 @@ next_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 03:42:22'
-last_modified_at: '2026-12-25 03:42:22'
+date: '2026-12-25 05:30:51'
+last_modified_at: '2026-12-25 05:30:51'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview-social-ea5b7c3536.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp
@@ -545,7 +545,7 @@ role_data:
     description: The paroxysm came on the evening of 10 April and continued into 11 April. Accounts describe an eruption column that rose to roughly 40 kilometres, high enough to enter the stratosphere, and ash that darkened the sky over a wide area for two days. The eruption was heard more than 2,000 kilometres away, on Sumatra and Java, and the sound was mistaken in some…
     significance: The human consequences on Sumbawa were concentrated in those hours.
   count: 2
-  heading: Mount Tambora 1815 eruption and th tambora eruption timeline
+  heading: What Happened When Mount Tambora Blew Apart?
 source_count: 21
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -607,7 +607,6 @@ The human consequences on Sumbawa were concentrated in those hours. Pyroclastic 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
 
 ### The mountain after: caldera collapse {#the-mountain-after-caldera-collapse}
 
@@ -645,7 +644,6 @@ The uncertainty is not a reason to ignore the numbers. It is a reason to present
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QYfBY1qgD2I" title="What Really Happened In The Year Without A Summer?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer">What Really Happened In The Year Without A Summer?</a></p><p class="youtube-embed-meta">Channel: History Peaks &amp; Pitfalls</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QYfBY1qgD2I">Open on YouTube</a></p></div></div></div>
 
 ## Reading the local record honestly {#reading-the-local-record-honestly}
 
@@ -655,7 +653,6 @@ Archaeology fills some gaps. The buried site excavated from 2004 provides direct
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Visualising the eruption's scale and destruction {#visualising-the-eruptions-scale-and-destruction}
 
@@ -681,316 +678,6 @@ A page on this subtopic benefits from visuals that show sequence and scale rathe
 Recent scholarship has refined the eruption's scale and consequences while confirming the broad sequence. Volcanological estimates of erupted volume and magma composition have been revised using deposit mapping and geochemistry<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.jstor.org/stable/3351140" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: JSTOR">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">JSTOR</span><span class="citation-popover-title">Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its...</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sciencedirect.com/science/article/pii/S0377027314002601" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Journal of Volcanology and Geothermal Research, 2014">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Journal of Volcanology and Geothermal Research, 2014</span><span class="citation-popover-title">New estimates of the 1815 Tambora eruption volume</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Geophysical Research Letters, 2004">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Geophysical Research Letters, 2004</span><span class="citation-popover-title">Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora</span></span></span>, and the Smithsonian's Global Volcanism Program records Tambora's VEI 7 classification and compares it with other large Holocene eruptions<span class="citation-chip-wrap"><a class="citation-chip" href="https://volcano.si.edu/volcano.cfm?vn=264040" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Smithsonian Institution Global Volcanism Program">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Smithsonian Institution Global Volcanism Program</span><span class="citation-popover-title">Tambora</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Smithsonian Institution Global Volcanism Program">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Smithsonian Institution Global Volcanism Program</span><span class="citation-popover-title">Volcanic Explosivity Index (VEI</span></span></span>. NASA's Earth Observatory image makes the present caldera's dimensions visible<span class="citation-chip-wrap"><a class="citation-chip" href="https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: NASA Earth Observatory, 2009">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NASA Earth Observatory, 2009</span><span class="citation-popover-title">Mount Tambora Volcano, Sumbawa Island, Indonesia</span></span></span>.
 
 Historians and archaeologists have also enriched the local story. Excavations on Sumbawa revealed a buried settlement often called a Pompeii of the East<span class="citation-chip-wrap"><a class="citation-chip" href="https://news.bbc.co.uk/2/hi/science/nature/4748902.stm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: BBC News, 2006">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC News, 2006</span><span class="citation-popover-title">Pompeii of the East discovered</span></span></span>, while reporting at the time documented the discovery of a lost kingdom and the human cost of the eruption<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: The Guardian, 2006">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Guardian, 2006</span><span class="citation-popover-title">Scientists find lost civilisation buried by volcano</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: The New York Times, 2006">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The New York Times, 2006</span><span class="citation-popover-title">Under an 1815 Volcano Eruption, Remains of a Lost Kingdom</span></span></span>. University and museum researchers continue to study the tambora language and the archaeology of the buried culture<span class="citation-chip-wrap"><a class="citation-chip" href="http://www.uri.edu/news/releases/index.php?id=3467" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: University of Rhode Island, 2006">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Rhode Island, 2006</span><span class="citation-popover-title">URI volcanologist discovers lost kingdom of Tambora</span></span></span>, and accessible summaries place the event alongside the broader environmental history of the period<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Climate in Arts and History, Smith College">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate in Arts and History, Smith College</span><span class="citation-popover-title">The Eruption of Mount Tambora (1815-1818</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/place/Mount-Tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Encyclopaedia Britannica">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">Mount Tambora \&#124; Location, Eruptions, Map, &amp; Facts</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Encyclopaedia Britannica">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">What happened during Mount Tambora&#x27;s 1815 eruption?</span></span></span>. The exact death toll remains a reconstruction, but the combination of volcanological, archaeological and archival evidence makes Tambora one of the most thoroughly documented eruptions in history. The timeline is therefore not just a list of dates: it is the anchor for every later claim about climate, migration and cultural memory.
-
-<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
-<div class="fr-section-shell">
-<div class="fr-section-header">
-<div class="fr-section-heading">
-<p class="fr-section-kicker">eBay marketplace picks</p>
-<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
-</div>
-
-<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
-
-<div class="fr-ebay-market-toolbar">
-<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
-<div class="fr-ebay-market-picker">
-<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
-<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
-<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
-<span data-ebay-trigger-market-label>UK</span>
-</button>
-<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
-<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
-</select>
-<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
-<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
-</div>
-</div>
-</div>
-</div>
-
-<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
-<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="geology poster -book -books" data-ebay-reference="what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book" target="_blank" rel="sponsored nofollow noopener noreferrer">geology poster</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
-<div class="fr-books-grid">
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-22T12:17:25Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/206237536790?_skw=geology+poster+-book+-books&amp;hash=item3004b71216%3Ag%3AfWYAAeSwaERp8HeC&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKHfnqu5gKB7qCcGAKnSlrngDJ13GYeGi2RysKT3KfQ3KTE38cCQziJCLMM%2BY6XVCIjIbhsb3%2BnEnd%2BpKs4e%2BxzcD1WaNO4npTitkgNk90dV1gmXZelJ23xh4PLZHdSInH5vJrl6O0Qr4gcLs%2Bs1gPVZzJcVkdnImUs2U33XsYBczZrC9Tpe5r7oXKyhFAZUwrU%2B3RcoZiRm4WwS4nswGcWnAarXla9BpBUvwDE65s7T7iI8eD0q2VwJJez%2Bly%2BA3YIzjBdrerBtPPqoEktU4Koal2ReOFfGHJZH00FrnmtmH0nGQ3O%2BS1Jsj2V8bVI4%2BE%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: London Museum Practical Geology Underground Tourism Travel Giclée Print Poster"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/7626c440a222ac702f4c.jpg' | relative_url }}" alt="Listing image for London Museum Practical Geology Underground Tourism Travel Giclée Print Poster" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/206237536790?_skw=geology+poster+-book+-books&amp;hash=item3004b71216%3Ag%3AfWYAAeSwaERp8HeC&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKHfnqu5gKB7qCcGAKnSlrngDJ13GYeGi2RysKT3KfQ3KTE38cCQziJCLMM%2BY6XVCIjIbhsb3%2BnEnd%2BpKs4e%2BxzcD1WaNO4npTitkgNk90dV1gmXZelJ23xh4PLZHdSInH5vJrl6O0Qr4gcLs%2Bs1gPVZzJcVkdnImUs2U33XsYBczZrC9Tpe5r7oXKyhFAZUwrU%2B3RcoZiRm4WwS4nswGcWnAarXla9BpBUvwDE65s7T7iI8eD0q2VwJJez%2Bly%2BA3YIzjBdrerBtPPqoEktU4Koal2ReOFfGHJZH00FrnmtmH0nGQ3O%2BS1Jsj2V8bVI4%2BE%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">London Museum Practical Geology Underground Tourism Travel Giclée Print Poster</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 24.95</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: mintprint77 (100.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/206237536790?_skw=geology+poster+-book+-books&amp;hash=item3004b71216%3Ag%3AfWYAAeSwaERp8HeC&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKHfnqu5gKB7qCcGAKnSlrngDJ13GYeGi2RysKT3KfQ3KTE38cCQziJCLMM%2BY6XVCIjIbhsb3%2BnEnd%2BpKs4e%2BxzcD1WaNO4npTitkgNk90dV1gmXZelJ23xh4PLZHdSInH5vJrl6O0Qr4gcLs%2Bs1gPVZzJcVkdnImUs2U33XsYBczZrC9Tpe5r7oXKyhFAZUwrU%2B3RcoZiRm4WwS4nswGcWnAarXla9BpBUvwDE65s7T7iI8eD0q2VwJJez%2Bly%2BA3YIzjBdrerBtPPqoEktU4Koal2ReOFfGHJZH00FrnmtmH0nGQ3O%2BS1Jsj2V8bVI4%2BE%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-22T12:17:25Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/397813530979?_skw=geology+poster+-book+-books&amp;hash=item5c9f88c163%3Ag%3AWrcAAeSwyiVp1TU1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL4htnbRkcYXyYba3bMRxkqrjXVVDFJKXY9BC4bQDLMKMZOEVJrId6V4MvqiybptLCe1s%2BjmPJNeKQ3PnnPGMSnXdaX3fuSHsDrX9wqW4P3%2FgqkuWvYlkNBgIzyfeWNx1c5DVSrAx6PdBmEHITeakO%2BwEpWfjNCSb9z2jq14020EcaH66D6zNQVpyxOP0jGEgPpat0i6cUsYAUweD1z41oFQHIuavr2%2BWydhjs9HeJuPCxJucubEcJ5bHh%2B2vtQZPOh2lSa2NLB5ntRJZPalB11RlAT7zix146zIQf8tBIT%2FQUog%2BZgakZ%2BIAWZMQNeBS0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Wait I See A Rock Geologist Geology Framed Wall Art Poster Canvas Print Picture"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/80e708ef92f6e25e0dee.jpg' | relative_url }}" alt="Listing image for Wait I See A Rock Geologist Geology Framed Wall Art Poster Canvas Print Picture" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/397813530979?_skw=geology+poster+-book+-books&amp;hash=item5c9f88c163%3Ag%3AWrcAAeSwyiVp1TU1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL4htnbRkcYXyYba3bMRxkqrjXVVDFJKXY9BC4bQDLMKMZOEVJrId6V4MvqiybptLCe1s%2BjmPJNeKQ3PnnPGMSnXdaX3fuSHsDrX9wqW4P3%2FgqkuWvYlkNBgIzyfeWNx1c5DVSrAx6PdBmEHITeakO%2BwEpWfjNCSb9z2jq14020EcaH66D6zNQVpyxOP0jGEgPpat0i6cUsYAUweD1z41oFQHIuavr2%2BWydhjs9HeJuPCxJucubEcJ5bHh%2B2vtQZPOh2lSa2NLB5ntRJZPalB11RlAT7zix146zIQf8tBIT%2FQUog%2BZgakZ%2BIAWZMQNeBS0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Wait I See A Rock Geologist Geology Framed Wall Art Poster Canvas Print Picture</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 24.95</span><span class="fr-listing-shipping">Shipping GBP 4.95</span><span>New</span><span>Seller: nobleart (98.9% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/397813530979?_skw=geology+poster+-book+-books&amp;hash=item5c9f88c163%3Ag%3AWrcAAeSwyiVp1TU1&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiL4htnbRkcYXyYba3bMRxkqrjXVVDFJKXY9BC4bQDLMKMZOEVJrId6V4MvqiybptLCe1s%2BjmPJNeKQ3PnnPGMSnXdaX3fuSHsDrX9wqW4P3%2FgqkuWvYlkNBgIzyfeWNx1c5DVSrAx6PdBmEHITeakO%2BwEpWfjNCSb9z2jq14020EcaH66D6zNQVpyxOP0jGEgPpat0i6cUsYAUweD1z41oFQHIuavr2%2BWydhjs9HeJuPCxJucubEcJ5bHh%2B2vtQZPOh2lSa2NLB5ntRJZPalB11RlAT7zix146zIQf8tBIT%2FQUog%2BZgakZ%2BIAWZMQNeBS0%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-22T12:17:25Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/237145485104?_skw=geology+poster+-book+-books&amp;hash=item3736f8ef30%3Ag%3ALF8AAeSw1dtqzkOl&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ0VgvcfNBUkQzshdKIgZFS2m2QP5t4urujEIpPv5Z1X6ixpQagiB60AzCY6gWGi3ZWrxtG6LW425uxiUkGz3rcqXqpjmd96%2FdJnNS0EyjnyvJ5CV5Tn%2BfJJ%2FzgGaWWVLWedwuM%2BvyQ6lruor0%2BZuVZOp9q5hkFnz8Ffl1yld3ObhQmLidI%2Fp9hPclZdEyGqISfsZpZhgxb7zAy%2FLvvLF54dXlGGv7iKf3IXRg8oGgRNnhdlfFfalhck3N6WJDy%2BWbab05tnbXZOkHDl%2B%2BWEVfPuWq3KlqkGaorJLx%2FY9lRz9plTddSHqUU8HOBPXfbTsM%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Tectonic Plates World Map Moving Plates Geology Poster Print Framed Canvas"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/dbcb64beb846eef254a3.jpg' | relative_url }}" alt="Listing image for Tectonic Plates World Map Moving Plates Geology Poster Print Framed Canvas" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/237145485104?_skw=geology+poster+-book+-books&amp;hash=item3736f8ef30%3Ag%3ALF8AAeSw1dtqzkOl&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ0VgvcfNBUkQzshdKIgZFS2m2QP5t4urujEIpPv5Z1X6ixpQagiB60AzCY6gWGi3ZWrxtG6LW425uxiUkGz3rcqXqpjmd96%2FdJnNS0EyjnyvJ5CV5Tn%2BfJJ%2FzgGaWWVLWedwuM%2BvyQ6lruor0%2BZuVZOp9q5hkFnz8Ffl1yld3ObhQmLidI%2Fp9hPclZdEyGqISfsZpZhgxb7zAy%2FLvvLF54dXlGGv7iKf3IXRg8oGgRNnhdlfFfalhck3N6WJDy%2BWbab05tnbXZOkHDl%2B%2BWEVfPuWq3KlqkGaorJLx%2FY9lRz9plTddSHqUU8HOBPXfbTsM%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Tectonic Plates World Map Moving Plates Geology Poster Print Framed Canvas</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 3.99</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: paradiseposters (99.3% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/237145485104?_skw=geology+poster+-book+-books&amp;hash=item3736f8ef30%3Ag%3ALF8AAeSw1dtqzkOl&amp;amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ0VgvcfNBUkQzshdKIgZFS2m2QP5t4urujEIpPv5Z1X6ixpQagiB60AzCY6gWGi3ZWrxtG6LW425uxiUkGz3rcqXqpjmd96%2FdJnNS0EyjnyvJ5CV5Tn%2BfJJ%2FzgGaWWVLWedwuM%2BvyQ6lruor0%2BZuVZOp9q5hkFnz8Ffl1yld3ObhQmLidI%2Fp9hPclZdEyGqISfsZpZhgxb7zAy%2FLvvLF54dXlGGv7iKf3IXRg8oGgRNnhdlfFfalhck3N6WJDy%2BWbab05tnbXZOkHDl%2B%2BWEVfPuWq3KlqkGaorJLx%2FY9lRz9plTddSHqUU8HOBPXfbTsM%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-22T12:17:25Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/366804278884?_skw=geology+poster+-book+-books&amp;hash=item55673d1e64%3Ag%3ALZkAAeSwm95q9Zzy&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: A3 British Minerals &amp; Crystals Identification Chart Vintage Style Geology Poster"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/3194e6d4e5f921bf01af.jpg' | relative_url }}" alt="Listing image for A3 British Minerals &amp; Crystals Identification Chart Vintage Style Geology Poster" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/366804278884?_skw=geology+poster+-book+-books&amp;hash=item55673d1e64%3Ag%3ALZkAAeSwm95q9Zzy&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">A3 British Minerals &amp; Crystals Identification Chart Vintage Style Geology Poster</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 12.99</span><span class="fr-listing-shipping">Shipping GBP 2.70</span><span>New</span><span>Seller: simplycloset (99.0% positive)</span><span>Located in: UK</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/366804278884?_skw=geology+poster+-book+-books&amp;hash=item55673d1e64%3Ag%3ALZkAAeSwm95q9Zzy&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="geology poster -book -books" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-</div>
-
-<div class="fr-section-footer">
-<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=geology+poster+-book+-books&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="geology poster -book -books" data-ebay-reference="what-happened-when-mount-tambora-blew-what-happened-when-mount-tambora-blew-apart-mount-tambora-geology-poster-book-book" target="_blank" rel="sponsored nofollow noopener noreferrer">
-          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
-</a>
-<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Tambora 1815 and the Year Without a Summer may earn a commission if you purchase through outbound eBay links.</p>
-</div>
-</div>
-</div>
-
-<script type="text/javascript">
-(function () {
-  if (window.PhoenixAffiliateLocation) return;
-  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
-  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
-  function normalize(value) {
-    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function localeMatches() {
-    var languages = [];
-    var exactMarket = '';
-    var languageMarket = '';
-    try {
-      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
-      else if (navigator.language) languages = [navigator.language];
-    } catch (err) {}
-    for (var i = 0; i< languages.length; i += 1) {
-      var normalized = normalize(languages[i]);
-      if (!normalized) continue;
-      if (localeMarketMap[normalized]) {
-        exactMarket = localeMarketMap[normalized];
-        break;
-      }
-      var languageOnly = normalized.split('-')[0];
-      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
-    }
-    return { exact: exactMarket, language: languageMarket };
-  }
-  function inferFromLocale() {
-    var matches = localeMatches();
-    return matches.exact || matches.language || '';
-  }
-  function inferFromTimezone() {
-    var tz = '';
-    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
-    if (!tz) return '';
-    for (var i = 0; i< timezoneRules.length; i += 1) {
-      var rule = timezoneRules[i] || {};
-      try {
-        if (new RegExp(rule.pattern).test(tz)) return rule.market;
-      } catch (err) {}
-    }
-    return '';
-  }
-  function inferMarket(available, options) {
-    available = Array.isArray(available) ? available : [];
-    options = options || {};
-    var storageKey = options.storageKey || 'phoenix-affiliate-market';
-    try {
-      var saved = window.localStorage && localStorage.getItem(storageKey);
-      if (saved && available.indexOf(saved) >= 0) return saved;
-    } catch (err) {}
-    var timezoneMarket = inferFromTimezone();
-    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
-    var localeMarkets = localeMatches();
-    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
-    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
-    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
-    return available[0] || '';
-  }
-  window.PhoenixAffiliateLocation = {
-    normalize: normalize,
-    inferMarket: inferMarket,
-    inferFromLocale: inferFromLocale,
-    inferFromTimezone: inferFromTimezone
-  };
-})();
-</script>
-<script type="text/javascript">
-(function () {
-  var sections = document.querySelectorAll('[data-ebay-localized-links]');
-  if (!sections.length) return;
-  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
-  var defaultMarket = "EBAY_GB";
-  function encodeQuery(value) {
-    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
-  }
-  function buildUrl(query, reference, marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket];
-    if (!cfg) return '#';
-    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
-    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
-    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
-    var params = [];
-    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
-    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
-    params.push('mkevt=1');
-    params.push('mkcid=1');
-    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
-    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
-    return url + joiner + params.join('&');
-  }
-  function domainLabel(marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket] || {};
-    return cfg.domain_label || 'eBay';
-  }
-  function flagClass(marketId) {
-    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function closeMenu(section) {
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var picker = section.querySelector('.fr-ebay-market-picker');
-    if (menu) menu.hidden = true;
-    if (trigger) trigger.setAttribute('aria-expanded', 'false');
-    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
-  }
-  function availableMarkets(section) {
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      return Array.prototype.slice.call(select.options)
-        .map(function (option) { return option.value; })
-        .filter(function (marketId) { return !!markets[marketId]; });
-    }
-    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
-      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
-      .filter(function (marketId) { return !!markets[marketId]; });
-  }
-  function applyMarket(section, marketId, persist) {
-    var available = availableMarkets(section);
-    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
-      var query = link.getAttribute('data-ebay-query') || '';
-      var reference = link.getAttribute('data-ebay-reference') || '';
-      link.setAttribute('href', buildUrl(query, reference, marketId));
-    });
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
-    var selectedText = marketId;
-    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
-      flag.className = flagClass(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
-      label.textContent = domainLabel(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      var active = button.getAttribute('data-ebay-market-button') === marketId;
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    section.setAttribute('data-ebay-selected-market', marketId);
-    if (persist) {
-      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
-    }
-    closeMenu(section);
-  }
-  sections.forEach(function (section) {
-    if (section.getAttribute('data-ebay-localized-init') === '1') return;
-    section.setAttribute('data-ebay-localized-init', '1');
-    var available = availableMarkets(section);
-    var marketId = defaultMarket;
-    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
-      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
-        storageKey: 'phoenix-ebay-market',
-        defaultMarket: defaultMarket
-      });
-    } else if (available.indexOf(defaultMarket)< 0) {
-      marketId = available[0] || defaultMarket;
-    }
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      select.addEventListener('change', function () {
-        applyMarket(section, select.value, true);
-      });
-    }
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    if (trigger && menu) {
-      trigger.addEventListener('click', function (event) {
-        event.stopPropagation();
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
-        menu.hidden = expanded;
-        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        var picker = trigger.closest('.fr-ebay-market-picker');
-        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
-      });
-      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.stopPropagation();
-          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
-        });
-      });
-      document.addEventListener('click', function () { closeMenu(section); });
-    }
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      button.addEventListener('click', function () {
-        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
-      });
-    });
-    applyMarket(section, marketId, false);
-  });
-})();
-</script>
-</section>
 
 ## Endnotes {#endnotes}
 

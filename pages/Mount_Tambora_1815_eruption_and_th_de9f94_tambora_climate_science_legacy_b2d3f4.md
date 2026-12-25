@@ -503,8 +503,8 @@ next_link:
   permalink: /what-happened-to-sumbawa-after-tambora/
   short_title: Sumbawa Aftermath
   heading_title: What Happened to Sumbawa After Tambora?
-date: '2026-12-25 03:42:43'
-last_modified_at: '2026-12-25 03:42:43'
+date: '2026-12-25 05:31:18'
+last_modified_at: '2026-12-25 05:31:18'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
@@ -544,7 +544,7 @@ role_data:
     consequence: ''
     evidence: Combining ice cores and tree rings produced a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context.
   count: 6
-  heading: Mount Tambora 1815 eruption and th tambora climate science legacy
+  heading: How Did Tambora Shape Climate Science?
 source_count: 17
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -596,7 +596,6 @@ The classic 1984 analysis of the 1815 eruption assembled deposit maps, historica
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
 
 ## Ice cores, tree rings and the dating revolution {#ice-cores-tree-rings-and-the-dating-revolution}
 
@@ -643,7 +642,6 @@ Modern scientific agencies and assessments still treat volcanic eruptions as a s
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

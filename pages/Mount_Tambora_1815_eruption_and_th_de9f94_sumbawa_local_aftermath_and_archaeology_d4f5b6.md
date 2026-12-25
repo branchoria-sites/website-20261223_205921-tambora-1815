@@ -506,8 +506,8 @@ next_link:
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
-date: '2026-12-25 03:43:06'
-last_modified_at: '2026-12-25 03:43:06'
+date: '2026-12-25 05:31:36'
+last_modified_at: '2026-12-25 05:31:36'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview-social-0dd5a86e0b.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp
@@ -518,6 +518,36 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_af
 share_hook: 'The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.'
 social_card_layout: image
 social_image_alt: Preview card for "What Happened to Sumbawa After Tambora?", with An archaeological excavation on a tropical volcanic slope with charred timber posts, broken pottery and ash layers, a beside the title.
+archetype: historical
+page_role: cause_effect
+role_data:
+  chains:
+  - cause: Visualising the local aftermath
+    effect: A map of Sumbawa showing the caldera, buried sites and ash-fall footprint, with the extent of audible explosions marked.
+    consequence: ''
+    evidence: A map of Sumbawa showing the caldera, buried sites and ash-fall footprint, with the extent of audible explosions marked.
+  - cause: Visualising the local aftermath
+    effect: An archaeological cutaway of the buried settlement showing ash and pumice layers above household remains.
+    consequence: ''
+    evidence: An archaeological cutaway of the buried settlement showing ash and pumice layers above household remains.
+  - cause: Visualising the local aftermath
+    effect: A timeline from April 1815 through the 1810s, separating eruption impacts, famine and the slow return of agriculture.
+    consequence: ''
+    evidence: A timeline from April 1815 through the 1810s, separating eruption impacts, famine and the slow return of agriculture.
+  - cause: Visualising the local aftermath
+    effect: A before-and-after caldera profile comparing the pre-1815 cone with the modern rim.
+    consequence: ''
+    evidence: A before-and-after caldera profile comparing the pre-1815 cone with the modern rim.
+  - cause: Visualising the local aftermath
+    effect: A source-perspective diagram distinguishing colonial reports, archaeological evidence and local memory, and noting their limits.
+    consequence: ''
+    evidence: A source-perspective diagram distinguishing colonial reports, archaeological evidence and local memory, and noting their limits.
+  - cause: Indonesian and international scholars have
+    effect: read the colonial archive critically, supplementing it with archaeology, oral tradition and volcanological fieldwork.
+    consequence: ''
+    evidence: Indonesian and international scholars have therefore read the colonial archive critically, supplementing it with archaeology, oral tradition and volcanological fieldwork.
+  count: 6
+  heading: What Happened to Sumbawa After Tambora?
 source_count: 18
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

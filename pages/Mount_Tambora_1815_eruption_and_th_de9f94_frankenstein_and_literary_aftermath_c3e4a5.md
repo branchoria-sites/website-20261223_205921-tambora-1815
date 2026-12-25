@@ -506,8 +506,8 @@ next_link:
   permalink: /what-was-the-weather-like-in-1816/
   short_title: Weather and Records
   heading_title: What Was the Weather Like in 1816?
-date: '2026-12-25 03:42:56'
-last_modified_at: '2026-12-25 03:42:56'
+date: '2026-12-25 05:31:26'
+last_modified_at: '2026-12-25 05:31:26'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview-social-2a7f0a7ff9.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp
@@ -555,7 +555,7 @@ role_data:
     consequence: ''
     evidence: The Tambora–Frankenstein connection endures because it links a global physical event to an intimate creative moment.
   count: 8
-  heading: Mount Tambora 1815 eruption and th frankenstein and literary aftermath
+  heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 source_count: 17
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

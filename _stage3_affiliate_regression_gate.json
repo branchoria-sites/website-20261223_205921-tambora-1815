@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:44:23",
+  "generated_at": "2026-12-25T05:33:06",
   "passed": true,
   "baseline": {
     "article_pages": 10,
@@ -140,5 +140,8 @@
     }
   },
   "shared_pages_compared": 10,
-  "regressions": []
+  "regressions": [],
+  "commerce_intent": null,
+  "commerce_intent_reason": "no_brief",
+  "waived_commerce_findings": []
 }

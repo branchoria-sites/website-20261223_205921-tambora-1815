@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 03:43:25"
+last_modified_at: "2026-12-25 05:31:51"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -24,6 +24,9 @@ toc_items:
   - level: 2
     text: "Changes"
     id: "changes"
+  - level: 2
+    text: "Questions"
+    id: "questions"
 ---
 Tambora 1815 is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 
@@ -41,7 +44,7 @@ Pages may embed YouTube video players. When a page with an embedded player loads
 
 ## Affiliate links and advertising cookies {#affiliate-links-and-advertising-cookies}
 
-Some outbound links to retailers are affiliate links. Following them may set cookies used to attribute a purchase to this site, which can earn us a commission at no additional cost to you. Retailer sites have their own privacy policies once you leave this site. See the [Affiliate & AI Disclosure](../disclosure/) for details.
+Outbound links to retailers are ordinary links and are not affiliate-tracked by this site, so following them does not set affiliate cookies or earn this site a commission. Retailer sites have their own privacy policies once you leave this site. See the [Affiliate & AI Disclosure](../disclosure/) for details.
 
 ## What we do not do {#what-we-do-not-do}
 
@@ -50,3 +53,6 @@ We do not sell personal information, we do not run user profiles or newsletters,
 ## Changes {#changes}
 
 This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-25.
+## Questions {#questions}
+
+If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website-20261223_205921-tambora-1815/issues).
