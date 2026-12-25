@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T13:06:00.653886Z",
+  "generated_at_utc": "2026-12-25T15:28:04.510897Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 10,
@@ -22,7 +22,7 @@
     "unresolved_inline_internal_target_count": 0,
     "related_report_edge_count": 45,
     "related_report_cross_root_edge_count": 0,
-    "related_report_target_page_count": 8,
+    "related_report_target_page_count": 9,
     "visible_pages_with_related_report_panel": 9,
     "visible_pages_without_related_report_panel": 1,
     "related_report_panel_coverage_percent": 90.0,
@@ -124,37 +124,43 @@
         "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "title": "Hunger and Migration",
         "permalink": "/hunger-and-migration/",
-        "related_panel_inbound_count": 8
-      },
-      {
-        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
-        "title": "Weather and Records",
-        "permalink": "/what-was-the-weather-like-in-1816/",
-        "related_panel_inbound_count": 8
-      },
-      {
-        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94",
-        "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
-        "permalink": "/mount-tambora-1815-eruption-and-the-year/",
-        "related_panel_inbound_count": 4
-      },
-      {
-        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "title": "Sumbawa Aftermath",
-        "permalink": "/what-happened-to-sumbawa-after-tambora/",
-        "related_panel_inbound_count": 4
+        "related_panel_inbound_count": 7
       },
       {
         "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
         "title": "Tambora Eruption",
         "permalink": "/what-happened-when-mount-tambora-blew/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+        "title": "Weather and Records",
+        "permalink": "/what-was-the-weather-like-in-1816/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94",
+        "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
+        "permalink": "/mount-tambora-1815-eruption-and-the-year/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+        "title": "Sumbawa Aftermath",
+        "permalink": "/what-happened-to-sumbawa-after-tambora/",
         "related_panel_inbound_count": 3
       },
       {
         "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
         "title": "Aerosol Cooling",
         "permalink": "/how-did-tamboras-haze-cool-the-whole/",
-        "related_panel_inbound_count": 2
+        "related_panel_inbound_count": 1
+      },
+      {
+        "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+        "title": "Science Legacy",
+        "permalink": "/how-did-tambora-shape-climate-science/",
+        "related_panel_inbound_count": 1
       }
     ],
     "unresolved_inline_internal_targets": [],
@@ -782,11 +788,6 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
-        "type": "related_report"
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
         "type": "related_report"
       },
@@ -806,8 +807,18 @@
         "type": "related_report"
       },
       {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report"
       },
       {
@@ -823,11 +834,6 @@
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
-        "type": "related_report"
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
         "type": "related_report"
       },
       {
@@ -857,7 +863,12 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
         "type": "related_report"
       },
       {
@@ -872,12 +883,12 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "type": "related_report"
       },
       {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "type": "related_report"
       },
       {
@@ -887,17 +898,12 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
-        "type": "related_report"
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report"
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report"
       },
       {
@@ -907,27 +913,27 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report"
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+        "type": "related_report"
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report"
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "type": "related_report"
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
-        "type": "related_report"
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report"
       }
     ],
@@ -1156,12 +1162,6 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
         "type": "related_report",
         "cross_root": false
@@ -1185,8 +1185,20 @@
         "cross_root": false
       },
       {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report",
         "cross_root": false
       },
@@ -1205,12 +1217,6 @@
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
         "type": "related_report",
         "cross_root": false
       },
@@ -1246,7 +1252,13 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
         "type": "related_report",
         "cross_root": false
       },
@@ -1264,13 +1276,13 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
         "type": "related_report",
         "cross_root": false
       },
@@ -1282,19 +1294,13 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report",
         "cross_root": false
       },
@@ -1306,31 +1312,31 @@
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+        "to": "Mount_Tambora_1815_eruption_and_th_de9f94",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
         "to": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
-        "to": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578",
         "type": "related_report",
         "cross_root": false
       }

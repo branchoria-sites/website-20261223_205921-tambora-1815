@@ -16,7 +16,7 @@
     },
     {
       "archetype": "historical",
-      "item_count": 3,
+      "item_count": 4,
       "page_role": "context_map",
       "source": "front_matter",
       "title": "What Happened to Sumbawa After Tambora?"
@@ -30,14 +30,7 @@
     },
     {
       "archetype": "historical",
-      "item_count": 1,
-      "page_role": "cause_effect",
-      "source": "front_matter",
-      "title": "How Did Tambora Shape Climate Science?"
-    },
-    {
-      "archetype": "historical",
-      "item_count": 2,
+      "item_count": 9,
       "page_role": "timeline",
       "source": "front_matter",
       "title": "What Happened When Mount Tambora Blew Apart?"
@@ -65,7 +58,7 @@
     }
   ],
   "role_counts": {
-    "cause_effect": 4,
+    "cause_effect": 3,
     "context_map": 2,
     "overview": 1,
     "primary_sources": 1,

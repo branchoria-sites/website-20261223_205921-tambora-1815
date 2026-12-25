@@ -4,7 +4,7 @@
    "id": "/mount-tambora-1815-eruption-and-the-year/",
    "label": "Mount Tambora, 1815: The Eruption That Stole a Summer",
    "kind": "page",
-   "words": 2746
+   "words": 2868
   },
   {
    "id": "/the-most-famous-literary-response/",
@@ -16,43 +16,43 @@
    "id": "/what-happened-to-sumbawa-after-tambora/",
    "label": "What Happened to Sumbawa After Tambora?",
    "kind": "page",
-   "words": 693
+   "words": 650
   },
   {
    "id": "/how-did-tamboras-haze-cool-the-whole/",
    "label": "How Did Tambora's Haze Cool the Whole Planet?",
    "kind": "page",
-   "words": 1549
+   "words": 1544
   },
   {
    "id": "/how-did-tambora-shape-climate-science/",
    "label": "How Did Tambora Shape Climate Science?",
    "kind": "page",
-   "words": 730
+   "words": 821
   },
   {
    "id": "/what-happened-when-mount-tambora-blew/",
    "label": "What Happened When Mount Tambora Blew Apart?",
    "kind": "page",
-   "words": 1632
+   "words": 1810
   },
   {
    "id": "/evidence-and-models/",
    "label": "How Do We Know Tambora Caused the Year Without a Summer?",
    "kind": "page",
-   "words": 1663
+   "words": 1869
   },
   {
    "id": "/hunger-and-migration/",
    "label": "Who Paid the Price for the Year Without a Summer?",
    "kind": "page",
-   "words": 1628
+   "words": 1751
   },
   {
    "id": "/what-was-the-weather-like-in-1816/",
    "label": "What Was the Weather Like in 1816?",
    "kind": "page",
-   "words": 864
+   "words": 1012
   }
  ],
  "edges": [
@@ -108,7 +108,7 @@
   },
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://en.wikipedia.org/wiki/Mount_Tambora",
+   "target": "https://www.usgs.gov/volcanoes/tambora",
    "kind": "cites"
   },
   {
@@ -163,17 +163,12 @@
   },
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://en.wikipedia.org/wiki/Tambora_culture",
+   "target": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
    "kind": "cites"
   },
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://en.wikipedia.org/wiki/Tambora_culture",
-   "kind": "cites"
-  },
-  {
-   "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer",
+   "target": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
    "kind": "cites"
   },
   {
@@ -193,7 +188,12 @@
   },
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://en.wikipedia.org/wiki/1808_mystery_eruption",
+   "target": "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
    "kind": "cites"
   },
   {
@@ -288,7 +288,7 @@
   },
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://en.wikipedia.org/wiki/1808_mystery_eruption",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
    "kind": "cites"
   },
   {
@@ -379,6 +379,36 @@
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
    "target": "https://www.jstor.org/stable/3351140",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/mount-tambora-1815-eruption-and-the-year/",
+   "target": "https://www.usgs.gov/volcanoes/tambora",
    "kind": "cites"
   },
   {
@@ -623,12 +653,17 @@
   },
   {
    "source": "/what-happened-to-sumbawa-after-tambora/",
+   "target": "/how-did-tambora-shape-climate-science/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/what-happened-to-sumbawa-after-tambora/",
    "target": "/how-did-tamboras-haze-cool-the-whole/",
    "kind": "links_to"
   },
   {
    "source": "/what-happened-to-sumbawa-after-tambora/",
-   "target": "/hunger-and-migration/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
    "kind": "links_to"
   },
   {
@@ -639,11 +674,6 @@
   {
    "source": "/what-happened-to-sumbawa-after-tambora/",
    "target": "/what-happened-when-mount-tambora-blew/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/what-happened-to-sumbawa-after-tambora/",
-   "target": "/what-was-the-weather-like-in-1816/",
    "kind": "links_to"
   },
   {
@@ -888,7 +918,7 @@
   },
   {
    "source": "/how-did-tamboras-haze-cool-the-whole/",
-   "target": "https://en.wikipedia.org/wiki/Stratospheric_aerosol_injection",
+   "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
    "kind": "cites"
   },
   {
@@ -973,7 +1003,7 @@
   },
   {
    "source": "/how-did-tamboras-haze-cool-the-whole/",
-   "target": "https://en.wikipedia.org/wiki/Climate_variability_and_change",
+   "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
    "kind": "cites"
   },
   {
@@ -1013,12 +1043,7 @@
   },
   {
    "source": "/how-did-tamboras-haze-cool-the-whole/",
-   "target": "https://en.wikipedia.org/wiki/1257_Samalas_eruption",
-   "kind": "cites"
-  },
-  {
-   "source": "/how-did-tamboras-haze-cool-the-whole/",
-   "target": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536",
+   "target": "https://www.nature.com/articles/nature14565",
    "kind": "cites"
   },
   {
@@ -1028,7 +1053,7 @@
   },
   {
    "source": "/how-did-tamboras-haze-cool-the-whole/",
-   "target": "https://en.wikipedia.org/wiki/Stratospheric_aerosol_injection",
+   "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
    "kind": "cites"
   },
   {
@@ -1114,11 +1139,6 @@
   {
    "source": "/how-did-tambora-shape-climate-science/",
    "target": "/what-happened-when-mount-tambora-blew/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/how-did-tambora-shape-climate-science/",
-   "target": "/what-was-the-weather-like-in-1816/",
    "kind": "links_to"
   },
   {
@@ -1413,7 +1433,7 @@
   },
   {
    "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/Caldera",
+   "target": "https://volcano.si.edu/volcano.cfm?vn=264040",
    "kind": "cites"
   },
   {
@@ -1423,7 +1443,52 @@
   },
   {
    "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/Volcano",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://en.wikipedia.org/wiki/Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://volcano.si.edu/volcano.cfm?vn=264040",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-happened-when-mount-tambora-blew/",
+   "target": "http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI",
    "kind": "cites"
   },
   {
@@ -1593,12 +1658,12 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "/the-most-famous-literary-response/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
    "kind": "links_to"
   },
   {
    "source": "/evidence-and-models/",
-   "target": "/what-happened-to-sumbawa-after-tambora/",
+   "target": "/the-most-famous-literary-response/",
    "kind": "links_to"
   },
   {
@@ -1628,7 +1693,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1638,7 +1703,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Climate_variability_and_change",
+   "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
    "kind": "cites"
   },
   {
@@ -1663,17 +1728,17 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1753,7 +1818,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1763,12 +1828,77 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/1257_Samalas_eruption",
+   "target": "https://www.nature.com/articles/nature14565",
    "kind": "cites"
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Minoan_eruption",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://www.nature.com/articles/307121a0",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://doi.org/10.1002/wcc.407",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://doi.org/10.1002/2015RG000511",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://www.nature.com/articles/nature14565",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/evidence-and-models/",
+   "target": "https://doi.org/10.1002/2015RG000511",
    "kind": "cites"
   },
   {
@@ -1793,7 +1923,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1808,7 +1938,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1823,7 +1953,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
    "kind": "cites"
   },
   {
@@ -1838,7 +1968,7 @@
   },
   {
    "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Climate_variability_and_change",
+   "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
    "kind": "cites"
   },
   {
@@ -1908,17 +2038,17 @@
   },
   {
    "source": "/hunger-and-migration/",
-   "target": "/mount-tambora-1815-eruption-and-the-year/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/hunger-and-migration/",
    "target": "/the-most-famous-literary-response/",
    "kind": "links_to"
   },
   {
    "source": "/hunger-and-migration/",
    "target": "/what-happened-to-sumbawa-after-tambora/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "/what-happened-when-mount-tambora-blew/",
    "kind": "links_to"
   },
   {
@@ -2043,6 +2173,31 @@
   },
   {
    "source": "/hunger-and-migration/",
+   "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+   "kind": "cites"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+   "kind": "cites"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1",
+   "kind": "cites"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+   "kind": "cites"
+  },
+  {
+   "source": "/hunger-and-migration/",
+   "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+   "kind": "cites"
+  },
+  {
+   "source": "/hunger-and-migration/",
    "target": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
    "kind": "cites"
   },
@@ -2083,37 +2238,12 @@
   },
   {
    "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943",
+   "target": "http://hdl.handle.net/10197/431",
    "kind": "cites"
   },
   {
    "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Holodomor",
-   "kind": "cites"
-  },
-  {
-   "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Great_Famine_%28Ireland%29",
-   "kind": "cites"
-  },
-  {
-   "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933",
-   "kind": "cites"
-  },
-  {
-   "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
-   "kind": "cites"
-  },
-  {
-   "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/List_of_famines",
-   "kind": "cites"
-  },
-  {
-   "source": "/hunger-and-migration/",
-   "target": "https://en.wikipedia.org/wiki/Famine_in_India",
+   "target": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1",
    "kind": "cites"
   },
   {
@@ -2339,6 +2469,61 @@
   {
    "source": "/what-was-the-weather-like-in-1816/",
    "target": "https://www.ncei.noaa.gov/products/paleoclimatology",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://doi.org/10.5194/cp-12-1361-2016",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://doi.org/10.1038/nature14565",
+   "kind": "cites"
+  },
+  {
+   "source": "/what-was-the-weather-like-in-1816/",
+   "target": "https://doi.org/10.1002/wcc.407",
    "kind": "cites"
   },
   {
