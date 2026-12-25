@@ -3,7 +3,7 @@ layout: default
 title: "About Tambora 1815"
 permalink: /about/
 description: "What Tambora 1815 covers and how its content is produced."
-last_modified_at: "2026-12-25 20:07:14"
+last_modified_at: "2026-12-25 22:05:04"
 structured_data_article: false
 toc_items:
   - level: 2

@@ -2,9 +2,9 @@
  {
   "year": 1808,
   "date": "1808",
-  "text": "First, an unidentified eruption in 1808 \u2014 now detected as a sulfate spike in Greenland ice cores \u2014 had already loaded the stratosphere, and its cooling influence overlapped with Tambora's .",
+  "text": "First, an unidentified eruption in 1808 \u2014 now detected as a sulfate spike in Greenland ice cores \u2014 had already loaded the stratosphere, and its cooling influence overlapped with Tambora's [8 .",
   "markers": [
-   12
+   13
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -28,9 +28,9 @@
  {
   "year": 1808,
   "date": "1808",
-  "text": "An earlier eruption in 1808 and natural swings in the climate both played a part .",
+  "text": "An earlier eruption in 1808 and natural swings in the climate both played a part [3 [15 .",
   "markers": [
-   10,
+   9,
    16
   ],
   "page": "/how-did-tambora-shape-climate-science/",
@@ -47,10 +47,10 @@
  {
   "year": 1808,
   "date": "1808",
-  "text": "The 1808 eruption, the Dalton Minimum and internal variability all overlap with Tambora in time .",
+  "text": "The 1808 eruption, the Dalton Minimum and internal variability all overlap with Tambora in time [18 [2 .",
   "markers": [
-   13,
-   17
+   4,
+   15
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -58,9 +58,9 @@
  {
   "year": 1808,
   "date": "1808",
-  "text": "An unidentified eruption in 1808 left its own sulfate record, so Tambora's aerosol was added to an already loaded stratosphere .",
+  "text": "An unidentified eruption in 1808 left its own sulfate record, so Tambora's aerosol was added to an already loaded stratosphere [18 .",
   "markers": [
-   13
+   15
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -68,12 +68,12 @@
  {
   "year": 1808,
   "date": "1808",
-  "text": "Ice cores provide the sulfate chronology and allow the 1808 and 1815 layers to be separated , and historical climatology reconstructs the 1816 weather from early instrumental records, diaries and documentary sources .",
+  "text": "Ice cores provide the sulfate chronology and allow the 1808 and 1815 layers to be separated [18 [8 , and historical climatology reconstructs the 1816 weather from early instrumental records, diaries and documentary sources [20 [21 .",
   "markers": [
    1,
-   13,
-   14,
-   15
+   8,
+   15,
+   16
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -81,10 +81,10 @@
  {
   "year": 1810,
   "date": "1810",
-  "text": "Work on the cold decade of 1810-1819 shows that Tambora's aerosol was superimposed on an earlier, unidentified eruption in 1808 whose sulfate signal is visible in ice cores .",
+  "text": "Work on the cold decade of 1810-1819 shows that Tambora's aerosol was superimposed on an earlier, unidentified eruption in 1808 whose sulfate signal is visible in ice cores [15 [8 .",
   "markers": [
    9,
-   10
+   12
   ],
   "page": "/how-did-tamboras-haze-cool-the-whole/",
   "page_title": "How Did Tambora's Haze Cool the Whole Planet?"
@@ -140,9 +140,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Ice cores from Greenland preserve annual layers of sulfate, and a sulfate spike corresponding to 1815\u201316 is one of the strongest in the last few centuries \u2014 direct physical evidence of the aerosol veil .",
+  "text": "Ice cores from Greenland preserve annual layers of sulfate, and a sulfate spike corresponding to 1815\u201316 is one of the strongest in the last few centuries \u2014 direct physical evidence of the aerosol veil [8 .",
   "markers": [
-   12
+   13
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -150,20 +150,20 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "NASA's Earth Observatory image of Sumbawa shows the scale of the caldera left after the 1815 paroxysm , while NOAA Climate.gov places the eruption in the longer history of volcanic cooling and the 1816 weather anomalies .",
-  "markers": [
-   3,
-   4
-  ],
-  "page": "/mount-tambora-1815-eruption-and-the-year/",
-  "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
- },
- {
-  "year": 1815,
-  "date": "1815",
-  "text": "| Measure | Best estimate | Notes | | --- | --- | --- | | Date of climactic eruption | 10\u201311 April 1815 | Preliminary explosions began on 5 April | | Volcanic Explosivity Index | VEI 7 | Second-highest on the 0\u20138 scale | | Eruption column height | about 40 km | High enough to reach the stratosphere | | Erupted volume | about 100\u2013150 cubic kilometres | Bulk ash, pumice and pyroclastic material | | ",
+  "text": "NASA's Earth Observatory image of Sumbawa shows the scale of the caldera left after the 1815 paroxysm [13 , while NOAA Climate.gov places the eruption in the longer history of volcanic cooling and the 1816 weather anomalies [14 .",
   "markers": [
    6,
+   7
+  ],
+  "page": "/mount-tambora-1815-eruption-and-the-year/",
+  "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
+ },
+ {
+  "year": 1815,
+  "date": "1815",
+  "text": "| Measure | Best estimate | Notes | | --- | --- | --- | | Date of climactic eruption | 10\u201311 April 1815 | Preliminary explosions began on 5 April [1 | | Volcanic Explosivity Index | VEI 7 | Second-highest on the 0\u20138 scale [1 | | Eruption column height | about 40 km | High enough to reach the stratosphere [1 | | Erupted volume | about 100\u2013150 cubic kilometres | Bulk ash, pumice and pyroclastic mate",
+  "markers": [
+   9,
    16
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
@@ -180,9 +180,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Work on the ash beds and the lava has changed estimates of how big the 1815 eruption was .",
+  "text": "Work on the ash beds and the lava has changed estimates of how big the 1815 eruption was [6 [12 .",
   "markers": [
-   9,
+   8,
    12
   ],
   "page": "/what-happened-to-sumbawa-after-tambora/",
@@ -215,9 +215,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Satellite-era measurements of the caldera and its surroundings also provide a modern baseline for interpreting the scale of the 1815 event .",
+  "text": "Satellite-era measurements of the caldera and its surroundings also provide a modern baseline for interpreting the scale of the 1815 event [21 .",
   "markers": [
-   4
+   5
   ],
   "page": "/how-did-tamboras-haze-cool-the-whole/",
   "page_title": "How Did Tambora's Haze Cool the Whole Planet?"
@@ -233,7 +233,7 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "A Tambora-sized eruption today would not behave exactly as it did in 1815 .",
+  "text": "A Tambora-sized eruption today would not behave exactly as it did in 1815 [15 .",
   "markers": [
    16
   ],
@@ -243,9 +243,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10\u201311 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide .",
+  "text": "Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10\u201311 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide [1 .",
   "markers": [
-   13
+   5
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
   "page_title": "What Happened When Mount Tambora Blew Apart?"
@@ -253,8 +253,31 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region .",
+  "text": "Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region [3 .",
   "markers": [
+   2
+  ],
+  "page": "/what-happened-when-mount-tambora-blew/",
+  "page_title": "What Happened When Mount Tambora Blew Apart?"
+ },
+ {
+  "year": 1815,
+  "date": "1815",
+  "text": "Earthquakes and steam were reported in the months and years beforehand, and on 5 April 1815 a first explosive phase sent an ash column above the mountain [1 .",
+  "markers": [
+   5
+  ],
+  "page": "/what-happened-when-mount-tambora-blew/",
+  "page_title": "What Happened When Mount Tambora Blew Apart?"
+ },
+ {
+  "year": 1815,
+  "date": "1815",
+  "text": "| Date | Event | Criterion and evidence used to date it | | --- | --- | --- | | 5 April 1815 | First explosive phase sends an ash column above the summit | Contemporary accounts [1 | | 10 April, evening | The paroxysm begins | Contemporary accounts [1 | | 10\u201311 April 1815 | Climactic eruption; column about 40 km high; ash darkens the sky for two days | Contemporary accounts and deposit studies [1 ",
+  "markers": [
+   2,
+   4,
+   5,
    14
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
@@ -263,32 +286,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Earthquakes and steam were reported in the months and years beforehand, and on 5 April 1815 a first explosive phase sent an ash column above the mountain .",
+  "text": "There were no seismometers, tide gauges or atmospheric instruments on Sumbawa in 1815, so the precise values remain open to revision [1 .",
   "markers": [
-   13
-  ],
-  "page": "/what-happened-when-mount-tambora-blew/",
-  "page_title": "What Happened When Mount Tambora Blew Apart?"
- },
- {
-  "year": 1815,
-  "date": "1815",
-  "text": "| Date | Event | Criterion and evidence used to date it | | --- | --- | --- | | 5 April 1815 | First explosive phase sends an ash column above the summit | Contemporary accounts | | 10 April, evening | The paroxysm begins | Contemporary accounts | | 10\u201311 April 1815 | Climactic eruption; column about 40 km high; ash darkens the sky for two days | Contemporary accounts and deposit studies | | 11 Ap",
-  "markers": [
-   1,
-   7,
-   13,
-   14
-  ],
-  "page": "/what-happened-when-mount-tambora-blew/",
-  "page_title": "What Happened When Mount Tambora Blew Apart?"
- },
- {
-  "year": 1815,
-  "date": "1815",
-  "text": "There were no seismometers, tide gauges or atmospheric instruments on Sumbawa in 1815, so the precise values remain open to revision .",
-  "markers": [
-   13
+   5
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
   "page_title": "What Happened When Mount Tambora Blew Apart?"
@@ -312,9 +312,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Counting annual layers back to 1815 is accurate to roughly a year in most cores, but not always exactly one year, so the exact assignment of a peak to 1815 rather than 1816 can shift .",
+  "text": "Counting annual layers back to 1815 is accurate to roughly a year in most cores, but not always exactly one year, so the exact assignment of a peak to 1815 rather than 1816 can shift [18 .",
   "markers": [
-   13
+   15
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -322,9 +322,9 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "Dedicated projects have combined atmospheric simulation with historical evaluation of the eruption's global climate and social impacts, which allows the simulated anomaly to be checked against the documented harvest failures and temperature observations of 1815\u20131818 .",
+  "text": "Dedicated projects have combined atmospheric simulation with historical evaluation of the eruption's global climate and social impacts, which allows the simulated anomaly to be checked against the documented harvest failures and temperature observations of 1815\u20131818 [6 .",
   "markers": [
-   4
+   6
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -332,16 +332,16 @@
  {
   "year": 1815,
   "date": "1815",
-  "text": "| Criterion | Ice cores | Tree rings | Documentary records | Climate models | | --- | --- | --- | --- | --- | | Dating the eruption | Annual sulfate layers pin the year to about 1815\u201316 | Frost rings give a year, but vary by site | Written accounts fix the calendar date | No dating role; they take the date as input | | Sulfur mass and forcing | Sulfate peaks estimate how much sulfur reached the po",
+  "text": "| Criterion | Ice cores | Tree rings | Documentary records | Climate models | | --- | --- | --- | --- | --- | | Dating the eruption | Annual sulfate layers pin the year to about 1815\u201316 [18 | Frost rings give a year, but vary by site [16 [17 | Written accounts fix the calendar date [8 | No dating role; they take the date as input [10 | | Sulfur mass and forcing | Sulfate peaks estimate how much su",
   "markers": [
-   7,
+   8,
    9,
-   10,
    11,
    12,
    13,
    14,
-   15
+   15,
+   16
   ],
   "page": "/evidence-and-models/",
   "page_title": "How Do We Know Tambora Caused the Year Without a Summer?"
@@ -349,9 +349,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Global temperatures dipped, and the following summer, 1816, became known as the Year Without a Summer, when snow fell in New England in June, harvests failed across Europe and parts of Asia, and food prices and hunger rose from Switzerland to Ireland .",
+  "text": "Global temperatures dipped, and the following summer, 1816, became known as the Year Without a Summer, when snow fell in New England in June, harvests failed across Europe and parts of Asia, and food prices and hunger rose from Switzerland to Ireland [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -367,9 +367,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Part of the answer is transport: sulfate aerosols injected in the tropics spread towards the poles over roughly a year, so the Northern Hemisphere's first full summer under the veil was 1816 .",
+  "text": "Part of the answer is transport: sulfate aerosols injected in the tropics spread towards the poles over roughly a year, so the Northern Hemisphere's first full summer under the veil was 1816 [3 .",
   "markers": [
-   7
+   10
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -385,9 +385,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In New England and eastern Canada, the summer of 1816 brought killing frosts in June, July and August, and snow fell in parts of Vermont and Quebec in early June .",
+  "text": "In New England and eastern Canada, the summer of 1816 brought killing frosts in June, July and August, and snow fell in parts of Vermont and Quebec in early June [10 .",
   "markers": [
-   20
+   1
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -395,9 +395,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The summer of 1816 was cold and exceptionally wet across much of the continent, and grain harvests failed or arrived late and damp .",
+  "text": "The summer of 1816 was cold and exceptionally wet across much of the continent, and grain harvests failed or arrived late and damp [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -413,9 +413,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Poor harvests of potatoes and oats, combined with an existing pattern of subsistence dependence and fragile land tenure, produced famine conditions; the overcrowding and movement that followed helped spread typhus, and the resulting \"famine fever\" epidemics ran from roughly 1816 to 1819 .",
+  "text": "Poor harvests of potatoes and oats, combined with an existing pattern of subsistence dependence and fragile land tenure, produced famine conditions; the overcrowding and movement that followed helped spread typhus, and the resulting \"famine fever\" epidemics ran from roughly 1816 to 1819 [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -423,9 +423,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The eruption is associated with a weakened South Asian monsoon in 1816, and with cold, wet and in places famine conditions in China \u2014 including a severe subsistence crisis in Yunnan in the mid-1810s .",
+  "text": "The eruption is associated with a weakened South Asian monsoon in 1816, and with cold, wet and in places famine conditions in China \u2014 including a severe subsistence crisis in Yunnan in the mid-1810s [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -433,9 +433,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and the newly opened lands further west, a migration sometimes labelled \"Ohio fever\" .",
+  "text": "In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and the newly opened lands further west, a migration sometimes labelled \"Ohio fever\" [10 .",
   "markers": [
-   20
+   1
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -443,9 +443,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "There were thermometers and observers in Europe and the eastern United States \u2014 enough to show that the summer of 1816 was extraordinarily cold and wet in both regions \u2014 but almost nothing in the tropics, Africa or most of Asia .",
+  "text": "There were thermometers and observers in Europe and the eastern United States \u2014 enough to show that the summer of 1816 was extraordinarily cold and wet in both regions \u2014 but almost nothing in the tropics, Africa or most of Asia [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -461,9 +461,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Tree rings record annual growth, and the 1816 ring is anomalously narrow or otherwise distinctive across many Northern Hemisphere tree-ring series; the effect varies by species and site, so it is used as a regional rather than a global thermometer .",
+  "text": "Tree rings record annual growth, and the 1816 ring is anomalously narrow or otherwise distinctive across many Northern Hemisphere tree-ring series; the effect varies by species and site, so it is used as a regional rather than a global thermometer [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -479,10 +479,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Long-form historical accounts and archival collections give the human side of the same event: a volcano that darkened the world and changed the course of 1816 , and a nineteenth-century colonial memoir that preserves eye-witness reports of the sounds and ashfall .",
+  "text": "Long-form historical accounts and archival collections give the human side of the same event: a volcano that darkened the world and changed the course of 1816 [17 , and a nineteenth-century colonial memoir that preserves eye-witness reports of the sounds and ashfall [18 .",
   "markers": [
-   1,
-   2
+   2,
+   3
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -490,72 +490,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside .",
+  "text": "In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside [5 [6 .",
   "markers": [
-   7,
-   8
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors .",
-  "markers": [
-   7,
-   14
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "Scholars have also noted the novel's fascination with polar ice, frozen landscapes and the limits of human power over nature, themes that acquire an extra resonance against the backdrop of 1816 .",
-  "markers": [
-   7
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "Byron's Darkness imagines a world in which the sun fails and humanity destroys itself in fear and darkness; it is easy to read the poem alongside the dim summer of 1816, though Byron had been developing apocalyptic imagery before the Geneva stay .",
-  "markers": [
-   8
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "The Geneva episode thus produced not one but several lasting works, each turning the atmosphere of 1816 into a different kind of Gothic fiction .",
-  "markers": [
-   9
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "It is a useful reminder that climate change in 1816 was experienced as weather, mood, fear and uncertainty \u2014 not merely as a temperature anomaly .",
-  "markers": [
-   7,
-   15
-  ],
-  "page": "/the-most-famous-literary-response/",
-  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
- },
- {
-  "year": 1816,
-  "date": "1816",
-  "text": "Contemporary newspapers and weather reports from 1816 give a sense of how the cold summer was experienced as news, not yet as a climate event .",
-  "markers": [
-   2,
+   10,
    11
   ],
   "page": "/the-most-famous-literary-response/",
@@ -564,9 +501,82 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Regional anomalies were much larger, especially in the Northern Hemisphere summer of 1816 .",
+  "text": "The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors [5 [11 .",
   "markers": [
-   14
+   10,
+   17
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "Scholars have also noted the novel's fascination with polar ice, frozen landscapes and the limits of human power over nature, themes that acquire an extra resonance against the backdrop of 1816 [5 .",
+  "markers": [
+   10
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "Byron's Darkness imagines a world in which the sun fails and humanity destroys itself in fear and darkness; it is easy to read the poem alongside the dim summer of 1816, though Byron had been developing apocalyptic imagery before the Geneva stay [6 .",
+  "markers": [
+   11
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "The Geneva episode thus produced not one but several lasting works, each turning the atmosphere of 1816 into a different kind of Gothic fiction [7 .",
+  "markers": [
+   12
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "It is a useful reminder that climate change in 1816 was experienced as weather, mood, fear and uncertainty \u2014 not merely as a temperature anomaly [5 [13 .",
+  "markers": [
+   4,
+   10
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "Contemporary newspapers and weather reports from 1816 give a sense of how the cold summer was experienced as news, not yet as a climate event [9 [16 .",
+  "markers": [
+   2,
+   5
+  ],
+  "page": "/the-most-famous-literary-response/",
+  "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "Books on 1816 tell that global story [2 .",
+  "markers": [
+   2
+  ],
+  "page": "/what-happened-to-sumbawa-after-tambora/",
+  "page_title": "What Happened to Sumbawa After Tambora?"
+ },
+ {
+  "year": 1816,
+  "date": "1816",
+  "text": "Regional anomalies were much larger, especially in the Northern Hemisphere summer of 1816 [3 .",
+  "markers": [
+   7
   ],
   "page": "/how-did-tamboras-haze-cool-the-whole/",
   "page_title": "How Did Tambora's Haze Cool the Whole Planet?"
@@ -574,9 +584,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The first full Northern Hemisphere summer beneath a fully developed veil was therefore 1816 .",
+  "text": "The first full Northern Hemisphere summer beneath a fully developed veil was therefore 1816 [3 .",
   "markers": [
-   14
+   7
   ],
   "page": "/how-did-tamboras-haze-cool-the-whole/",
   "page_title": "How Did Tambora's Haze Cool the Whole Planet?"
@@ -632,9 +642,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In New England and eastern Canada, killing frosts struck in June, July and August 1816, and snow fell in parts of Vermont and Quebec in early June .",
+  "text": "In New England and eastern Canada, killing frosts struck in June, July and August 1816, and snow fell in parts of Vermont and Quebec in early June [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -642,9 +652,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Price series from European and American markets show sharp rises in 1816\u201317, although the size of the increase varies greatly by locality and by the reliability of the surviving records .",
+  "text": "Price series from European and American markets show sharp rises in 1816\u201317, although the size of the increase varies greatly by locality and by the reliability of the surviving records [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -652,9 +662,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The crisis of 1816\u201317 is remembered there as the Hungerjahr \u2014 the hunger year \u2014 a period of food shortages, sharply higher prices, food riots and rising mortality in the worst-affected cantons .",
+  "text": "The crisis of 1816\u201317 is remembered there as the Hungerjahr \u2014 the hunger year \u2014 a period of food shortages, sharply higher prices, food riots and rising mortality in the worst-affected cantons [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -662,9 +672,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and newly opened lands further west .",
+  "text": "In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and newly opened lands further west [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -688,9 +698,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The eruption is associated with a weakened South Asian monsoon in 1816 and with cold, wet and in places famine conditions in China, including a severe subsistence crisis in Yunnan in the mid-1810s .",
+  "text": "The eruption is associated with a weakened South Asian monsoon in 1816 and with cold, wet and in places famine conditions in China, including a severe subsistence crisis in Yunnan in the mid-1810s [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -698,10 +708,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "| Stage | Mechanism | What the evidence shows | | --- | --- | --- | | Harvest loss | Cold, wet and frost-damaged growing seasons | Maize, potatoes and grain failed in many districts | | Price shock | Grain moved to the highest price, not the hungriest household | Sharp price rises in 1816\u201317 markets | | Entitlement collapse | Wages, credit and relief could not keep up with prices | Hunger appeared",
+  "text": "| Stage | Mechanism | What the evidence shows | | --- | --- | --- | | Harvest loss | Cold, wet and frost-damaged growing seasons | Maize, potatoes and grain failed in many districts [13 | | Price shock | Grain moved to the highest price, not the hungriest household | Sharp price rises in 1816\u201317 markets [13 | | Entitlement collapse | Wages, credit and relief could not keep up with prices | Hunger ",
   "markers": [
    1,
-   7
+   8
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -709,9 +719,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The eruption's immediate death toll on Sumbawa and neighbouring islands dwarfs the European mortality associated with 1816, and the two are often conflated .",
+  "text": "The eruption's immediate death toll on Sumbawa and neighbouring islands dwarfs the European mortality associated with 1816, and the two are often conflated [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -735,10 +745,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather .",
+  "text": "In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather [1 [14 .",
   "markers": [
-   3,
-   12
+   4,
+   14
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -762,9 +772,9 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Killing frosts struck in June, July and August 1816, and snow fell in parts of northern New England and Quebec in early June .",
+  "text": "Killing frosts struck in June, July and August 1816, and snow fell in parts of northern New England and Quebec in early June [12 .",
   "markers": [
-   17
+   3
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -772,10 +782,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Climate reconstructions link large tropical eruptions to a weakening of the South Asian monsoon, and the 1816 summer has been associated with cool, wet conditions and subsistence crises in parts of China, including a severe famine in Yunnan .",
+  "text": "Climate reconstructions link large tropical eruptions to a weakening of the South Asian monsoon, and the 1816 summer has been associated with cool, wet conditions and subsistence crises in parts of China, including a severe famine in Yunnan [15 [17 .",
   "markers": [
-   13,
-   14
+   15,
+   17
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -791,10 +801,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context .",
+  "text": "Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context [14 [15 .",
   "markers": [
-   12,
-   13
+   14,
+   15
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -802,10 +812,10 @@
  {
   "year": 1816,
   "date": "1816",
-  "text": "The summer of 1816 was unusually cold and wet in much of Europe and north-eastern North America; harvests failed in many districts; food prices rose; and the crisis was severe enough to produce famine conditions in parts of Switzerland and Germany .",
+  "text": "The summer of 1816 was unusually cold and wet in much of Europe and north-eastern North America; harvests failed in many districts; food prices rose; and the crisis was severe enough to produce famine conditions in parts of Switzerland and Germany [1 [9 .",
   "markers": [
-   3,
-   10
+   4,
+   12
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -813,9 +823,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, which spread from Bengal across Asia and eventually to Europe and the Americas .",
+  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, which spread from Bengal across Asia and eventually to Europe and the Americas [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -823,9 +833,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817 .",
+  "text": "In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817 [2 .",
   "markers": [
-   17
+   4
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -841,7 +851,7 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "He collected reports of the eruption and wrote about it in his History of Java (1817) and in later memoirs .",
+  "text": "He collected reports of the eruption and wrote about it in his History of Java (1817) and in later memoirs [1 .",
   "markers": [
    1
   ],
@@ -851,9 +861,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "The mountain's human geography has to be reconstructed from Dutch colonial correspondence, later accounts such as Stamford Raffles's History of Java (1817), and archaeology .",
+  "text": "The mountain's human geography has to be reconstructed from Dutch colonial correspondence, later accounts such as Stamford Raffles's History of Java (1817), and archaeology [5 .",
   "markers": [
-   15
+   1
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
   "page_title": "What Happened When Mount Tambora Blew Apart?"
@@ -861,9 +871,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817 .",
+  "text": "In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817 [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -871,9 +881,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, which spread from Bengal across Asia and eventually to Europe and the Americas .",
+  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, which spread from Bengal across Asia and eventually to Europe and the Americas [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -881,9 +891,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "Linking the 1817 cholera pandemic directly to Tambora is an inference, not a documented causal chain .",
+  "text": "Linking the 1817 cholera pandemic directly to Tambora is an inference, not a documented causal chain [1 .",
   "markers": [
-   15
+   6
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -891,9 +901,9 @@
  {
   "year": 1817,
   "date": "1817",
-  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, although historians treat the causal link as plausible rather than proven .",
+  "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, although historians treat the causal link as plausible rather than proven [15 .",
   "markers": [
-   13
+   15
   ],
   "page": "/what-was-the-weather-like-in-1816/",
   "page_title": "What Was the Weather Like in 1816?"
@@ -901,9 +911,9 @@
  {
   "year": 1818,
   "date": "1818",
-  "text": "Mary Shelley's contribution became Frankenstein; or, The Modern Prometheus, published in 1818; Polidori's became The Vampyre, an ancestor of the literary vampire .",
+  "text": "Mary Shelley's contribution became Frankenstein; or, The Modern Prometheus, published in 1818; Polidori's became The Vampyre, an ancestor of the literary vampire [11 .",
   "markers": [
-   8
+   15
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -911,10 +921,10 @@
  {
   "year": 1818,
   "date": "1818",
-  "text": "For readers interested in the text itself, modern scholarly editions and public-domain digitised copies make the 1818 and 1831 versions available for comparison .",
+  "text": "For readers interested in the text itself, modern scholarly editions and public-domain digitised copies make the 1818 and 1831 versions available for comparison [1 [2 .",
   "markers": [
-   12,
-   13
+   15,
+   16
   ],
   "page": "/the-most-famous-literary-response/",
   "page_title": "How Did Tambora's Summer Haunt Frankenstein and Byron?"
@@ -922,9 +932,9 @@
  {
   "year": 1831,
   "date": "1831",
-  "text": "Shelley's own 1831 introduction recalls \"a wet, ungenial summer\" and \"incessant rain\" \u2014 a description often quoted as first-hand testimony to the 1816 anomaly .",
+  "text": "Shelley's own 1831 introduction recalls \"a wet, ungenial summer\" and \"incessant rain\" \u2014 a description often quoted as first-hand testimony to the 1816 anomaly [11 .",
   "markers": [
-   8
+   15
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -940,9 +950,9 @@
  {
   "year": 1942,
   "date": "1942",
-  "text": "These include the Chinese famine of 1942\u20131943, the Holodomor, the Great Famine in Ireland , the Soviet famine of 1930\u20131933, the Bengal famine of 1943 and famine in India.",
+  "text": "These include the Chinese famine of 1942\u20131943, the Holodomor, the Great Famine in Ireland [12 , the Soviet famine of 1930\u20131933, the Bengal famine of 1943 and famine in India.",
   "markers": [
-   8
+   9
   ],
   "page": "/hunger-and-migration/",
   "page_title": "Who Paid the Price for the Year Without a Summer?"
@@ -966,9 +976,9 @@
  {
   "year": 2004,
   "date": "2004",
-  "text": "In 2004 a team led by the volcanologist Haraldur Sigur\u00f0sson began excavating a buried site about 25 kilometres from the summit, recovering charred timbers, household objects and human remains preserved in the ash \u2014 a discovery often described as a \"Pompeii of the East\" .",
+  "text": "In 2004 a team led by the volcanologist Haraldur Sigur\u00f0sson began excavating a buried site about 25 kilometres from the summit, recovering charred timbers, household objects and human remains preserved in the ash \u2014 a discovery often described as a \"Pompeii of the East\" [6 .",
   "markers": [
-   14
+   11
   ],
   "page": "/mount-tambora-1815-eruption-and-the-year/",
   "page_title": "Mount Tambora, 1815: The Eruption That Stole a Summer"
@@ -976,10 +986,10 @@
  {
   "year": 2004,
   "date": "2004",
-  "text": "In 2004 a team led by Haraldur Sigur\u00f0sson began to dig at a buried village about 25 kilometres from the summit .",
+  "text": "In 2004 a team led by Haraldur Sigur\u00f0sson began to dig at a buried village about 25 kilometres from the summit [6 [9 .",
   "markers": [
-   10,
-   14
+   8,
+   10
   ],
   "page": "/what-happened-to-sumbawa-after-tambora/",
   "page_title": "What Happened to Sumbawa After Tambora?"
@@ -987,9 +997,9 @@
  {
   "year": 2004,
   "date": "2004",
-  "text": "That changed in 2004, when a team led by the volcanologist Haraldur Sigur\u00f0sson began excavating a buried site about 25 kilometres from the summit .",
+  "text": "That changed in 2004, when a team led by the volcanologist Haraldur Sigur\u00f0sson began excavating a buried site about 25 kilometres from the summit [3 .",
   "markers": [
-   14
+   2
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
   "page_title": "What Happened When Mount Tambora Blew Apart?"
@@ -997,9 +1007,9 @@
  {
   "year": 2004,
   "date": "2004",
-  "text": "The buried site excavated from 2004 provides direct physical evidence of settlement on the mountain's slopes, and ash deposits allow geologists to reconstruct the sequence of the eruption .",
+  "text": "The buried site excavated from 2004 provides direct physical evidence of settlement on the mountain's slopes, and ash deposits allow geologists to reconstruct the sequence of the eruption [3 .",
   "markers": [
-   14
+   2
   ],
   "page": "/what-happened-when-mount-tambora-blew/",
   "page_title": "What Happened When Mount Tambora Blew Apart?"

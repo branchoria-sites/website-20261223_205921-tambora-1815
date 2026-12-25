@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 20:07:17"
+last_modified_at: "2026-12-25 22:05:07"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -376,6 +376,12 @@ image: /assets/images/social-preview-social-a78385afab.jpg
 site_image_description: Aerial view of Mount Tambora's wide caldera with layered volcanic ridges, a pale mist rising from the crater floor and distant...
 social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stole a Summer", with the article title in Tambora 1815 branding.'
 social_card_layout: image
+site_identity:
+  version: 1
+  key: archive
+  label: Archive
+  kicker: Archive
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">

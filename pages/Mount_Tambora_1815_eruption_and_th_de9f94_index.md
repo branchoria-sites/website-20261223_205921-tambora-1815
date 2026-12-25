@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Yea
   Without a, covering The Most Famous Literary Response To Tambora, Sumbawa Aftermath
   and Aerosol Cooling and more.
 breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
-date: '2026-12-25 20:04:31'
-last_modified_at: '2026-12-25 20:04:31'
+date: '2026-12-25 22:03:03'
+last_modified_at: '2026-12-25 22:03:03'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -27,6 +27,63 @@ parent_title: Mount Tambora 1815 eruption and the Year Without a
 parent_nav_short_title: Mount Tambora 1815 eruption and the Year Without a
 parent_permalink: /mount-tambora-1815-eruption-and-the-year/
 seo_title: 'Mount Tambora 1815 eruption and the Year Without a: All'
+site_identity:
+  version: 1
+  key: archive
+  label: Archive
+  kicker: Archive
+  aria_label: Archive navigation
+  at_a_glance: Archive at a glance
+  nav:
+    branch_kicker: Archive navigation
+    branch_heading: Continue through the archive
+  role: ''
+  heading: In this archive
+  position_label: Archive page 9 of 10
+  chronology: []
+  chronology_total: 0
+  years: ''
+  steps:
+  - title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+    permalink: /mount-tambora-1815-eruption-and-the-year/
+    role: overview
+    current: false
+  - title: Tambora Eruption
+    permalink: /what-happened-when-mount-tambora-blew/
+    role: timeline
+    current: false
+  - title: Aerosol Cooling
+    permalink: /how-did-tamboras-haze-cool-the-whole/
+    role: cause_effect
+    current: false
+  - title: The Most Famous Literary Response To Tambora
+    permalink: /the-most-famous-literary-response/
+    role: cause_effect
+    current: false
+  - title: Evidence and Models
+    permalink: /evidence-and-models/
+    role: primary_sources
+    current: false
+  - title: Hunger and Migration
+    permalink: /hunger-and-migration/
+    role: primary_sources
+    current: false
+  - title: Sumbawa Aftermath
+    permalink: /what-happened-to-sumbawa-after-tambora/
+    role: primary_sources
+    current: false
+  - title: Weather and Records
+    permalink: /what-was-the-weather-like-in-1816/
+    role: primary_sources
+    current: false
+  - title: All Topics
+    permalink: /mount-tambora-1815-eruption-and-the-year-without-a/contents/
+    role: ''
+    current: true
+  - title: Science Legacy
+    permalink: /how-did-tambora-shape-climate-science/
+    role: ''
+    current: false
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
 social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stole

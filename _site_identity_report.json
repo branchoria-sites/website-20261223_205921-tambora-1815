@@ -1,0 +1,9 @@
+{
+  "archetype": "historical",
+  "home_updated": true,
+  "identity": "archive",
+  "pages_scanned": 10,
+  "pages_updated": 10,
+  "schema": "site_identity_layer/1",
+  "version": 1
+}
