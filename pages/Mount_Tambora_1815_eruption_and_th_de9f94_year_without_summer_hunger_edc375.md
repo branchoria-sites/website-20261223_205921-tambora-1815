@@ -511,8 +511,8 @@ next_link:
   permalink: /how-did-tambora-shape-climate-science/
   short_title: Science Legacy
   heading_title: How Did Tambora Shape Climate Science?
-date: '2026-12-25 03:22:51'
-last_modified_at: '2026-12-25 03:22:51'
+date: '2026-12-25 03:42:26'
+last_modified_at: '2026-12-25 03:42:26'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp

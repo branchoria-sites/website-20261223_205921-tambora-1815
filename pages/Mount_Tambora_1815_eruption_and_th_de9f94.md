@@ -519,8 +519,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 03:22:28'
-last_modified_at: '2026-12-25 03:22:28'
+date: '2026-12-25 03:42:10'
+last_modified_at: '2026-12-25 03:42:10'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview.webp

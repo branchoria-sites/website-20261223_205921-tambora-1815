@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T03:25:21.143716Z",
+  "generated_at_utc": "2026-12-25T03:44:20.630182Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -80,8 +80,8 @@
     "total_sentences_below_floor": 12,
     "total_conflict_signals_below_floor": 0,
     "total_markup_spans_removed": 6880,
-    "total_markup_chars_removed": 294642,
-    "total_surface_chars_removed": 426094,
+    "total_markup_chars_removed": 294635,
+    "total_surface_chars_removed": 426045,
     "total_reference_block_sentences_removed": 534,
     "total_reference_block_source_labels_removed": 3,
     "total_source_labels_outside_conflict_sentences": 2,
@@ -815,11 +815,11 @@
       "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
       "title": "What Happened to Sumbawa After Tambora?",
       "permalink": "/what-happened-to-sumbawa-after-tambora/",
-      "word_count": 1859,
+      "word_count": 1853,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "eadcca4fd90e93f065122e9b53662eb9889282c0a92d2c72eb20c64e0625bebc",
-      "char_count": 36219,
-      "readability_grade": 37.19394745938473,
+      "word_count_input_sha256": "65afcd85bd0851f1121f684a70cf90b613374ab63dc0a5f5d4240680021eff52",
+      "char_count": 36170,
+      "readability_grade": 37.141069432185944,
       "line_count": 96,
       "heading_count": 8,
       "h2_count": 8,
@@ -857,10 +857,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
       "markup_spans_removed": 561,
-      "markup_chars_removed": 19019,
+      "markup_chars_removed": 19012,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 26221,
+      "surface_chars_removed": 26172,
       "reference_block_sentences_removed": 54,
       "reference_block_source_labels_removed": 1,
       "doi_destinations_checked": 0,
@@ -874,13 +874,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 1859,
+      "commercial_word_count": 1853,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 1859
+        "raw_word_count": 1853
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1066,13 +1066,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 2067,
-        "type_token_ratio": 0.283,
+        "tokens": 2060,
+        "type_token_ratio": 0.284,
         "prose_sentences": 68,
         "distinct_prose_sentences": 68,
         "worst_repeated_sentence": "reading the local record honestly means acknowledging what the colonial archive omits and what archaeology can and cannot recover    1    internet archive  1830",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0319,
+        "repeated_span_token_share": 0.032,
         "judged": true,
         "filler_suspect": false
       },
@@ -2724,7 +2724,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T03:25:21",
+    "generated_at": "2026-12-25T03:44:20",
     "brand_name": "Tambora 1815",
     "brand_tokens_searched": [
       "tambora",
@@ -2738,7 +2738,7 @@
     "verdict": "coherent",
     "warning": false,
     "brand_config_error": "",
-    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...nd-the-year/' | relative_url }}\" title=\"tambora 1815\"> <div class=\"ct-node-thumb\">...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94.md: \"...e_url }}\" alt=\"overview image for mount tambora 1815 eruption and the year without a\" width=...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md: \"...class=\"article-branch-link-short\">mount tambora 1815 eruption and the year without a</span><...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_index.md: \"## explore topics in mount tambora 1815 eruption and the year without a the fo...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md: \"...class=\"article-branch-link-short\">mount tambora 1815 eruption and the year without a</span><...\"; +6 more"
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...nd-the-year/' | relative_url }}\" title=\"tambora 1815\"> <div class=\"ct-node-thumb\">...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94.md: \"...e_url }}\" alt=\"overview image for mount tambora 1815 eruption and the year without a\" width=...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md: \"...class=\"article-branch-link-short\">mount tambora 1815 eruption and the year without a</span><...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_index.md: \"## explore topics in mount tambora 1815 eruption and the year without a the fo...\"; pages/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md: \"...ion-1-dark.svg\" | relative_url }}\" alt=\"tambora 1815 local catastrophe\" data-theme-src-dark=...\"; +6 more"
   },
   "image_selection_relevance": {
     "schema_version": 1,
@@ -2845,7 +2845,7 @@
         "schema_version": 1,
         "kind": "stage3_branding_fallback",
         "reason": "placeholder_replaced_by_site_title",
-        "site_url_host": "branchoria-sites.github.io",
+        "site_url_host": "",
         "placeholder_brand": "Branchoria",
         "resolved_brand": "Tambora 1815",
         "grants_authority": false

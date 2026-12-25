@@ -514,8 +514,8 @@ next_link:
   permalink: /hunger-and-migration/
   short_title: Hunger and Migration
   heading_title: Who Paid the Price for the Year Without a Summer?
-date: '2026-12-25 03:23:06'
-last_modified_at: '2026-12-25 03:23:06'
+date: '2026-12-25 03:42:33'
+last_modified_at: '2026-12-25 03:42:33'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview-social-036ae82a0a.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview.webp

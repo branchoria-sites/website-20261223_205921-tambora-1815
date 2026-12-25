@@ -3,7 +3,7 @@ layout: default
 title: "About Tambora 1815"
 permalink: /about/
 description: "What Tambora 1815 covers and how its content is produced."
-last_modified_at: "2026-12-25 03:24:15"
+last_modified_at: "2026-12-25 03:43:25"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -18,7 +18,7 @@ toc_items:
 ---
 Tambora 1815 is an independently published reference site.
 
-An evidence-led guide to the 1815 eruption of Mount Tambora on Sumbawa and the global Year Without a Summer of 1816, covering the eruption chronology,...
+An evidence-led guide to the 1815 eruption of Mount Tambora, its stratospheric haze, and the global Year Without a Summer of 1816.
 
 ## How content is produced {#how-content-is-produced}
 

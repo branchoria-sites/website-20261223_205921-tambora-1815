@@ -5,7 +5,7 @@ permalink: /search/
 search_page: true
 robots: noindex, nofollow
 sitemap: false
-description: "An evidence-led guide to the 1815 eruption of Mount Tambora on Sumbawa and the global Year Without a Summer of 1816, covering the eruption chronology,..."
+description: "An evidence-led guide to the 1815 eruption of Mount Tambora, its stratospheric haze, and the global Year Without a Summer of 1816."
 ---
 <section class="search-page" data-search-page>
 <h1 class="search-page-title">Search</h1>
