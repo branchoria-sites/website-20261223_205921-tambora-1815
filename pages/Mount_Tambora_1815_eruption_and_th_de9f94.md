@@ -331,12 +331,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -516,8 +516,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 05:51:49'
-last_modified_at: '2026-12-25 05:51:49'
+date: '2026-12-25 13:04:44'
+last_modified_at: '2026-12-25 13:04:44'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview.webp
@@ -537,10 +537,11 @@ role_data:
   - 'Sulfur release: tens of millions of tonnes of sulfur dioxide; widely cited figures cluster around 50–60 teragrams (million tonnes), with some studies higher.'
   - 'Deaths: roughly 10,000–12,000 people were killed directly by the eruption and its immediate effects, while the wider death toll in Indonesia, once famine and disease are included, is generally estimated at 70,000–100,000.'
   summary: In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into the stratosphere, where it became a reflective haze. Global temperatures dipped, and the following summer, 1816, became known as the Year Without a Summer, when snow fell in New…
+  intro: In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into the stratosphere, where it became a reflective haze. Global temperatures dipped, and the following summer, 1816, became known as the Year Without a Summer, when snow fell in New…
   heading: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 source_count: 21
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -630,9 +631,9 @@ Two other factors are usually cited. First, an unidentified eruption in 1808 —
 
 ### New England and Canada: frost in every summer month {#new-england-and-canada-frost-in-every-summer-month}
 
-In New England and eastern Canada, the summer of 1816 brought killing frosts in June, July and August, and snow fell in parts of Vermont and Quebec in early June<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. The nickname "Eighteen Hundred and Froze to Death" was coined there, alongside the plainer "Poverty Year"<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. Staple crops such as corn and potatoes failed or were drastically reduced; hay and grain prices climbed sharply; and farmers who had already exhausted their stores faced a winter without a harvest.
+In New England and eastern Canada, the summer of 1816 brought killing frosts in June, July and August, and snow fell in parts of Vermont and Quebec in early June<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 &#124; Mount Tambora Eruption</span></span></span>. The nickname "Eighteen Hundred and Froze to Death" was coined there, alongside the plainer "Poverty Year"<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 &#124; Mount Tambora Eruption</span></span></span>. Staple crops such as corn and potatoes failed or were drastically reduced; hay and grain prices climbed sharply; and farmers who had already exhausted their stores faced a winter without a harvest.
 
-The almanac-style record is vivid but uneven. Some towns recorded repeated hard frosts, others only a single damaging night, and much of the evidence comes from diaries and farm journals kept by literate, relatively prosperous households — precisely the people least likely to starve<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. The broader pattern, however, is corroborated by temperature reconstructions and by the documented spike in grain prices across the northeastern states<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
+The almanac-style record is vivid but uneven. Some towns recorded repeated hard frosts, others only a single damaging night, and much of the evidence comes from diaries and farm journals kept by literate, relatively prosperous households — precisely the people least likely to starve<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 &#124; Mount Tambora Eruption</span></span></span>. The broader pattern, however, is corroborated by temperature reconstructions and by the documented spike in grain prices across the northeastern states<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
 ### Switzerland, Germany and Ireland: hunger, prices and disease {#switzerland-germany-and-ireland-hunger-prices-and-disease}
 
@@ -656,7 +657,7 @@ The Year Without a Summer is often told as a weather story. Its more important l
 
 **Prices before hunger.** In an integrated market, a regional harvest failure raises prices everywhere the grain can be shipped. Poor households who spend most of their income on food are hit first, even in places where the harvest was adequate — a point that explains why hunger appeared in towns as well as in the countryside<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
-**Migration as adaptation.** In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and the newly opened lands further west, a migration sometimes labelled "Ohio fever"<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
+**Migration as adaptation.** In the United States, the 1816 failures accelerated movement out of marginal upland farms in Vermont, New Hampshire and Maine towards the Ohio valley and the newly opened lands further west, a migration sometimes labelled "Ohio fever"<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 &#124; Mount Tambora Eruption</span></span></span>. In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
 **Disease following scarcity.** Typhus and dysentery spread through weakened and displaced populations in Ireland and central Europe<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Famine mortality in this period was frequently caused by infection rather than literal starvation.
 
@@ -664,7 +665,7 @@ The Year Without a Summer is often told as a weather story. Its more important l
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/lHCh35k74P0" title="The Volcano That Caused A Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lHCh35k74P0" target="_blank" rel="noopener noreferrer">The Volcano That Caused A Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Unpredictable Planet</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lHCh35k74P0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lHCh35k74P0">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Reading the evidence honestly {#reading-the-evidence-honestly}
 
@@ -672,7 +673,7 @@ The Year Without a Summer is often told as a weather story. Its more important l
 
 The 1810s sit at the edge of the instrumental record. There were thermometers and observers in Europe and the eastern United States — enough to show that the summer of 1816 was extraordinarily cold and wet in both regions — but almost nothing in the tropics, Africa or most of Asia<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Documentary sources fill some gaps: parish registers, harvest records, grain price lists, ships' logs, newspaper reports and personal diaries.
 
-Each has a bias. Diarists notice exceptional weather, not average weather. Price records depend on functioning markets. Colonial reports filter local experience through administrative priorities. Historians therefore treat statements like "snow fell in June" as evidence of a real event but not as a measure of how widespread or how damaging it was<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. The honest summary is that the pattern of an anomalously cold, wet Northern Hemisphere summer in 1816 is well established, while the precise geography of impacts — especially in Asia — remains partly reconstructed.
+Each has a bias. Diarists notice exceptional weather, not average weather. Price records depend on functioning markets. Colonial reports filter local experience through administrative priorities. Historians therefore treat statements like "snow fell in June" as evidence of a real event but not as a measure of how widespread or how damaging it was<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 &#124; Mount Tambora Eruption</span></span></span>. The honest summary is that the pattern of an anomalously cold, wet Northern Hemisphere summer in 1816 is well established, while the precise geography of impacts — especially in Asia — remains partly reconstructed.
 
 ### Tree rings, ice cores and the attribution problem {#tree-rings-ice-cores-and-the-attribution-problem}
 
@@ -700,7 +701,7 @@ There is a practical edge to this history. Large tropical eruptions remain one o
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_XhT79GZasw" title="Tambora 1815: The Eruption That Caused the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_XhT79GZasw" target="_blank" rel="noopener noreferrer">Tambora 1815: The Eruption That Caused the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: GeoPulse</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_XhT79GZasw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_XhT79GZasw">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/5EicRBJKtW8" title="Mount Tambora 1815 and the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer">Mount Tambora 1815 and the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: Annals Of The Odd</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=5EicRBJKtW8">Open on YouTube</a></p></div></div></div>
 
 ## Primary sources and further reading {#primary-sources-and-further-reading}
 
@@ -722,45 +723,45 @@ Long-form historical accounts and archival collections give the human side of th
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "1815 eruption of Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/1815\_eruption\_of\_Mount\_Tambora](https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora) (accessed 2025).
+1. <a id="endnote-1"></a> "1815 eruption of Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/1815\_eruption\_of\_Mount\_Tambora](https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora) (accessed 2025).
 
-2.<a id="endnote-2"></a> "Year Without a Summer," Wikipedia. [https://en.wikipedia.org/wiki/Year\_Without\_a\_Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer) (accessed 2025).
+2. <a id="endnote-2"></a> "Year Without a Summer," Wikipedia. [https://en.wikipedia.org/wiki/Year\_Without\_a\_Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer) (accessed 2025).
 
-3.<a id="endnote-3"></a> "Mount Tambora and the Year Without a Summer," UCAR Center for Science Education. [https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer](https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer) (accessed 2025).
+3. <a id="endnote-3"></a> "Mount Tambora and the Year Without a Summer," UCAR Center for Science Education. [https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer](https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer) (accessed 2025).
 
-4.<a id="endnote-4"></a> "Mount Tambora," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed 2025).
+4. <a id="endnote-4"></a> "Mount Tambora," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed 2025).
 
-5.<a id="endnote-5"></a> "Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Tambora](https://en.wikipedia.org/wiki/Mount_Tambora) (accessed 2025).
+5. <a id="endnote-5"></a> "Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Tambora](https://en.wikipedia.org/wiki/Mount_Tambora) (accessed 2025).
 
-6.<a id="endnote-6"></a> "Tambora culture," Wikipedia. [https://en.wikipedia.org/wiki/Tambora\_culture](https://en.wikipedia.org/wiki/Tambora_culture) (accessed 2025).
+6. <a id="endnote-6"></a> "Tambora culture," Wikipedia. [https://en.wikipedia.org/wiki/Tambora\_culture](https://en.wikipedia.org/wiki/Tambora_culture) (accessed 2025).
 
-7.<a id="endnote-7"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed 2025).
+7. <a id="endnote-7"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed 2025).
 
-8.<a id="endnote-8"></a> "1808 mystery eruption," Wikipedia. [https://en.wikipedia.org/wiki/1808\_mystery\_eruption](https://en.wikipedia.org/wiki/1808_mystery_eruption) (accessed 2025).
+8. <a id="endnote-8"></a> "1808 mystery eruption," Wikipedia. [https://en.wikipedia.org/wiki/1808\_mystery\_eruption](https://en.wikipedia.org/wiki/1808_mystery_eruption) (accessed 2025).
 
-9.<a id="endnote-9"></a> "Mount Tambora 1815: The Largest Eruption in Recorded History," VolcanoDB. [https://volcanodb.com/mount-tambora-eruption](https://volcanodb.com/mount-tambora-eruption) (accessed 2025).
+9. <a id="endnote-9"></a> "Mount Tambora 1815: The Largest Eruption in Recorded History," VolcanoDB. [https://volcanodb.com/mount-tambora-eruption](https://volcanodb.com/mount-tambora-eruption) (accessed 2025).
 
-10.<a id="endnote-10"></a> "The Year Without A Summer 1816 \| Mount [Tambora Eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }})," The Old Farmer's Almanac. [https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption](https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption) (accessed 2025).
+10. <a id="endnote-10"></a> "The Year Without A Summer 1816 \| Mount [Tambora Eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }})," The Old Farmer's Almanac. [https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption](https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption) (accessed 2025).
 
-11.<a id="endnote-11"></a> "The Eruption of Mount Tambora (1815–1818)," Climate in Arts and History, Smith College. [https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/](https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/) (accessed 2025).
+11. <a id="endnote-11"></a> "The Eruption of Mount Tambora (1815–1818)," Climate in Arts and History, Smith College. [https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/](https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/) (accessed 2025).
 
 
-12.<a id="endnote-12"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+12. <a id="endnote-12"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
 
-13.<a id="endnote-13"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+13. <a id="endnote-13"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
 
-14.<a id="endnote-14"></a> "The Earth's Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/) (accessed 2026).
+14. <a id="endnote-14"></a> "The Earth's Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/) (accessed 2026).
 
-15.<a id="endnote-15"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
+15. <a id="endnote-15"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
 
-16.<a id="endnote-16"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+16. <a id="endnote-16"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
 
-17.<a id="endnote-17"></a> "Memoir of the Life and Public Services of Sir Thomas Stamford Raffles," Internet Archive, 1830. [https://archive.org/stream/memoiroflifepubl00raff](https://archive.org/stream/memoiroflifepubl00raff) (accessed 2026).
+17. <a id="endnote-17"></a> "Memoir of the Life and Public Services of Sir Thomas Stamford Raffles," Internet Archive, 1830. [https://archive.org/stream/memoiroflifepubl00raff](https://archive.org/stream/memoiroflifepubl00raff) (accessed 2026).
 
-18.<a id="endnote-18"></a> "The Great Tambora Eruption in 1815 and Its Aftermath," Science, 1984. [https://www.science.org/doi/abs/10.1126/science.224.4654.1191](https://www.science.org/doi/abs/10.1126/science.224.4654.1191) (accessed 2026).
+18. <a id="endnote-18"></a> "The Great Tambora Eruption in 1815 and Its Aftermath," Science, 1984. [https://www.science.org/doi/abs/10.1126/science.224.4654.1191](https://www.science.org/doi/abs/10.1126/science.224.4654.1191) (accessed 2026).
 
-19.<a id="endnote-19"></a> "The year without a summer," Nature Geoscience, 2015. [https://www.nature.com/articles/ngeo2404](https://www.nature.com/articles/ngeo2404) (accessed 2026).
+19. <a id="endnote-19"></a> "The year without a summer," Nature Geoscience, 2015. [https://www.nature.com/articles/ngeo2404](https://www.nature.com/articles/ngeo2404) (accessed 2026).
 
-20.<a id="endnote-20"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
+20. <a id="endnote-20"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
 
-21.<a id="endnote-21"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath," Journal of Asian Studies, 1995. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed 2026).
+21. <a id="endnote-21"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath," Journal of Asian Studies, 1995. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed 2026).

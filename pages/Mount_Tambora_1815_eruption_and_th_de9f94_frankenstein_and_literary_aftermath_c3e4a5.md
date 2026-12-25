@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -503,8 +503,8 @@ next_link:
   permalink: /what-was-the-weather-like-in-1816/
   short_title: Weather and Records
   heading_title: What Was the Weather Like in 1816?
-date: '2026-12-25 05:52:23'
-last_modified_at: '2026-12-25 05:52:23'
+date: '2026-12-25 13:05:12'
+last_modified_at: '2026-12-25 13:05:12'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview-social-2a7f0a7ff9.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp
@@ -515,6 +515,17 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and
 share_hook: How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.
 social_card_layout: image
 social_image_alt: Preview card for "How Did Tambora's Summer Haunt Frankenstein and Byron?", with A candlelit lakeside villa salon in 1816 with a small group of writers gathered around a table while rain streaks beside the title.
+overview_data:
+  key_facts:
+  - The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva.
+  - In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside.
+  - Mary Shelley later recalled that the weather and the ghost-story challenge prompted her to imagine the story that became Frankenstein; or, The Modern Prometheus.
+  - Later writers have often simplified the episode into "bad weather caused Frankenstein".
+  - 'The evidence is more interesting: the weather set the scene and shaped the mood, while the novel''s ideas drew on science, philosophy, Romanticism and the political anxieties of the post-Napoleonic world.'
+  - The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors.
+  summary: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside. Mary Shelley later recalled that the weather and the ghost-story challenge…
+  intro: The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva. In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside. Mary Shelley later recalled that the weather and the ghost-story challenge…
+  heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 archetype: historical
 page_role: cause_effect
 role_data:
@@ -532,10 +543,17 @@ role_data:
     consequence: ''
     evidence: The Tambora–Frankenstein connection endures because it links a global physical event to an intimate creative moment.
   count: 3
+  key_facts:
+  - The most famous literary response to Tambora was written indoors, during a cold, wet summer on the shore of Lake Geneva.
+  - In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside.
+  - Mary Shelley later recalled that the weather and the ghost-story challenge prompted her to imagine the story that became Frankenstein; or, The Modern Prometheus.
+  - Later writers have often simplified the episode into "bad weather caused Frankenstein".
+  - 'The evidence is more interesting: the weather set the scene and shaped the mood, while the novel''s ideas drew on science, philosophy, Romanticism and the political anxieties of the post-Napoleonic world.'
+  - The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors.
   heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 source_count: 17
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -551,11 +569,11 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
 <li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>
 </div>
@@ -584,7 +602,6 @@ Polidori produced *The Vampyre*, which was later published and attributed contro
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
 
 ## What the weather did and did not do {#what-the-weather-did-and-did-not-do}
 
@@ -624,40 +641,39 @@ Contemporary newspapers and weather reports from 1816 give a sense of how the co
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "Frankenstein; or, the modern Prometheus," Project Gutenberg, 1831 edition (ebook 84). [https://www.gutenberg.org/ebooks/84](https://www.gutenberg.org/ebooks/84) (accessed 2026).
+1. <a id="endnote-1"></a> "Frankenstein; or, the modern Prometheus," Project Gutenberg, 1831 edition (ebook 84). [https://www.gutenberg.org/ebooks/84](https://www.gutenberg.org/ebooks/84) (accessed 2026).
 
-2.<a id="endnote-2"></a> "Frankenstein; or, the modern Prometheus," Project Gutenberg, 1831 edition (ebook 41445). [https://www.gutenberg.org/ebooks/41445](https://www.gutenberg.org/ebooks/41445) (accessed 2026).
+2. <a id="endnote-2"></a> "Frankenstein; or, the modern Prometheus," Project Gutenberg, 1831 edition (ebook 41445). [https://www.gutenberg.org/ebooks/41445](https://www.gutenberg.org/ebooks/41445) (accessed 2026).
 
-3.<a id="endnote-3"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+3. <a id="endnote-3"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
 
-4.<a id="endnote-4"></a> "Philosophical and Literary Sources of Frankenstein," Comparative Literature, 1965. [https://doi.org/10.2307/1769997](https://doi.org/10.2307/1769997) (accessed 2026).
+4. <a id="endnote-4"></a> "Philosophical and Literary Sources of Frankenstein," Comparative Literature, 1965. [https://doi.org/10.2307/1769997](https://doi.org/10.2307/1769997) (accessed 2026).
 
-5.<a id="endnote-5"></a> "Crusades Against Frost: Frankenstein, Polar Ice, and Climate Change in 1818," European Romantic Review, 2013. [https://doi.org/10.1080/10509585.2013.766402](https://doi.org/10.1080/10509585.2013.766402) (accessed 2026).
+5. <a id="endnote-5"></a> "Crusades Against Frost: Frankenstein, Polar Ice, and Climate Change in 1818," European Romantic Review, 2013. [https://doi.org/10.1080/10509585.2013.766402](https://doi.org/10.1080/10509585.2013.766402) (accessed 2026).
 
-6.<a id="endnote-6"></a> "The Tempest-toss'd Summer of 1816: Mary Shelley's Frankenstein," The Byron Journal, 1991. [https://doi.org/10.3828/bj.1991.2](https://doi.org/10.3828/bj.1991.2) (accessed 2026).
+6. <a id="endnote-6"></a> "The Tempest-toss'd Summer of 1816: Mary Shelley's Frankenstein," The Byron Journal, 1991. [https://doi.org/10.3828/bj.1991.2](https://doi.org/10.3828/bj.1991.2) (accessed 2026).
 
-7.<a id="endnote-7"></a> "The Variants and Transformations of Fantasmagoriana: Tracing a Travelling Text to the Byron-Shelley Circle," Romanticism, 2014. [https://doi.org/10.3366/rom.2014.0194](https://doi.org/10.3366/rom.2014.0194) (accessed 2026).
+7. <a id="endnote-7"></a> "The Variants and Transformations of Fantasmagoriana: Tracing a Travelling Text to the Byron-Shelley Circle," Romanticism, 2014. [https://doi.org/10.3366/rom.2014.0194](https://doi.org/10.3366/rom.2014.0194) (accessed 2026).
 
-8.<a id="endnote-8"></a> "Mount Tambora," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed 2026).
+8. <a id="endnote-8"></a> "Mount Tambora," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed 2026).
 
-9.<a id="endnote-9"></a> "Chronicling America: Historic American Newspapers," Library of Congress. [https://www.loc.gov/collections/chronicling-america/about-this-collection/](https://www.loc.gov/collections/chronicling-america/about-this-collection/) (accessed 2026).
+9. <a id="endnote-9"></a> "Chronicling America: Historic American Newspapers," Library of Congress. [https://www.loc.gov/collections/chronicling-america/about-this-collection/](https://www.loc.gov/collections/chronicling-america/about-this-collection/) (accessed 2026).
 
-10.<a id="endnote-10"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
+10. <a id="endnote-10"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
 
-11.<a id="endnote-11"></a> "Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen," Deutscher Wetterdienst, 2016. [https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\_tambora\_1816\_global.pdf](https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf) (accessed 2026).
+11. <a id="endnote-11"></a> "Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen," Deutscher Wetterdienst, 2016. [https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\_tambora\_1816\_global.pdf](https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf) (accessed 2026).
 
-12.<a id="endnote-12"></a> "When was the worst summer? Was there a year without a summer?," BBC Weather, 2024. [https://www.bbc.com/weather/articles/c2x3ke0l46ko](https://www.bbc.com/weather/articles/c2x3ke0l46ko) (accessed 2026).
+12. <a id="endnote-12"></a> "When was the worst summer? Was there a year without a summer?," BBC Weather, 2024. [https://www.bbc.com/weather/articles/c2x3ke0l46ko](https://www.bbc.com/weather/articles/c2x3ke0l46ko) (accessed 2026).
 
-13.<a id="endnote-13"></a> "1816: The Year Without a Summer," New England Historical Society, 2014. [https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/](https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/) (accessed 2026).
+13. <a id="endnote-13"></a> "1816: The Year Without a Summer," New England Historical Society, 2014. [https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/](https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/) (accessed 2026).
 
-14.<a id="endnote-14"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+14. <a id="endnote-14"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
 
-15.<a id="endnote-15"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+15. <a id="endnote-15"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
 
-16.<a id="endnote-16"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
+16. <a id="endnote-16"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
 
-17.<a id="endnote-17"></a> "How the 1815 eruption of Mount Tambora produced the 'Year Without a Summer'," Encyclopaedia Britannica. [https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight](https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight) (accessed 2026).
+17. <a id="endnote-17"></a> "How the 1815 eruption of Mount Tambora produced the 'Year Without a Summer'," Encyclopaedia Britannica. [https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight](https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight) (accessed 2026).

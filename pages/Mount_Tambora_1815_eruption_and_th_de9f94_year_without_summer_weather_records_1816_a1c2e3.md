@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -497,8 +497,8 @@ prev_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 05:52:16'
-last_modified_at: '2026-12-25 05:52:16'
+date: '2026-12-25 13:05:01'
+last_modified_at: '2026-12-25 13:05:01'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview-social-1dc6670ed4.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp
@@ -509,6 +509,14 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_sum
 share_hook: How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?
 social_card_layout: image
 social_image_alt: Preview card for "What Was the Weather Like in 1816?", with A historical weather map of the North Atlantic and Europe for 1816, with rain clouds over fields and a frost-covered beside the title.
+overview_data:
+  key_facts:
+  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements. They are precise for their locations but…
+  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied…'
+  - Natural proxies. Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
+  summary: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather. Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded…
+  intro: The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather. Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded…
+  heading: What Was the Weather Like in 1816?
 archetype: historical
 page_role: primary_sources
 role_data:
@@ -538,10 +546,14 @@ role_data:
     excerpt: Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
     shows: Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
   count: 3
+  key_facts:
+  - Instrumental series. A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements. They are precise for their locations but…
+  - 'Documentary records. Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places. They are rich but selective: literate observers were relatively prosperous, and editors copied…'
+  - Natural proxies. Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context. Paleoclimate archives of these records are curated by national data centres.
   heading: What Was the Weather Like in 1816?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -561,7 +573,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
@@ -576,7 +588,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 The phrase "Year Without a Summer" describes a real climate anomaly but a misleadingly uniform one. In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: NOAA Climate.gov, 2015">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/ngeo2404" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Nature Geoscience, 2015">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Geoscience, 2015</span><span class="citation-popover-title">The year without a summer</span></span></span>. Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded depended on regional circulation, local topography and the quality of the surviving instruments and diaries<span class="citation-chip-wrap"><a class="citation-chip" href="https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: NASA Earth Observatory, 2009">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NASA Earth Observatory, 2009</span><span class="citation-popover-title">Mount Tambora Volcano, Sumbawa Island, Indonesia</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.usgs.gov/volcanoes/tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: U.S. Geological Survey, 2023">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">U.S. Geological Survey, 2023</span><span class="citation-popover-title">Tambora</span></span></span>.
 
-This page follows the weather of 1816 region by region and then asks a harder question: what can the records actually prove? The short answer is that the broad pattern is well documented, while many vivid details are local, retrospective or copied from a small number of witnesses<span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: University of Bern, 2011">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Climate of the Past, 2016">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
+This page follows the weather of 1816 region by region and then asks a harder question: what can the records actually prove? The short answer is that the broad pattern is well documented, while many vivid details are local, retrospective or copied from a small number of witnesses<span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: University of Bern, 2011">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp-12-1361-2016" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Climate of the Past, 2016">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
 
 
 
@@ -586,7 +598,7 @@ This page follows the weather of 1816 region by region and then asks a harder qu
 
 Across western and central Europe the summer of 1816 was notable less for spectacular frost than for persistent cold and rain. Grain ripened late or not at all, hay could not be dried, and potatoes rotted in waterlogged ground<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: NOAA Climate.gov, 2015">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Deutscher Wetterdienst, 2016">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Deutscher Wetterdienst, 2016</span><span class="citation-popover-title">Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen</span></span></span>. Switzerland and southern Germany suffered the most severe food shortages, remembered in Swiss German as the *Hungerjahr*, while parts of France, the Low Countries and Britain recorded cold, cloudy and wet conditions that reduced harvests and raised prices<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: NOAA Climate.gov, 2015">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: University of Bern, 2011">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span>.
 
-The pattern was not a simple blanket of cold. Weather diaries and early instrumental series show short warm spells interspersed with sharp cold snaps, and the timing of rain mattered as much as the average temperature<span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: University of Bern, 2011">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span>. A wet June delayed ripening; a cold July damaged the grain that had survived; an early autumn frost could finish the harvest even where the summer had not been exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Climate of the Past, 2016">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
+The pattern was not a simple blanket of cold. Weather diaries and early instrumental series show short warm spells interspersed with sharp cold snaps, and the timing of rain mattered as much as the average temperature<span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: University of Bern, 2011">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span>. A wet June delayed ripening; a cold July damaged the grain that had survived; an early autumn frost could finish the harvest even where the summer had not been exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp-12-1361-2016" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Climate of the Past, 2016">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
 
 
 
@@ -635,38 +647,38 @@ What the records cannot support is a simple one-to-one map from eruption to weat
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+1. <a id="endnote-1"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
 
-2.<a id="endnote-2"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+2. <a id="endnote-2"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
 
-3.<a id="endnote-3"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
+3. <a id="endnote-3"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
 
-4.<a id="endnote-4"></a> "Weather and Climate Extreme Events in a Changing Climate," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/) (accessed 2026).
+4. <a id="endnote-4"></a> "Weather and Climate Extreme Events in a Changing Climate," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/) (accessed 2026).
 
-5.<a id="endnote-5"></a> "Paleoclimatology," NOAA National Centers for Environmental Information, 2024. [https://www.ncei.noaa.gov/products/paleoclimatology](https://www.ncei.noaa.gov/products/paleoclimatology) (accessed 2026).
+5. <a id="endnote-5"></a> "Paleoclimatology," NOAA National Centers for Environmental Information, 2024. [https://www.ncei.noaa.gov/products/paleoclimatology](https://www.ncei.noaa.gov/products/paleoclimatology) (accessed 2026).
 
-6.<a id="endnote-6"></a> "Climate change: global temperature," NOAA Climate.gov, 2024. [https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature](https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature) (accessed 2026).
+6. <a id="endnote-6"></a> "Climate change: global temperature," NOAA Climate.gov, 2024. [https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature](https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature) (accessed 2026).
 
-7.<a id="endnote-7"></a> "Chronicling America: Historic American Newspapers," Library of Congress. [https://www.loc.gov/collections/chronicling-america/about-this-collection/](https://www.loc.gov/collections/chronicling-america/about-this-collection/) (accessed 2026).
+7. <a id="endnote-7"></a> "Chronicling America: Historic American Newspapers," Library of Congress. [https://www.loc.gov/collections/chronicling-america/about-this-collection/](https://www.loc.gov/collections/chronicling-america/about-this-collection/) (accessed 2026).
 
-8.<a id="endnote-8"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+8. <a id="endnote-8"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
 
-9.<a id="endnote-9"></a> "Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816," University of Bern, 2011. [https://boris.unibe.ch/9225/1/s1%282%29.pdf](https://boris.unibe.ch/9225/1/s1%282%29.pdf) (accessed 2026).
+9. <a id="endnote-9"></a> "Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816," University of Bern, 2011. [https://boris.unibe.ch/9225/1/s1%282%29.pdf](https://boris.unibe.ch/9225/1/s1%282%29.pdf) (accessed 2026).
 
-10.<a id="endnote-10"></a> "Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands," Climate of the Past, 2016. [https://doi.org/10.5194/cp-12-1361-2016](https://doi.org/10.5194/cp-12-1361-2016) (accessed 2026).
+10. <a id="endnote-10"></a> "Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands," Climate of the Past, 2016. [https://doi.org/10.5194/cp-12-1361-2016](https://doi.org/10.5194/cp-12-1361-2016) (accessed 2026).
 
-11.<a id="endnote-11"></a> "Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen," Deutscher Wetterdienst, 2016. [https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\_tambora\_1816\_global.pdf](https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf) (accessed 2026).
+11. <a id="endnote-11"></a> "Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen," Deutscher Wetterdienst, 2016. [https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\_tambora\_1816\_global.pdf](https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf) (accessed 2026).
 
-12.<a id="endnote-12"></a> "1816: The Year Without a Summer," New England Historical Society, 2014. [https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/](https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/) (accessed 2026).
+12. <a id="endnote-12"></a> "1816: The Year Without a Summer," New England Historical Society, 2014. [https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/](https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/) (accessed 2026).
 
-13.<a id="endnote-13"></a> "When was the worst summer? Was there a year without a summer?," BBC Weather, 2024. [https://www.bbc.com/weather/articles/c2x3ke0l46ko](https://www.bbc.com/weather/articles/c2x3ke0l46ko) (accessed 2026).
+13. <a id="endnote-13"></a> "When was the worst summer? Was there a year without a summer?," BBC Weather, 2024. [https://www.bbc.com/weather/articles/c2x3ke0l46ko](https://www.bbc.com/weather/articles/c2x3ke0l46ko) (accessed 2026).
 
-14.<a id="endnote-14"></a> "The year without a summer," Nature Geoscience, 2015. [https://doi.org/10.1038/ngeo2404](https://doi.org/10.1038/ngeo2404) (accessed 2026).
+14. <a id="endnote-14"></a> "The year without a summer," Nature Geoscience, 2015. [https://doi.org/10.1038/ngeo2404](https://doi.org/10.1038/ngeo2404) (accessed 2026).
 
-15.<a id="endnote-15"></a> "Timing and climate forcing of volcanic eruptions for the past 2,500 years," Nature, 2015. [https://doi.org/10.1038/nature14565](https://doi.org/10.1038/nature14565) (accessed 2026).
+15. <a id="endnote-15"></a> "Timing and climate forcing of volcanic eruptions for the past 2,500 years," Nature, 2015. [https://doi.org/10.1038/nature14565](https://doi.org/10.1038/nature14565) (accessed 2026).
 
-16.<a id="endnote-16"></a> "How the 1815 eruption of Mount Tambora produced the 'Year Without a Summer'," Encyclopaedia Britannica. [https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight](https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight) (accessed 2026).
+16. <a id="endnote-16"></a> "How the 1815 eruption of Mount Tambora produced the 'Year Without a Summer'," Encyclopaedia Britannica. [https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight](https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight) (accessed 2026).
 
-17.<a id="endnote-17"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change, 2016. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed 2026).
+17. <a id="endnote-17"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change, 2016. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed 2026).
 
-18.<a id="endnote-18"></a> "Volcanic Eruptions," NOAA Climate.gov. [https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions](https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions) (accessed 2026).
+18. <a id="endnote-18"></a> "Volcanic Eruptions," NOAA Climate.gov. [https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions](https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions) (accessed 2026).

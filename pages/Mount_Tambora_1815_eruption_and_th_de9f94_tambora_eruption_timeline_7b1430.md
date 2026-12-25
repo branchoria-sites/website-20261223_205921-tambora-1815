@@ -338,12 +338,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -517,8 +517,8 @@ next_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 05:52:00'
-last_modified_at: '2026-12-25 05:52:00'
+date: '2026-12-25 13:04:47'
+last_modified_at: '2026-12-25 13:04:47'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview-social-ea5b7c3536.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp
@@ -529,6 +529,17 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption
 share_hook: The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.
 social_card_layout: image
 social_image_alt: Preview card for "What Happened When Mount Tambora Blew Apart?", with the selected article image beside the title.
+overview_data:
+  key_facts:
+  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several…
+  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in…
+  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far…'
+  - The timeline matters because it separates what contemporaries observed, what geologists have reconstructed from deposits, and what remains uncertain.
+  - Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region.
+  - Its slopes were not wilderness.
+  summary: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest…
+  intro: Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several kilometres wide. Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest…
+  heading: What Happened When Mount Tambora Blew Apart?
 archetype: historical
 page_role: timeline
 role_data:
@@ -542,10 +553,17 @@ role_data:
     description: The paroxysm came on the evening of 10 April and continued into 11 April. Accounts describe an eruption column that rose to roughly 40 kilometres, high enough to enter the stratosphere, and ash that darkened the sky over a wide area for two days. The eruption was heard more than 2,000 kilometres away, on Sumatra and Java, and the sound was mistaken in some…
     significance: The human consequences on Sumbawa were concentrated in those hours.
   count: 2
+  key_facts:
+  - Mount Tambora, on the northern peninsula of Sumbawa in present-day Indonesia, began its decisive eruption on 5 April 1815 and reached a paroxysm on 10–11 April that removed roughly 1,400 metres from the summit and left a caldera several…
+  - Measured on the Volcanic Explosivity Index (VEI), a logarithmic scale volcanologists use to compare explosive eruptions, Tambora rates as a VEI 7 — the largest eruption in the period of written observation, though not the largest in…
+  - 'The local disaster was immediate and overwhelming: pyroclastic flows, ash fall, tsunamis and the collapse of the mountain destroyed the Tambora kingdom and killed thousands outright, with famine and disease pushing the wider death toll far…'
+  - The timeline matters because it separates what contemporaries observed, what geologists have reconstructed from deposits, and what remains uncertain.
+  - Before 1815, Tambora rose to about 4,300 metres above sea level, making it one of the highest peaks in the region.
+  - Its slopes were not wilderness.
   heading: What Happened When Mount Tambora Blew Apart?
 source_count: 21
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
@@ -656,51 +674,51 @@ Archaeology fills some gaps. The buried site excavated from 2004 provides direct
 
 Recent scholarship has refined the eruption's scale and consequences while confirming the broad sequence. Volcanological estimates of erupted volume and magma composition have been revised using deposit mapping and geochemistry<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.jstor.org/stable/3351140" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: JSTOR">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">JSTOR</span><span class="citation-popover-title">Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its...</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.sciencedirect.com/science/article/pii/S0377027314002601" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Journal of Volcanology and Geothermal Research, 2014">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Journal of Volcanology and Geothermal Research, 2014</span><span class="citation-popover-title">New estimates of the 1815 Tambora eruption volume</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Geophysical Research Letters, 2004">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Geophysical Research Letters, 2004</span><span class="citation-popover-title">Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora</span></span></span>, and the Smithsonian's Global Volcanism Program records Tambora's VEI 7 classification and compares it with other large Holocene eruptions<span class="citation-chip-wrap"><a class="citation-chip" href="https://volcano.si.edu/volcano.cfm?vn=264040" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Smithsonian Institution Global Volcanism Program">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Smithsonian Institution Global Volcanism Program</span><span class="citation-popover-title">Tambora</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Smithsonian Institution Global Volcanism Program">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Smithsonian Institution Global Volcanism Program</span><span class="citation-popover-title">Volcanic Explosivity Index (VEI</span></span></span>. NASA's Earth Observatory image makes the present caldera's dimensions visible<span class="citation-chip-wrap"><a class="citation-chip" href="https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: NASA Earth Observatory, 2009">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NASA Earth Observatory, 2009</span><span class="citation-popover-title">Mount Tambora Volcano, Sumbawa Island, Indonesia</span></span></span>.
 
-Historians and archaeologists have also enriched the local story. Excavations on Sumbawa revealed a buried settlement often called a Pompeii of the East<span class="citation-chip-wrap"><a class="citation-chip" href="https://news.bbc.co.uk/2/hi/science/nature/4748902.stm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: BBC News, 2006">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC News, 2006</span><span class="citation-popover-title">Pompeii of the East discovered</span></span></span>, while reporting at the time documented the discovery of a lost kingdom and the human cost of the eruption<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: The Guardian, 2006">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Guardian, 2006</span><span class="citation-popover-title">Scientists find lost civilisation buried by volcano</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: The New York Times, 2006">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The New York Times, 2006</span><span class="citation-popover-title">Under an 1815 Volcano Eruption, Remains of a Lost Kingdom</span></span></span>. University and museum researchers continue to study the tambora language and the archaeology of the buried culture<span class="citation-chip-wrap"><a class="citation-chip" href="http://www.uri.edu/news/releases/index.php?id=3467" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: University of Rhode Island, 2006">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Rhode Island, 2006</span><span class="citation-popover-title">URI volcanologist discovers lost kingdom of Tambora</span></span></span>, and accessible summaries place the event alongside the broader environmental history of the period<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Climate in Arts and History, Smith College">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate in Arts and History, Smith College</span><span class="citation-popover-title">The Eruption of Mount Tambora (1815-1818</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/place/Mount-Tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Encyclopaedia Britannica">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">Mount Tambora \&#124; Location, Eruptions, Map, &amp; Facts</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Encyclopaedia Britannica">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">What happened during Mount Tambora&#x27;s 1815 eruption?</span></span></span>. The exact death toll remains a reconstruction, but the combination of volcanological, archaeological and archival evidence makes Tambora one of the most thoroughly documented eruptions in history. The timeline is therefore not just a list of dates: it is the anchor for every later claim about climate, migration and cultural memory.
+Historians and archaeologists have also enriched the local story. Excavations on Sumbawa revealed a buried settlement often called a Pompeii of the East<span class="citation-chip-wrap"><a class="citation-chip" href="https://news.bbc.co.uk/2/hi/science/nature/4748902.stm" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: BBC News, 2006">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC News, 2006</span><span class="citation-popover-title">Pompeii of the East discovered</span></span></span>, while reporting at the time documented the discovery of a lost kingdom and the human cost of the eruption<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: The Guardian, 2006">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Guardian, 2006</span><span class="citation-popover-title">Scientists find lost civilisation buried by volcano</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: The New York Times, 2006">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The New York Times, 2006</span><span class="citation-popover-title">Under an 1815 Volcano Eruption, Remains of a Lost Kingdom</span></span></span>. University and museum researchers continue to study the tambora language and the archaeology of the buried culture<span class="citation-chip-wrap"><a class="citation-chip" href="http://www.uri.edu/news/releases/index.php?id=3467" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: University of Rhode Island, 2006">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Rhode Island, 2006</span><span class="citation-popover-title">URI volcanologist discovers lost kingdom of Tambora</span></span></span>, and accessible summaries place the event alongside the broader environmental history of the period<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Climate in Arts and History, Smith College">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate in Arts and History, Smith College</span><span class="citation-popover-title">The Eruption of Mount Tambora (1815-1818</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/place/Mount-Tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Encyclopaedia Britannica">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">Mount Tambora &#124; Location, Eruptions, Map, &amp; Facts</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Encyclopaedia Britannica">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">What happened during Mount Tambora&#x27;s 1815 eruption?</span></span></span>. The exact death toll remains a reconstruction, but the combination of volcanological, archaeological and archival evidence makes Tambora one of the most thoroughly documented eruptions in history. The timeline is therefore not just a list of dates: it is the anchor for every later claim about climate, migration and cultural memory.
 
 
 
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "1815 eruption of Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/1815\_eruption\_of\_Mount\_Tambora](https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora) (accessed December 25, 2026).
+1. <a id="endnote-1"></a> "1815 eruption of Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/1815\_eruption\_of\_Mount\_Tambora](https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora) (accessed December 25, 2026).
 
-2.<a id="endnote-2"></a> "[Mount Tambora 1815]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}): The Largest Eruption in Recorded History," VolcanoDB. [https://volcanodb.com/mount-tambora-eruption](https://volcanodb.com/mount-tambora-eruption) (accessed December 25, 2026).
+2. <a id="endnote-2"></a> "[Mount Tambora 1815]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}): The Largest Eruption in Recorded History," VolcanoDB. [https://volcanodb.com/mount-tambora-eruption](https://volcanodb.com/mount-tambora-eruption) (accessed December 25, 2026).
 
-3.<a id="endnote-3"></a> "Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Tambora](https://en.wikipedia.org/wiki/Mount_Tambora) (accessed December 25, 2026).
+3. <a id="endnote-3"></a> "Mount Tambora," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Tambora](https://en.wikipedia.org/wiki/Mount_Tambora) (accessed December 25, 2026).
 
-4.<a id="endnote-4"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its..." JSTOR. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed December 25, 2026).
+4. <a id="endnote-4"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its..." JSTOR. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed December 25, 2026).
 
-5.<a id="endnote-5"></a> "The Eruption of Mount Tambora in 1815," ThoughtCo. [https://www.thoughtco.com/mount-tambora-1773768](https://www.thoughtco.com/mount-tambora-1773768) (accessed December 25, 2026).
+5. <a id="endnote-5"></a> "The Eruption of Mount Tambora in 1815," ThoughtCo. [https://www.thoughtco.com/mount-tambora-1773768](https://www.thoughtco.com/mount-tambora-1773768) (accessed December 25, 2026).
 
-6.<a id="endnote-6"></a> "The Eruption of Mount Tambora (1815-1818)," Climate in Arts and History, Smith College. [https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/](https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/) (accessed December 25, 2026).
+6. <a id="endnote-6"></a> "The Eruption of Mount Tambora (1815-1818)," Climate in Arts and History, Smith College. [https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/](https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/) (accessed December 25, 2026).
 
-7.<a id="endnote-7"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed December 25, 2026).
+7. <a id="endnote-7"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed December 25, 2026).
 
-8.<a id="endnote-8"></a> "Mount Mazama," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Mazama](https://en.wikipedia.org/wiki/Mount_Mazama) (accessed December 25, 2026).
+8. <a id="endnote-8"></a> "Mount Mazama," Wikipedia. [https://en.wikipedia.org/wiki/Mount\_Mazama](https://en.wikipedia.org/wiki/Mount_Mazama) (accessed December 25, 2026).
 
-9.<a id="endnote-9"></a> "Caldera," Wikipedia. [https://en.wikipedia.org/wiki/Caldera](https://en.wikipedia.org/wiki/Caldera) (accessed December 25, 2026).
+9. <a id="endnote-9"></a> "Caldera," Wikipedia. [https://en.wikipedia.org/wiki/Caldera](https://en.wikipedia.org/wiki/Caldera) (accessed December 25, 2026).
 
-10.<a id="endnote-10"></a> "Volcano," Wikipedia. [https://en.wikipedia.org/wiki/Volcano](https://en.wikipedia.org/wiki/Volcano) (accessed December 25, 2026).
+10. <a id="endnote-10"></a> "Volcano," Wikipedia. [https://en.wikipedia.org/wiki/Volcano](https://en.wikipedia.org/wiki/Volcano) (accessed December 25, 2026).
 
-11.<a id="endnote-11"></a> "Mount Tambora \| Location, Eruptions, Map, & Facts," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed December 25, 2026).
+11. <a id="endnote-11"></a> "Mount Tambora \| Location, Eruptions, Map, & Facts," Encyclopaedia Britannica. [https://www.britannica.com/place/Mount-Tambora](https://www.britannica.com/place/Mount-Tambora) (accessed December 25, 2026).
 
-12.<a id="endnote-12"></a> "What happened during Mount Tambora's 1815 eruption?" Encyclopaedia Britannica. [https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption](https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption) (accessed December 25, 2026).
+12. <a id="endnote-12"></a> "What happened during Mount Tambora's 1815 eruption?" Encyclopaedia Britannica. [https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption](https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption) (accessed December 25, 2026).
 
-13.<a id="endnote-13"></a> "Pompeii of the East discovered," BBC News, 2006. [https://news.bbc.co.uk/2/hi/science/nature/4748902.stm](https://news.bbc.co.uk/2/hi/science/nature/4748902.stm) (accessed 2026).
+13. <a id="endnote-13"></a> "Pompeii of the East discovered," BBC News, 2006. [https://news.bbc.co.uk/2/hi/science/nature/4748902.stm](https://news.bbc.co.uk/2/hi/science/nature/4748902.stm) (accessed 2026).
 
-14.<a id="endnote-14"></a> "Scientists find lost civilisation buried by volcano," The Guardian, 2006. [https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia](https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia) (accessed 2026).
+14. <a id="endnote-14"></a> "Scientists find lost civilisation buried by volcano," The Guardian, 2006. [https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia](https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia) (accessed 2026).
 
-15.<a id="endnote-15"></a> "URI volcanologist discovers lost kingdom of Tambora," University of Rhode Island, 2006. [http://www.uri.edu/news/releases/index.php?id=3467](http://www.uri.edu/news/releases/index.php?id=3467) (accessed 2026).
+15. <a id="endnote-15"></a> "URI volcanologist discovers lost kingdom of Tambora," University of Rhode Island, 2006. [http://www.uri.edu/news/releases/index.php?id=3467](http://www.uri.edu/news/releases/index.php?id=3467) (accessed 2026).
 
-16.<a id="endnote-16"></a> "Under an 1815 Volcano Eruption, Remains of a Lost Kingdom," The New York Times, 2006. [https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html](https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html) (accessed 2026).
+16. <a id="endnote-16"></a> "Under an 1815 Volcano Eruption, Remains of a Lost Kingdom," The New York Times, 2006. [https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html](https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html) (accessed 2026).
 
-17.<a id="endnote-17"></a> "New estimates of the 1815 Tambora eruption volume," Journal of Volcanology and Geothermal Research, 2014. [https://www.sciencedirect.com/science/article/pii/S0377027314002601](https://www.sciencedirect.com/science/article/pii/S0377027314002601) (accessed 2026).
+17. <a id="endnote-17"></a> "New estimates of the 1815 Tambora eruption volume," Journal of Volcanology and Geothermal Research, 2014. [https://www.sciencedirect.com/science/article/pii/S0377027314002601](https://www.sciencedirect.com/science/article/pii/S0377027314002601) (accessed 2026).
 
-18.<a id="endnote-18"></a> "Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora," Geophysical Research Letters, 2004. [https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf](https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf) (accessed 2026).
+18. <a id="endnote-18"></a> "Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora," Geophysical Research Letters, 2004. [https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf](https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf) (accessed 2026).
 
-19.<a id="endnote-19"></a> "Tambora," Smithsonian Institution Global Volcanism Program. [https://volcano.si.edu/volcano.cfm?vn=264040](https://volcano.si.edu/volcano.cfm?vn=264040) (accessed 2026).
+19. <a id="endnote-19"></a> "Tambora," Smithsonian Institution Global Volcanism Program. [https://volcano.si.edu/volcano.cfm?vn=264040](https://volcano.si.edu/volcano.cfm?vn=264040) (accessed 2026).
 
-20.<a id="endnote-20"></a> "Volcanic Explosivity Index (VEI)," Smithsonian Institution Global Volcanism Program. [http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI](http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI) (accessed 2026).
+20. <a id="endnote-20"></a> "Volcanic Explosivity Index (VEI)," Smithsonian Institution Global Volcanism Program. [http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI](http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI) (accessed 2026).
 
-21.<a id="endnote-21"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+21. <a id="endnote-21"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).

@@ -408,6 +408,11 @@
   },
   {
    "source": "/the-most-famous-literary-response/",
+   "target": "/what-was-the-weather-like-in-1816/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-most-famous-literary-response/",
    "target": "https://doi.org/10.1080/10509585.2013.766402",
    "kind": "cites"
   },

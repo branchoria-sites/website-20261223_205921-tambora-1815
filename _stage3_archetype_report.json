@@ -16,7 +16,7 @@
     },
     {
       "archetype": "historical",
-      "item_count": 4,
+      "item_count": 3,
       "page_role": "context_map",
       "source": "front_matter",
       "title": "What Happened to Sumbawa After Tambora?"
@@ -51,7 +51,7 @@
     },
     {
       "archetype": "historical",
-      "item_count": 6,
+      "item_count": 10,
       "page_role": "context_map",
       "source": "front_matter",
       "title": "Who Paid the Price for the Year Without a Summer?"

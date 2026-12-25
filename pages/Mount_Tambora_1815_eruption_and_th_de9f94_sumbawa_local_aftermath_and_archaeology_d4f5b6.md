@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -503,8 +503,8 @@ next_link:
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
-date: '2026-12-25 05:52:29'
-last_modified_at: '2026-12-25 05:52:29'
+date: '2026-12-25 13:05:12'
+last_modified_at: '2026-12-25 13:05:12'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview-social-0dd5a86e0b.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp
@@ -515,6 +515,17 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_af
 share_hook: 'The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.'
 social_card_layout: image
 social_image_alt: Preview card for "What Happened to Sumbawa After Tambora?", with An archaeological excavation on a tropical volcanic slope with charred timber posts, broken pottery and ash layers, a beside the title.
+overview_data:
+  key_facts:
+  - 'The global story of Tambora is familiar: a tropical eruption cooled the world and helped produce the Year Without a Summer, a crisis narrated in book-length accounts of 1816.'
+  - The local story is less often told in detail and is far more devastating.
+  - On Sumbawa, in what is now Indonesia, the eruption destroyed settlements, buried a kingdom and killed a large share of the island's population.
+  - Recovery took decades, and the archaeological and archival record is still being reconstructed.
+  - 'This page treats the Indonesian aftermath on its own terms: the immediate destruction, the colonial record, the archaeology of the buried kingdom and the long path to recovery and memory.'
+  - Before 1815 Tambora supported a kingdom whose villages lay on the mountain's fertile slopes.
+  summary: 'The global story of Tambora is familiar: a tropical eruption cooled the world and helped produce the Year Without a Summer, a crisis narrated in book-length accounts of 1816. The local story is less often told in detail and is far more devastating. On Sumbawa, in what is now Indonesia, the eruption destroyed settlements, buried a kingdom and killed a large share of the island''s population. Recovery took decades, and…'
+  intro: 'The global story of Tambora is familiar: a tropical eruption cooled the world and helped produce the Year Without a Summer, a crisis narrated in book-length accounts of 1816. The local story is less often told in detail and is far more devastating. On Sumbawa, in what is now Indonesia, the eruption destroyed settlements, buried a kingdom and killed a large share of the island''s population. Recovery took decades, and…'
+  heading: What Happened to Sumbawa After Tambora?
 archetype: historical
 page_role: context_map
 role_data:
@@ -540,18 +551,18 @@ role_data:
     lat: null
     lon: null
     map_url: https://www.openstreetmap.org/search?query=Indonesia
-  - name: Past
-    region: ''
-    note: ''
-    coordinates: ''
-    lat: null
-    lon: null
-    map_url: https://www.openstreetmap.org/search?query=Past
-  count: 4
+  count: 3
+  key_facts:
+  - 'The global story of Tambora is familiar: a tropical eruption cooled the world and helped produce the Year Without a Summer, a crisis narrated in book-length accounts of 1816.'
+  - The local story is less often told in detail and is far more devastating.
+  - On Sumbawa, in what is now Indonesia, the eruption destroyed settlements, buried a kingdom and killed a large share of the island's population.
+  - Recovery took decades, and the archaeological and archival record is still being reconstructed.
+  - 'This page treats the Indonesian aftermath on its own terms: the immediate destruction, the colonial record, the archaeology of the buried kingdom and the long path to recovery and memory.'
+  - Before 1815 Tambora supported a kingdom whose villages lay on the mountain's fertile slopes.
   heading: What Happened to Sumbawa After Tambora?
 source_count: 18
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
@@ -568,7 +579,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
@@ -600,7 +611,6 @@ The destruction was not only physical. The eruption severed local trade routes, 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
 
 ## Colonial records and the problem of perspective {#colonial-records-and-the-problem-of-perspective}
 
@@ -620,7 +630,6 @@ The comparison is journalistic, but the archaeology is substantive. It demonstra
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QYfBY1qgD2I" title="What Really Happened In The Year Without A Summer?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer">What Really Happened In The Year Without A Summer?</a></p><p class="youtube-embed-meta">Channel: History Peaks &amp; Pitfalls</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QYfBY1qgD2I">Open on YouTube</a></p></div></div></div>
 
 ## Volcanology of the local event {#volcanology-of-the-local-event}
 
@@ -640,42 +649,41 @@ Popular accounts often focus on the dramatic global consequences and forget the 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "Memoir of the Life and Public Services of Sir Thomas Stamford Raffles," Internet Archive, 1830. [https://archive.org/stream/memoiroflifepubl00raff](https://archive.org/stream/memoiroflifepubl00raff) (accessed 2026).
+1. <a id="endnote-1"></a> "Memoir of the Life and Public Services of Sir Thomas Stamford Raffles," Internet Archive, 1830. [https://archive.org/stream/memoiroflifepubl00raff](https://archive.org/stream/memoiroflifepubl00raff) (accessed 2026).
 
-2.<a id="endnote-2"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+2. <a id="endnote-2"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
 
-3.<a id="endnote-3"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+3. <a id="endnote-3"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
 
-4.<a id="endnote-4"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
+4. <a id="endnote-4"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
 
-5.<a id="endnote-5"></a> "Kementerian Energi dan Sumber Daya Mineral," Kementerian ESDM Republik Indonesia. [https://www.esdm.go.id/](https://www.esdm.go.id/) (accessed 2026).
+5. <a id="endnote-5"></a> "Kementerian Energi dan Sumber Daya Mineral," Kementerian ESDM Republik Indonesia. [https://www.esdm.go.id/](https://www.esdm.go.id/) (accessed 2026).
 
-6.<a id="endnote-6"></a> "Badan Meteorologi, Klimatologi, dan Geofisika," BMKG Republik Indonesia. [https://www.bmkg.go.id/](https://www.bmkg.go.id/) (accessed 2026).
+6. <a id="endnote-6"></a> "Badan Meteorologi, Klimatologi, dan Geofisika," BMKG Republik Indonesia. [https://www.bmkg.go.id/](https://www.bmkg.go.id/) (accessed 2026).
 
-7.<a id="endnote-7"></a> "'Pompeii of the East' discovered," BBC News, 2006. [https://news.bbc.co.uk/2/hi/science/nature/4748902.stm](https://news.bbc.co.uk/2/hi/science/nature/4748902.stm) (accessed 2026).
+7. <a id="endnote-7"></a> "'Pompeii of the East' discovered," BBC News, 2006. [https://news.bbc.co.uk/2/hi/science/nature/4748902.stm](https://news.bbc.co.uk/2/hi/science/nature/4748902.stm) (accessed 2026).
 
-8.<a id="endnote-8"></a> "Scientists find lost civilisation buried by volcano," The Guardian, 2006. [https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia](https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia) (accessed 2026).
+8. <a id="endnote-8"></a> "Scientists find lost civilisation buried by volcano," The Guardian, 2006. [https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia](https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia) (accessed 2026).
 
-9.<a id="endnote-9"></a> "URI volcanologist discovers lost kingdom of Tambora," University of Rhode Island, 2006. [http://www.uri.edu/news/releases/index.php?id=3467](http://www.uri.edu/news/releases/index.php?id=3467) (accessed 2026).
+9. <a id="endnote-9"></a> "URI volcanologist discovers lost kingdom of Tambora," University of Rhode Island, 2006. [http://www.uri.edu/news/releases/index.php?id=3467](http://www.uri.edu/news/releases/index.php?id=3467) (accessed 2026).
 
-10.<a id="endnote-10"></a> "Under an 1815 Volcano Eruption, Remains of a Lost Kingdom," The New York Times, 2006. [https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html](https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html) (accessed 2026).
+10. <a id="endnote-10"></a> "Under an 1815 Volcano Eruption, Remains of a Lost Kingdom," The New York Times, 2006. [https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html](https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html) (accessed 2026).
 
-11.<a id="endnote-11"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath," Journal of Asian Studies, 1995. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed 2026).
+11. <a id="endnote-11"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath," Journal of Asian Studies, 1995. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed 2026).
 
-12.<a id="endnote-12"></a> "New estimates of the 1815 [Tambora eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }}) volume," Journal of Volcanology and Geothermal Research, 2014. [https://www.sciencedirect.com/science/article/pii/S0377027314002601](https://www.sciencedirect.com/science/article/pii/S0377027314002601) (accessed 2026).
+12. <a id="endnote-12"></a> "New estimates of the 1815 [Tambora eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }}) volume," Journal of Volcanology and Geothermal Research, 2014. [https://www.sciencedirect.com/science/article/pii/S0377027314002601](https://www.sciencedirect.com/science/article/pii/S0377027314002601) (accessed 2026).
 
-13.<a id="endnote-13"></a> "Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora," Geophysical Research Letters, 2004. [https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf](https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf) (accessed 2026).
+13. <a id="endnote-13"></a> "Magma volume, volatile emissions, and stratospheric aerosols from the 1815 eruption of Tambora," Geophysical Research Letters, 2004. [https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf](https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf) (accessed 2026).
 
-14.<a id="endnote-14"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
+14. <a id="endnote-14"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
 
-15.<a id="endnote-15"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
+15. <a id="endnote-15"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
 
-16.<a id="endnote-16"></a> "The National Archives," The National Archives (UK). [https://www.nationalarchives.gov.uk/](https://www.nationalarchives.gov.uk/) (accessed 2026).
+16. <a id="endnote-16"></a> "The National Archives," The National Archives (UK). [https://www.nationalarchives.gov.uk/](https://www.nationalarchives.gov.uk/) (accessed 2026).
 
-17.<a id="endnote-17"></a> "National Archives Catalog," U.S. National Archives and Records Administration. [https://www.archives.gov/research/catalog](https://www.archives.gov/research/catalog) (accessed 2026).
+17. <a id="endnote-17"></a> "National Archives Catalog," U.S. National Archives and Records Administration. [https://www.archives.gov/research/catalog](https://www.archives.gov/research/catalog) (accessed 2026).
 
-18.<a id="endnote-18"></a> "The eruption of Mount Tambora in 1815," ThoughtCo, 2019. [https://www.thoughtco.com/mount-tambora-1773768](https://www.thoughtco.com/mount-tambora-1773768) (accessed 2026).
+18. <a id="endnote-18"></a> "The eruption of Mount Tambora in 1815," ThoughtCo, 2019. [https://www.thoughtco.com/mount-tambora-1773768](https://www.thoughtco.com/mount-tambora-1773768) (accessed 2026).
