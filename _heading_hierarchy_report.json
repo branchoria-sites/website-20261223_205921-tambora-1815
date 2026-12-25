@@ -1,7 +1,7 @@
 {
-  "site_id": "captain-20261222-tambora-1815",
+  "site_id": "tambora-1815",
   "status": "measured",
-  "pages_read": 6,
+  "pages_read": 10,
   "pages_with_violations": 0,
   "total_violations": 0,
   "pages": [
@@ -49,145 +49,151 @@
           {
             "level": 3,
             "text": "How big was it, and how certain are the numbers?",
-            "position": 8086,
+            "position": 8076,
             "id": null
           },
           {
             "level": 3,
             "text": "The kingdom buried under the ash",
-            "position": 13522,
+            "position": 13512,
             "id": null
           },
           {
             "level": 2,
             "text": "How a tropical eruption chilled three continents",
-            "position": 15131,
+            "position": 15121,
             "id": null
           },
           {
             "level": 3,
             "text": "Sulfur, sunlight and the aerosol veil",
-            "position": 15189,
+            "position": 15179,
             "id": null
           },
           {
             "level": 3,
             "text": "Why the coldest year came a year later",
-            "position": 18799,
+            "position": 18824,
             "id": null
           },
           {
             "level": 2,
             "text": "1816 on the ground: three continents, three kinds of disaster",
-            "position": 21019,
+            "position": 21044,
             "id": null
           },
           {
             "level": 3,
             "text": "New England and Canada: frost in every summer month",
-            "position": 21090,
+            "position": 21115,
             "id": null
           },
           {
             "level": 3,
             "text": "Switzerland, Germany and Ireland: hunger, prices and disease",
-            "position": 23957,
+            "position": 23982,
             "id": null
           },
           {
             "level": 3,
             "text": "Asia: failed monsoons and a cholera pandemic",
-            "position": 27008,
+            "position": 26301,
             "id": null
           },
           {
             "level": 2,
             "text": "Famine, migration and the reshaping of ordinary life",
-            "position": 28712,
+            "position": 28737,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading the evidence honestly",
-            "position": 33359,
+            "position": 32405,
             "id": null
           },
           {
             "level": 3,
             "text": "Thermometers, diaries and ships' logs",
-            "position": 33398,
+            "position": 32444,
             "id": null
           },
           {
             "level": 3,
             "text": "Tree rings, ice cores and the attribution problem",
-            "position": 35340,
+            "position": 35372,
             "id": null
           },
           {
             "level": 2,
             "text": "From a rainy Geneva summer to Frankenstein — and to climate science",
-            "position": 38547,
+            "position": 37808,
             "id": null
           },
           {
             "level": 3,
             "text": "Villa Diodati, June 1816",
-            "position": 38624,
+            "position": 37885,
             "id": null
           },
           {
             "level": 3,
             "text": "From Franklin's hunch to ice-core proof",
-            "position": 41307,
+            "position": 41339,
             "id": null
           },
           {
             "level": 2,
             "text": "Visualising Tambora: what to show and why",
-            "position": 44885,
+            "position": 43973,
             "id": null
           },
           {
             "level": 2,
             "text": "Primary sources and further reading",
-            "position": 47084,
+            "position": 47146,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Tambora in the wider record",
+            "position": 48978,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 49259,
+            "position": 55402,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 54372,
+            "position": 60515,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 58380,
+            "position": 64523,
             "id": null
           },
           {
             "level": 3,
             "text": "1/72 Bio Volcano Mega Raptor Type ZOIDS Genesis Model Kit From Japan",
-            "position": 62369,
+            "position": 68512,
             "id": null
           },
           {
             "level": 3,
             "text": "Create Your Own Volcano Model Kit for Kids Create Your Own",
-            "position": 66304,
+            "position": 72447,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 69493,
+            "position": 75636,
             "id": null
           }
         ],
@@ -200,7 +206,94 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 30,
+          "total_headings": 31,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1090,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1235,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2787,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Villa Diodati summer",
+            "position": 7676,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the weather did and did not do",
+            "position": 13973,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Byron, Polidori and the Gothic response",
+            "position": 19114,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Frankenstein's afterlife",
+            "position": 22792,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the connection still matters",
+            "position": 27088,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visualising the literary aftermath",
+            "position": 32542,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 33373,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -240,6 +333,93 @@
       }
     },
     {
+      "path": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Happened to Sumbawa After Tambora?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 901,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1046,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2625,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The destruction of the Tambora kingdom",
+            "position": 6717,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Colonial records and the problem of perspective",
+            "position": 11400,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Archaeology and the \"Pompeii of the East\"",
+            "position": 16571,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Volcanology of the local event",
+            "position": 21538,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Recovery, memory and the modern record",
+            "position": 25956,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visualising the local aftermath",
+            "position": 31042,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 31855,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
       "path": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "audit": {
         "schema_version": 1,
@@ -253,115 +433,121 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 964,
+            "position": 830,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 4020,
+            "position": 3888,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 4165,
+            "position": 4033,
             "id": null
           },
           {
             "level": 2,
             "text": "Sulfur dioxide becomes a stratospheric aerosol",
-            "position": 5747,
+            "position": 5560,
             "id": null
           },
           {
             "level": 3,
             "text": "The chemistry of the veil",
-            "position": 5803,
+            "position": 5616,
             "id": null
           },
           {
             "level": 3,
             "text": "Size, lifetime and poleward spread",
-            "position": 8948,
+            "position": 8765,
             "id": null
           },
           {
             "level": 2,
             "text": "How a thin haze cools a whole planet",
-            "position": 11232,
+            "position": 11053,
             "id": null
           },
           {
             "level": 3,
             "text": "Radiative forcing, not shade",
-            "position": 11278,
+            "position": 11099,
             "id": null
           },
           {
             "level": 3,
             "text": "Why the cooling is uneven",
-            "position": 15198,
+            "position": 15025,
             "id": null
           },
           {
             "level": 2,
             "text": "Why 1816 was colder than 1815",
-            "position": 16643,
+            "position": 16470,
             "id": null
           },
           {
             "level": 2,
             "text": "Where the estimates come from, and why models disagree",
-            "position": 20140,
+            "position": 20497,
             "id": null
           },
           {
             "level": 2,
             "text": "Tambora as a natural experiment for aerosol forcing",
-            "position": 25435,
+            "position": 25794,
             "id": null
           },
           {
             "level": 2,
             "text": "Visualising the aerosol veil",
-            "position": 29813,
+            "position": 30714,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From Tambora to the observational era",
+            "position": 32810,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 32252,
+            "position": 39793,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "6 Pcs Volcano Science Kit Artificial Model Toy Simulation Adornments",
-            "position": 37725,
+            "position": 45266,
             "id": null
           },
           {
             "level": 3,
             "text": "Create Your Own Volcano Model Kit for Kids Create Your Own",
-            "position": 42421,
+            "position": 49962,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 46407,
+            "position": 53948,
             "id": null
           },
           {
             "level": 3,
             "text": "1/72 Bio Volcano Mega Raptor Type ZOIDS Genesis Model Kit From Japan",
-            "position": 50390,
+            "position": 57931,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53558,
+            "position": 61099,
             "id": null
           }
         ],
@@ -374,7 +560,88 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 20,
+          "total_headings": 21,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Did Tambora Shape Climate Science?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 888,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1033,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2609,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "From anecdote to radiative forcing",
+            "position": 6676,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ice cores, tree rings and the dating revolution",
+            "position": 12579,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Models, ensembles and the Tambora benchmark",
+            "position": 17784,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why Tambora matters beyond the past",
+            "position": 22381,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visualising the scientific legacy",
+            "position": 28994,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 30826,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -412,97 +679,103 @@
           {
             "level": 2,
             "text": "Before the blast: a 4,300-metre cone on an inhabited mountain",
-            "position": 4800,
+            "position": 4790,
             "id": null
           },
           {
             "level": 2,
             "text": "The five-day timeline: from first ash to caldera collapse",
-            "position": 8603,
+            "position": 8593,
             "id": null
           },
           {
             "level": 3,
             "text": "5 April: the first explosion",
-            "position": 8670,
+            "position": 8660,
             "id": null
           },
           {
             "level": 3,
             "text": "10–11 April: darkness, pyroclastic flows and tsunami",
-            "position": 9539,
+            "position": 9529,
             "id": null
           },
           {
             "level": 3,
             "text": "The mountain after: caldera collapse",
-            "position": 13936,
+            "position": 13926,
             "id": null
           },
           {
             "level": 2,
             "text": "VEI 7: what the classification does and does not tell us",
-            "position": 16360,
+            "position": 16350,
             "id": null
           },
           {
             "level": 2,
             "text": "The local catastrophe: buried settlements and a lost kingdom",
-            "position": 21156,
+            "position": 21148,
             "id": null
           },
           {
             "level": 2,
             "text": "Counting the dead: direct toll versus wider collapse",
-            "position": 24066,
+            "position": 24058,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading the local record honestly",
-            "position": 27969,
+            "position": 28497,
             "id": null
           },
           {
             "level": 2,
             "text": "Visualising the eruption's scale and destruction",
-            "position": 31463,
+            "position": 31991,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reassessing the size, toll and aftermath",
+            "position": 36106,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 35921,
+            "position": 43994,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "London Museum Practical Geology Underground Tourism Travel Giclée Print Poster",
-            "position": 41499,
+            "position": 49572,
             "id": null
           },
           {
             "level": 3,
             "text": "Wait I See A Rock Geologist Geology Framed Wall Art Poster Canvas Print Picture",
-            "position": 46820,
+            "position": 54893,
             "id": null
           },
           {
             "level": 3,
             "text": "Tectonic Plates World Map Moving Plates Geology Poster Print Framed Canvas",
-            "position": 52130,
+            "position": 60203,
             "id": null
           },
           {
             "level": 3,
             "text": "A3 British Minerals & Crystals Identification Chart Vintage Style Geology Poster",
-            "position": 57071,
+            "position": 65144,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 60405,
+            "position": 68478,
             "id": null
           }
         ],
@@ -515,7 +788,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 20,
+          "total_headings": 21,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -553,85 +826,91 @@
           {
             "level": 2,
             "text": "Step 1: ice cores fix the date and the sulfur dose",
-            "position": 9743,
+            "position": 9688,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 2: tree rings and written records establish the anomaly",
-            "position": 14999,
+            "position": 14944,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 3: models turn sulfur into radiative forcing and cooling",
-            "position": 18191,
+            "position": 18136,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 4: compare simulations with reconstructions to test attribution",
-            "position": 23295,
+            "position": 23240,
             "id": null
           },
           {
             "level": 2,
             "text": "Pitfalls when reading Tambora reconstructions",
-            "position": 27005,
+            "position": 26950,
             "id": null
           },
           {
             "level": 2,
             "text": "Edge cases: the 1810s were not a clean experiment",
-            "position": 32102,
+            "position": 32047,
             "id": null
           },
           {
             "level": 2,
             "text": "Background: why Tambora became the benchmark",
-            "position": 36025,
+            "position": 35026,
             "id": null
           },
           {
             "level": 2,
             "text": "Visualising the evidence chain",
-            "position": 38975,
+            "position": 37976,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the reconstruction stands now",
+            "position": 40820,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 42162,
+            "position": 48192,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "10pcs Volcano Eruption Model Simulation Volcano Science Kits Toys for Children",
-            "position": 47651,
+            "position": 53681,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 52387,
+            "position": 58417,
             "id": null
           },
           {
             "level": 3,
             "text": "1/72 Bio Volcano Mega Raptor Type ZOIDS Genesis Model Kit From Japan",
-            "position": 56373,
+            "position": 62403,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 60350,
+            "position": 66380,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 63558,
+            "position": 69588,
             "id": null
           }
         ],
@@ -644,7 +923,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 18,
+          "total_headings": 19,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -664,97 +943,103 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 983,
+            "position": 837,
             "id": null
           },
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 2388,
+            "position": 2369,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 2533,
+            "position": 2514,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 1: the harvest fails, but unevenly",
-            "position": 6161,
+            "position": 6079,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 2: prices transmit the shortage further than the weather does",
-            "position": 8823,
+            "position": 8741,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 3: the Hungerjahr in Switzerland and Germany",
-            "position": 12193,
+            "position": 12113,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 4: migration as survival, not adventure",
-            "position": 14536,
+            "position": 14456,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 5: disease follows scarcity and movement",
-            "position": 18978,
+            "position": 18902,
             "id": null
           },
           {
             "level": 2,
             "text": "Pitfalls: where the 1816 story is commonly overstated",
-            "position": 23244,
+            "position": 22291,
             "id": null
           },
           {
             "level": 2,
             "text": "Visualising the cascade",
-            "position": 29188,
+            "position": 31329,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hunger, relief and the historical record",
+            "position": 33244,
             "id": null
           },
           {
             "level": 2,
             "text": "Marketplace Samples",
-            "position": 31446,
+            "position": 41203,
             "id": "merchant-block-title"
           },
           {
             "level": 3,
             "text": "10pcs Volcano Eruption Model Simulation Volcano Science Kits Toys for Children",
-            "position": 36935,
+            "position": 46692,
             "id": null
           },
           {
             "level": 3,
             "text": "6 Pcs Volcano Science Kit Artificial Model Toy Simulation Adornments",
-            "position": 42035,
+            "position": 51792,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 46779,
+            "position": 56536,
             "id": null
           },
           {
             "level": 3,
             "text": "POPETPOP 10Pcs Volcano Model Kit for DIY Eruptions Scientific Educational Volca",
-            "position": 50787,
+            "position": 60544,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53995,
+            "position": 63752,
             "id": null
           }
         ],
@@ -767,7 +1052,94 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 17,
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Was the Weather Like in 1816?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1045,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1190,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2728,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A cold, wet European summer",
+            "position": 7301,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Frost and snow in North America",
+            "position": 12207,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Asia, the monsoon and the limits of the record",
+            "position": 16269,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading thermometers, diaries and newspapers",
+            "position": 20449,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the records can and cannot prove",
+            "position": 25447,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Visualising 1816 weather",
+            "position": 31725,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 32604,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
           "violation_count": 0,
           "h1_count": 1
         }

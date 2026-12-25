@@ -4,9 +4,13 @@ basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution
 parent_basename: Mount_Tambora_1815_eruption_and_th_de9f94
 child_basenames: []
 sibling_basenames:
+- Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+- Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
 - Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375
+- Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
 tags:
 - mount-tambora-1815-eruption-and-the-year-without-a
 - evidence-and-models
@@ -403,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-22 12:17:25'
-last_modified_at: '2026-12-22 12:17:25'
 parent_title: Tambora 1815
 parent_permalink: /mount-tambora-1815-eruption-and-the-year/
 parent_nav_short_title: Tambora 1815
@@ -432,11 +434,31 @@ sibling_links:
   permalink: /hunger-and-migration/
   short_title: Hunger and Migration
   heading_title: Who Paid the Price for the Year Without a Summer?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
+  title: 'Science Legacy | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /how-did-tambora-shape-climate-science/
+  short_title: Science Legacy
+  heading_title: How Did Tambora Shape Climate Science?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+  title: 'Sumbawa Aftermath | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-to-sumbawa-after-tambora/
+  short_title: Sumbawa Aftermath
+  heading_title: What Happened to Sumbawa After Tambora?
 - basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
   title: 'Tambora Eruption | Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+  title: 'The Most Famous Literary Response To Tambora | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /the-most-famous-literary-response/
+  short_title: The Most Famous Literary Response To Tambora
+  heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
+  title: 'Weather and Records | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-was-the-weather-like-in-1816/
+  short_title: Weather and Records
+  heading_title: What Was the Weather Like in 1816?
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
@@ -473,10 +495,13 @@ toc_items:
   text: Visualising the evidence chain
   id: visualising-the-evidence-chain
 - level: 2
+  text: Where the reconstruction stands now
+  id: where-the-reconstruction-stands-now
+- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
-branch_nav_suppressed: true
+branch_nav_suppressed: false
 prev_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
   title: 'Aerosol Cooling | Mount Tambora, 1815: The Eruption That Stole a Summer'
@@ -489,6 +514,8 @@ next_link:
   permalink: /hunger-and-migration/
   short_title: Hunger and Migration
   heading_title: Who Paid the Price for the Year Without a Summer?
+date: '2026-12-25 03:23:06'
+last_modified_at: '2026-12-25 03:23:06'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview-social-036ae82a0a.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-overview.webp
@@ -499,7 +526,7 @@ image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence
 share_hook: Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.
 social_card_layout: image
 social_image_alt: Preview card for "How Do We Know Tambora Caused the Year Without a Summer?", with the selected article image beside the title.
-source_count: 12
+source_count: 22
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -526,10 +553,10 @@ Scientists cannot measure 1815 directly: there were no weather stations across m
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year-without-a/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Mount Tambora 1815 eruption and the Year Without a: All Topics</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
+<li><a href="{{ '/what-happened-to-sumbawa-after-tambora/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sumbawa Aftermath</span><span class="article-branch-link-heading">What Happened to Sumbawa After Tambora?</span></a></li>
 </ul>
 </section>
 </div>
@@ -606,10 +633,6 @@ The single biggest interpretive difficulty is that Tambora did not erupt into a 
 
 A second edge case is latitude. A tropical eruption spreads aerosol into both hemispheres, whereas a high-latitude eruption such as Laki concentrates its effect in the north; comparing them directly therefore mixes forcings that are not equivalent<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Wikipedia">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Little Ice Age volcanism</span></span></span>. A third is background climate: the sulfur cycle and stratospheric aerosol lifetime are themselves sensitive to climate state, so a Tambora-scale injection in a warmer atmosphere would not produce exactly the historical response<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/2015RG000511" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Reviews of Geophysics">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics</span><span class="citation-popover-title">Stratospheric aerosol—Observations, processes, and impact on climate</span></span></span>.
 
-
-
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
-
 ## Background: why Tambora became the benchmark {#background-why-tambora-became-the-benchmark}
 
 The idea that volcanic haze cools climate is old. Benjamin Franklin, observing the persistent dry fog over Europe after the 1783 Laki eruption, suggested that volcanic haze might block sunlight and produce a cold summer. Tambora gave that speculation its strongest historical test case, and twentieth-century work on stratospheric aerosols turned it into quantitative science<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: WIREs Climate Change">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Climate variability and change research now treats large tropical eruptions as one of the clearest short-term natural perturbations of the energy balance, which is why Tambora is used both as a historical case and as a calibration point for how strongly the climate system responds to radiative forcing<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Climate_variability_and_change" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Climate variability and change</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: WIREs Climate Change">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
@@ -630,6 +653,17 @@ The idea that volcanic haze cools climate is old. Benjamin Franklin, observing t
 - **A documentary source excerpt** — a dated diary entry or grain-price notice — captioned as one observer's record rather than as a regional average<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1162/jinh_a_00379" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Journal of Interdisciplinary History">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Journal of Interdisciplinary History</span><span class="citation-popover-title">Climate Change during and after the Roman Empire: Reconstructing the Past from Scientific and Historical Evidence</span></span></span>.
 
 </div>
+
+## Where the reconstruction stands now {#where-the-reconstruction-stands-now}
+
+The evidence base has widened since the first attribution studies. The IPCC assessment provides a current synthesis of radiative forcing, climate feedbacks and the uncertainty ranges attached to volcanic perturbations<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span>, while NOAA's climate pages explain why volcanic aerosols cool the surface temporarily even as greenhouse gases drive long-term warming<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: NOAA Climate.gov">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov</span><span class="citation-popover-title">Volcanic Eruptions</span></span></span>. Robust volcanic forcing reconstructions now extend across 2,500 years and use multiple ice-core records to date and size eruptions<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/nature14565" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Nature, 2015">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature, 2015</span><span class="citation-popover-title">Timing and climate forcing of volcanic eruptions for the past 2,500 years</span></span></span>.
+
+Tree-ring evidence is especially useful for regional growing-season stress: frost rings and narrow rings in long-lived pines record the year of major eruptions, though the signal varies by species and site<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/307121a0" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Nature, 1984">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature, 1984</span><span class="citation-popover-title">Frost rings in trees as records of major volcanic eruptions</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Quaternary Research, 2007">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Quaternary Research, 2007</span><span class="citation-popover-title">Bristlecone pine tree rings and volcanic eruptions over the last 5000 yr</span></span></span>. Ice cores provide the sulfate chronology and allow the 1808 and 1815 layers to be separated<span class="citation-chip-wrap"><a class="citation-chip" href="https://link.springer.com/chapter/10.1007/978-3-642-61113" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Springer, 1996">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Springer, 1996</span><span class="citation-popover-title">The volcanic record in ice cores for the past 2000 years</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Climate of the Past, 2014">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2014</span><span class="citation-popover-title">Observations of a stratospheric aerosol veil from a tropical volcanic eruption in December 1808</span></span></span>, and historical climatology reconstructs the 1816 weather from early instrumental records, diaries and documentary sources<span class="citation-chip-wrap"><a class="citation-chip" href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Geophysical Research Letters, 2009">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Geophysical Research Letters, 2009</span><span class="citation-popover-title">Cold decade (AD 1810-1819) caused by Tambora (1815) and another (1809) stratospheric volcanic eruption</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/littleiceagehowc0000faga" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: Internet Archive, 2000">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2000</span><span class="citation-popover-title">The Little Ice Age: How Climate Made History,</span></span></span>. Reviews of volcanic eruptions and climate explain the physics that links sulfur injection to surface cooling<span class="citation-chip-wrap"><a class="citation-chip" href="http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: Reviews of Geophysics, 2000">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics, 2000</span><span class="citation-popover-title">Volcanic eruptions and climate</span></span></span>. The honest conclusion is that the broad attribution of the 1816 cooling to Tambora is strong, but the exact contribution of Tambora relative to the 1808 eruption, solar variability and internal climate variability remains an active quantitative question.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
+
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
 <div class="fr-section-shell">
@@ -943,26 +977,46 @@ The idea that volcanic haze cools climate is old. Benjamin Franklin, observing t
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "Climate variability and change," Wikipedia. [https://en.wikipedia.org/wiki/Climate\_variability\_and\_change](https://en.wikipedia.org/wiki/Climate_variability_and_change) (accessed December 24, 2026).
+1.<a id="endnote-1"></a> "Climate variability and change," Wikipedia. [https://en.wikipedia.org/wiki/Climate\_variability\_and\_change](https://en.wikipedia.org/wiki/Climate_variability_and_change) (accessed December 25, 2026).
 
-2.<a id="endnote-2"></a> "Little Ice Age," Wikipedia. [https://en.wikipedia.org/wiki/Little\_Ice\_Age](https://en.wikipedia.org/wiki/Little_Ice_Age) (accessed December 24, 2026).
+2.<a id="endnote-2"></a> "Little Ice Age," Wikipedia. [https://en.wikipedia.org/wiki/Little\_Ice\_Age](https://en.wikipedia.org/wiki/Little_Ice_Age) (accessed December 25, 2026).
 
-3.<a id="endnote-3"></a> "Quelccaya Ice Cap," Wikipedia. [https://en.wikipedia.org/wiki/Quelccaya\_Ice\_Cap](https://en.wikipedia.org/wiki/Quelccaya_Ice_Cap) (accessed December 24, 2026).
+3.<a id="endnote-3"></a> "Quelccaya Ice Cap," Wikipedia. [https://en.wikipedia.org/wiki/Quelccaya\_Ice\_Cap](https://en.wikipedia.org/wiki/Quelccaya_Ice_Cap) (accessed December 25, 2026).
 
-4.<a id="endnote-4"></a> "1257 Samalas eruption," Wikipedia. [https://en.wikipedia.org/wiki/1257\_Samalas\_eruption](https://en.wikipedia.org/wiki/1257_Samalas_eruption) (accessed December 24, 2026).
+4.<a id="endnote-4"></a> "1257 Samalas eruption," Wikipedia. [https://en.wikipedia.org/wiki/1257\_Samalas\_eruption](https://en.wikipedia.org/wiki/1257_Samalas_eruption) (accessed December 25, 2026).
 
-5.<a id="endnote-5"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed December 24, 2026).
+5.<a id="endnote-5"></a> "Minoan eruption," Wikipedia. [https://en.wikipedia.org/wiki/Minoan\_eruption](https://en.wikipedia.org/wiki/Minoan_eruption) (accessed December 25, 2026).
 
-6.<a id="endnote-6"></a> "The Tambora project: an atmospheric simulation and historical evaluation of the Mount [Tambora eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }}) and its impacts on global climate and society (1815–18)," IDEALS, University of Illinois Urbana-Champaign. [http://hdl.handle.net/2142/46746](http://hdl.handle.net/2142/46746) (accessed December 24, 2026).
+6.<a id="endnote-6"></a> "The Tambora project: an atmospheric simulation and historical evaluation of the Mount [Tambora eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }}) and its impacts on global climate and society (1815–18)," IDEALS, University of Illinois Urbana-Champaign. [http://hdl.handle.net/2142/46746](http://hdl.handle.net/2142/46746) (accessed December 25, 2026).
 
-7.<a id="endnote-7"></a> "Tambora and the 'Year Without a Summer' of 1816: A Perspective on Earth and Human Systems Science," BORIS, University of Bern. [https://boris.unibe.ch/81880/](https://boris.unibe.ch/81880/) (accessed December 24, 2026).
+7.<a id="endnote-7"></a> "Tambora and the 'Year Without a Summer' of 1816: A Perspective on Earth and Human Systems Science," BORIS, University of Bern. [https://boris.unibe.ch/81880/](https://boris.unibe.ch/81880/) (accessed December 25, 2026).
 
-8.<a id="endnote-8"></a> "Climate and the Little Ice Age," Springer. [https://doi.org/10.1007/978-3-030-92679-3\_9-1](https://doi.org/10.1007/978-3-030-92679-3_9-1) (accessed December 24, 2026).
+8.<a id="endnote-8"></a> "Climate and the Little Ice Age," Springer. [https://doi.org/10.1007/978-3-030-92679-3\_9-1](https://doi.org/10.1007/978-3-030-92679-3_9-1) (accessed December 25, 2026).
 
-9.<a id="endnote-9"></a> "Little Ice Age volcanism," Wikipedia. [https://en.wikipedia.org/wiki/Little\_Ice\_Age\_volcanism](https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism) (accessed December 24, 2026).
+9.<a id="endnote-9"></a> "Little Ice Age volcanism," Wikipedia. [https://en.wikipedia.org/wiki/Little\_Ice\_Age\_volcanism](https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism) (accessed December 25, 2026).
 
-10.<a id="endnote-10"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed December 24, 2026).
+10.<a id="endnote-10"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed December 25, 2026).
 
-11.<a id="endnote-11"></a> "Climate Change during and after the Roman Empire: Reconstructing the Past from Scientific and Historical Evidence," Journal of Interdisciplinary History. [https://doi.org/10.1162/jinh\_a\_00379](https://doi.org/10.1162/jinh_a_00379) (accessed December 24, 2026).
+11.<a id="endnote-11"></a> "Climate Change during and after the Roman Empire: Reconstructing the Past from Scientific and Historical Evidence," Journal of Interdisciplinary History. [https://doi.org/10.1162/jinh\_a\_00379](https://doi.org/10.1162/jinh_a_00379) (accessed December 25, 2026).
 
-12.<a id="endnote-12"></a> "Stratospheric aerosol—Observations, processes, and impact on climate," Reviews of Geophysics. [https://doi.org/10.1002/2015RG000511](https://doi.org/10.1002/2015RG000511) (accessed December 24, 2026).
+12.<a id="endnote-12"></a> "Stratospheric aerosol—Observations, processes, and impact on climate," Reviews of Geophysics. [https://doi.org/10.1002/2015RG000511](https://doi.org/10.1002/2015RG000511) (accessed December 25, 2026).
+
+13.<a id="endnote-13"></a> "The Earth's Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/) (accessed 2026).
+
+14.<a id="endnote-14"></a> "Volcanic Eruptions," NOAA Climate.gov. [https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions](https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions) (accessed 2026).
+
+15.<a id="endnote-15"></a> "Timing and climate forcing of volcanic eruptions for the past 2,500 years," Nature, 2015. [https://www.nature.com/articles/nature14565](https://www.nature.com/articles/nature14565) (accessed 2026).
+
+16.<a id="endnote-16"></a> "Frost rings in trees as records of major volcanic eruptions," Nature, 1984. [https://www.nature.com/articles/307121a0](https://www.nature.com/articles/307121a0) (accessed 2026).
+
+17.<a id="endnote-17"></a> "Bristlecone pine tree rings and volcanic eruptions over the last 5000 yr," Quaternary Research, 2007. [https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal\_article](https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article) (accessed 2026).
+
+18.<a id="endnote-18"></a> "The volcanic record in ice cores for the past 2000 years," Springer, 1996. [https://link.springer.com/chapter/10.1007/978-3-642-61113-1\_25](https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25) (accessed 2026).
+
+19.<a id="endnote-19"></a> "Observations of a stratospheric aerosol veil from a tropical volcanic eruption in December 1808," Climate of the Past, 2014. [https://research-information.bristol.ac.uk/ws/files/124748345/cp\_10\_1707\_2014.pdf](https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf) (accessed 2026).
+
+20.<a id="endnote-20"></a> "Cold decade (AD 1810-1819) caused by Tambora (1815) and another (1809) stratospheric volcanic eruption," Geophysical Research Letters, 2009. [https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882) (accessed 2026).
+
+21.<a id="endnote-21"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
+
+22.<a id="endnote-22"></a> "Volcanic eruptions and climate," Reviews of Geophysics, 2000. [http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf](http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf) (accessed 2026).

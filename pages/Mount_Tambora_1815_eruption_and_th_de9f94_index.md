@@ -10,11 +10,11 @@ page_heading_title: 'Mount Tambora 1815 eruption and the Year Without a: All Top
 nav_short_title: All Topics
 permalink: /mount-tambora-1815-eruption-and-the-year-without-a/contents/
 description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Year
-  Without a, covering Aerosol Cooling, Tambora Eruption and Evidence and Models and
-  more.
+  Without a, covering The Most Famous Literary Response To Tambora, Sumbawa Aftermath
+  and Aerosol Cooling and more.
 breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
-date: '2026-12-24 21:11:33'
-last_modified_at: '2026-12-24 21:11:33'
+date: '2026-12-25 03:22:06'
+last_modified_at: '2026-12-25 03:22:06'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -37,7 +37,11 @@ social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stol
 
 The following pages expand on the main [Mount Tambora 1815 eruption and the Year Without a]({{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}) page and cover its key branches in.
 
+- [The Most Famous Literary Response To Tambora]({{ '/the-most-famous-literary-response/' | relative_url }})
+- [Sumbawa Aftermath]({{ '/what-happened-to-sumbawa-after-tambora/' | relative_url }})
 - [Aerosol Cooling]({{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }})
+- [Science Legacy]({{ '/how-did-tambora-shape-climate-science/' | relative_url }})
 - [Tambora Eruption]({{ '/what-happened-when-mount-tambora-blew/' | relative_url }})
 - [Evidence and Models]({{ '/evidence-and-models/' | relative_url }})
 - [Hunger and Migration]({{ '/hunger-and-migration/' | relative_url }})
+- [Weather and Records]({{ '/what-was-the-weather-like-in-1816/' | relative_url }})

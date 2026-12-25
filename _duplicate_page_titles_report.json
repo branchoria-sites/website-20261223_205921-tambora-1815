@@ -1,30 +1,54 @@
 {
   "schema_version": 1,
-  "site_id": "captain-20261222-tambora-1815",
+  "site_id": "tambora-1815",
   "within_scope_groups": {
-    "captain-20261222-tambora-1815::mount tambora": [
+    "tambora-1815::mount tambora": [
       {
         "path": "/mount-tambora-1815-eruption-and-the-year/",
         "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
-        "property_id": "captain-20261222-tambora-1815"
+        "property_id": "tambora-1815"
       },
       {
         "path": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/",
         "title": "Mount Tambora 1815 eruption and the Year Without a: All Topics",
-        "property_id": "captain-20261222-tambora-1815"
+        "property_id": "tambora-1815"
+      }
+    ],
+    "tambora-1815::how did": [
+      {
+        "path": "/how-did-tamboras-haze-cool-the-whole/",
+        "title": "How Did Tambora's Haze Cool the Whole Planet?",
+        "property_id": "tambora-1815"
+      },
+      {
+        "path": "/the-most-famous-literary-response/",
+        "title": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
+        "property_id": "tambora-1815"
+      }
+    ],
+    "tambora-1815::what happened": [
+      {
+        "path": "/what-happened-when-mount-tambora-blew/",
+        "title": "What Happened When Mount Tambora Blew Apart?",
+        "property_id": "tambora-1815"
+      },
+      {
+        "path": "/what-happened-to-sumbawa-after-tambora/",
+        "title": "What Happened to Sumbawa After Tambora?",
+        "property_id": "tambora-1815"
       }
     ]
   },
   "across_scope_groups": {},
   "summary": {
-    "total_records": 6,
-    "records_parsed": 6,
+    "total_records": 10,
+    "records_parsed": 10,
     "skipped_records": 0,
-    "present_titles": 6,
+    "present_titles": 10,
     "absent_titles": 0,
     "short_titles": 0,
     "absent_or_short_titles": 0,
-    "within_scope_duplicate_groups": 1,
+    "within_scope_duplicate_groups": 3,
     "across_scope_duplicate_groups": 0
   }
 }

@@ -2,7 +2,7 @@ title: 'Tambora 1815'
 short_title: 'Tambora 1815'
 brand_name: 'Tambora 1815'
 brand_domain: 'branchoria.com'
-description: 'Practical guides on Tambora 1815, organized for fast browsing and comparison.'
+description: 'An evidence-led guide to the 1815 eruption of Mount Tambora on Sumbawa and the global Year Without a Summer of 1816, covering the eruption chronology,...'
 tagline: 'How one Indonesian volcano chilled the world and reshaped 1816.'
 encoding: utf-8
 lang: 'en'
@@ -45,9 +45,9 @@ ui_priority: 'home-first'
 homepage_audience_mode: 'production'
 homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
-auto_home_layout_mode: 'cluster'
+auto_home_layout_mode: 'catalog'
 hierarchy_viz_mode: 'tree-diagram'
-ui_bundle_version: 'build-1798146771'
+ui_bundle_version: 'build-1798169053'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,7 +63,6 @@ defaults:
       path: ""
     values:
       layout: default
-      image: '/assets/images/social-preview-social-a78385afab.jpg'
 ui_strings:
   home: Home
   overview: Overview

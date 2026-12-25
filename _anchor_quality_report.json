@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 49,
-  "unreadable_destination_total": 12,
+  "links_scanned": 181,
+  "unreadable_destination_total": 23,
   "links": [
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
@@ -95,9 +95,338 @@
       "probable_mismatch": false
     },
     {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.usgs.gov/volcanoes/tambora",
+      "target": "https://www.usgs.gov/volcanoes/tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://archive.org/stream/memoiroflifepubl00raff",
+      "target": "https://archive.org/stream/memoiroflifepubl00raff",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.science.org/doi/abs/10.1126/science.224.4654.1191",
+      "target": "https://www.science.org/doi/abs/10.1126/science.224.4654.1191",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.nature.com/articles/ngeo2404",
+      "target": "https://www.nature.com/articles/ngeo2404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "target": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "https://www.jstor.org/stable/3351140",
+      "target": "https://www.jstor.org/stable/3351140",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.gutenberg.org/ebooks/84",
+      "target": "https://www.gutenberg.org/ebooks/84",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.gutenberg.org/ebooks/41445",
+      "target": "https://www.gutenberg.org/ebooks/41445",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://doi.org/10.2307/1769997",
+      "target": "https://doi.org/10.2307/1769997",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://doi.org/10.1080/10509585.2013.766402",
+      "target": "https://doi.org/10.1080/10509585.2013.766402",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://doi.org/10.3828/bj.1991.2",
+      "target": "https://doi.org/10.3828/bj.1991.2",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://doi.org/10.3366/rom.2014.0194",
+      "target": "https://doi.org/10.3366/rom.2014.0194",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.britannica.com/place/Mount-Tambora",
+      "target": "https://www.britannica.com/place/Mount-Tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "target": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\\_tambora\\_1816\\_global.pdf",
+      "target": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "target": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "target": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "target": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5.md",
+      "anchor": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
+      "target": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://archive.org/stream/memoiroflifepubl00raff",
+      "target": "https://archive.org/stream/memoiroflifepubl00raff",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.usgs.gov/volcanoes/tambora",
+      "target": "https://www.usgs.gov/volcanoes/tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.esdm.go.id/",
+      "target": "https://www.esdm.go.id/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.bmkg.go.id/",
+      "target": "https://www.bmkg.go.id/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
+      "target": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia",
+      "target": "https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "http://www.uri.edu/news/releases/index.php?id=3467",
+      "target": "http://www.uri.edu/news/releases/index.php?id=3467",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html",
+      "target": "https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.jstor.org/stable/3351140",
+      "target": "https://www.jstor.org/stable/3351140",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "Tambora eruption",
+      "target": "/what-happened-when-mount-tambora-blew/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.sciencedirect.com/science/article/pii/S0377027314002601",
+      "target": "https://www.sciencedirect.com/science/article/pii/S0377027314002601",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf",
+      "target": "https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "target": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.nationalarchives.gov.uk/",
+      "target": "https://www.nationalarchives.gov.uk/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.archives.gov/research/catalog",
+      "target": "https://www.archives.gov/research/catalog",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "https://www.thoughtco.com/mount-tambora-1773768",
+      "target": "https://www.thoughtco.com/mount-tambora-1773768",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "anchor": "https://en.wikipedia.org/wiki/1815\\_eruption\\_of\\_Mount\\_Tambora",
       "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://en.wikipedia.org/wiki/Climate\\_variability\\_and\\_change",
+      "target": "https://en.wikipedia.org/wiki/Climate_variability_and_change",
       "generic": false,
       "probable_mismatch": false
     },
@@ -124,8 +453,22 @@
     },
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://en.wikipedia.org/wiki/Nuclear\\_winter",
+      "target": "https://en.wikipedia.org/wiki/Nuclear_winter",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "anchor": "https://en.wikipedia.org/wiki/Little\\_Ice\\_Age\\_volcanism",
       "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://openalex.org/W2883870131",
+      "target": "https://openalex.org/W2883870131",
       "generic": false,
       "probable_mismatch": false
     },
@@ -154,6 +497,181 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
       "anchor": "https://doi.org/10.1002/2015RG000511",
       "target": "https://doi.org/10.1002/2015RG000511",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities",
+      "target": "https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "target": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://research-information.bristol.ac.uk/ws/files/124748345/cp\\_10\\_1707\\_2014.pdf",
+      "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://www.nature.com/articles/nature14565",
+      "target": "https://www.nature.com/articles/nature14565",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://www.nature.com/articles/s41561-018-0286-2",
+      "target": "https://www.nature.com/articles/s41561-018-0286-2",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.science.org/doi/abs/10.1126/science.224.4654.1191",
+      "target": "https://www.science.org/doi/abs/10.1126/science.224.4654.1191",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://doi.org/10.1038/ngeo2404",
+      "target": "https://doi.org/10.1038/ngeo2404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://doi.org/10.1038/nature14565",
+      "target": "https://doi.org/10.1038/nature14565",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf",
+      "target": "http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://doi.org/10.1002/wcc.407",
+      "target": "https://doi.org/10.1002/wcc.407",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities",
+      "target": "https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.usgs.gov/volcanoes/tambora",
+      "target": "https://www.usgs.gov/volcanoes/tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1\\_25",
+      "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal\\_article",
+      "target": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "target": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://doi.org/10.1038/s41467-021-24943-7",
+      "target": "https://doi.org/10.1038/s41467-021-24943-7",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://doi.org/10.1038/s41561-018-0286-2",
+      "target": "https://doi.org/10.1038/s41561-018-0286-2",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
       "generic": false,
       "probable_mismatch": false
     },
@@ -187,8 +705,22 @@
     },
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.jstor.org/stable/3351140",
+      "target": "https://www.jstor.org/stable/3351140",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
       "anchor": "https://www.thoughtco.com/mount-tambora-1773768",
       "target": "https://www.thoughtco.com/mount-tambora-1773768",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
+      "target": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -217,6 +749,83 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
       "anchor": "https://en.wikipedia.org/wiki/Volcano",
       "target": "https://en.wikipedia.org/wiki/Volcano",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.britannica.com/place/Mount-Tambora",
+      "target": "https://www.britannica.com/place/Mount-Tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption",
+      "target": "https://www.britannica.com/question/What-happened-during-Mount-Tamboras-1815-eruption",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
+      "target": "https://news.bbc.co.uk/2/hi/science/nature/4748902.stm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia",
+      "target": "https://www.theguardian.com/environment/2006/mar/01/naturaldisasters.indonesia",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "http://www.uri.edu/news/releases/index.php?id=3467",
+      "target": "http://www.uri.edu/news/releases/index.php?id=3467",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html",
+      "target": "https://www.nytimes.com/2006/02/28/science/under-an-1815-volcano-eruption-remains-of-a-lost-kingdom.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.sciencedirect.com/science/article/pii/S0377027314002601",
+      "target": "https://www.sciencedirect.com/science/article/pii/S0377027314002601",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf",
+      "target": "https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://volcano.si.edu/volcano.cfm?vn=264040",
+      "target": "https://volcano.si.edu/volcano.cfm?vn=264040",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI",
+      "target": "http://www.volcano.si.edu/world/eruptioncriteria.cfm#VEI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -312,9 +921,128 @@
       "probable_mismatch": false
     },
     {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions",
+      "target": "https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://www.nature.com/articles/nature14565",
+      "target": "https://www.nature.com/articles/nature14565",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://www.nature.com/articles/307121a0",
+      "target": "https://www.nature.com/articles/307121a0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal\\_article",
+      "target": "https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1\\_25",
+      "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://research-information.bristol.ac.uk/ws/files/124748345/cp\\_10\\_1707\\_2014.pdf",
+      "target": "https://research-information.bristol.ac.uk/ws/files/124748345/cp_10_1707_2014.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "target": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf",
+      "target": "http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
       "anchor": "https://en.wikipedia.org/wiki/Year\\_Without\\_a\\_Summer",
       "target": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Chinese\\_famine\\_of\\_1942%E2%80%931943",
+      "target": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Holodomor",
+      "target": "https://en.wikipedia.org/wiki/Holodomor",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Great\\_Famine\\_%28Ireland%29",
+      "target": "https://en.wikipedia.org/wiki/Great_Famine_%28Ireland%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Soviet\\_famine\\_of\\_1930%E2%80%931933",
+      "target": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Bengal\\_famine\\_of\\_1943",
+      "target": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/List\\_of\\_famines",
+      "target": "https://en.wikipedia.org/wiki/List_of_famines",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://en.wikipedia.org/wiki/Famine\\_in\\_India",
+      "target": "https://en.wikipedia.org/wiki/Famine_in_India",
       "generic": false,
       "probable_mismatch": false
     },
@@ -345,6 +1073,202 @@
       "target": "http://hdl.handle.net/10197/431",
       "generic": false,
       "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://archive.org/details/littleiceagehowc0000faga",
+      "target": "https://archive.org/details/littleiceagehowc0000faga",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+      "target": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://doi.org/10.5194/cp-12-1361-2016",
+      "target": "https://doi.org/10.5194/cp-12-1361-2016",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "target": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\\_tambora\\_1816\\_global.pdf",
+      "target": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "target": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "target": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375.md",
+      "anchor": "https://doi.org/10.1002/wcc.407",
+      "target": "https://doi.org/10.1002/wcc.407",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "target": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "target": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.usgs.gov/volcanoes/tambora",
+      "target": "https://www.usgs.gov/volcanoes/tambora",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/",
+      "target": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.ncei.noaa.gov/products/paleoclimatology",
+      "target": "https://www.ncei.noaa.gov/products/paleoclimatology",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature",
+      "target": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "target": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "target": "https://archive.org/details/yearwithoutsumme00will/page/338",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+      "target": "https://boris.unibe.ch/9225/1/s1%282%29.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://doi.org/10.5194/cp-12-1361-2016",
+      "target": "https://doi.org/10.5194/cp-12-1361-2016",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\\_tambora\\_1816\\_global.pdf",
+      "target": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "target": "https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "target": "https://www.bbc.com/weather/articles/c2x3ke0l46ko",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://doi.org/10.1038/ngeo2404",
+      "target": "https://doi.org/10.1038/ngeo2404",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://doi.org/10.1038/nature14565",
+      "target": "https://doi.org/10.1038/nature14565",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
+      "target": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://doi.org/10.1002/wcc.407",
+      "target": "https://doi.org/10.1002/wcc.407",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3.md",
+      "anchor": "https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions",
+      "target": "https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions",
+      "generic": false,
+      "probable_mismatch": false
     }
   ],
   "generic_anchor_total": 0,
@@ -366,7 +1290,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261222-tambora-1815",
-  "pages_read": 6,
+  "site_id": "tambora-1815",
+  "pages_read": 10,
   "status": "measured"
 }

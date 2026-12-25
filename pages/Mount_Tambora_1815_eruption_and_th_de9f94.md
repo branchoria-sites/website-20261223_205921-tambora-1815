@@ -2,11 +2,15 @@
 level: 1
 basename: Mount_Tambora_1815_eruption_and_th_de9f94
 child_basenames:
+- Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
 - Mount_Tambora_1815_eruption_and_th_de9f94_index
+- Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578
 - Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375
+- Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
 sibling_basenames: []
 tags:
 - mount-tambora-1815-eruption-and-the-year-without-a
@@ -396,8 +400,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-22 12:17:16'
-last_modified_at: '2026-12-22 12:17:16'
 child_links:
 - basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
   title: 'Aerosol Cooling | Mount Tambora, 1815: The Eruption That Stole a Summer'
@@ -419,11 +421,31 @@ child_links:
   permalink: /hunger-and-migration/
   short_title: Hunger and Migration
   heading_title: Who Paid the Price for the Year Without a Summer?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
+  title: 'Science Legacy | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /how-did-tambora-shape-climate-science/
+  short_title: Science Legacy
+  heading_title: How Did Tambora Shape Climate Science?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+  title: 'Sumbawa Aftermath | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-to-sumbawa-after-tambora/
+  short_title: Sumbawa Aftermath
+  heading_title: What Happened to Sumbawa After Tambora?
 - basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
   title: 'Tambora Eruption | Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+  title: 'The Most Famous Literary Response To Tambora | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /the-most-famous-literary-response/
+  short_title: The Most Famous Literary Response To Tambora
+  heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
+  title: 'Weather and Records | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-was-the-weather-like-in-1816/
+  short_title: Weather and Records
+  heading_title: What Was the Weather Like in 1816?
 branch_preview_limit: 99
 toc_items:
 - level: 2
@@ -490,10 +512,15 @@ toc_items:
   text: Primary sources and further reading
   id: primary-sources-and-further-reading
 - level: 2
+  text: Tambora in the wider record
+  id: tambora-in-the-wider-record
+- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
-branch_nav_suppressed: true
+branch_nav_suppressed: false
+date: '2026-12-25 03:22:28'
+last_modified_at: '2026-12-25 03:22:28'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview.webp
@@ -514,7 +541,7 @@ role_data:
   - 'Deaths: roughly 10,000–12,000 people were killed directly by the eruption and its immediate effects, while the wider death toll in Indonesia, once famine and disease are included, is generally estimated at 70,000–100,000.'
   summary: In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into the stratosphere, where it became a reflective haze. Global temperatures dipped, and the following summer, 1816, became known as the Year Without a Summer, when snow fell in New…
   heading: Mount Tambora 1815 eruption and
-source_count: 12
+source_count: 22
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
@@ -549,10 +576,10 @@ The eruption was not a single instant. Precursory earthquakes and steam were rep
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year-without-a/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Mount Tambora 1815 eruption and the Year Without a: All Topics</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>
 </div>
@@ -594,7 +621,7 @@ The result is a modest but globally distributed drop in temperature, unevenly ex
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/S7DxLmUbohU" title="How One Volcano Caused the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=S7DxLmUbohU" target="_blank" rel="noopener noreferrer">How One Volcano Caused the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: Penniology</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=S7DxLmUbohU" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=S7DxLmUbohU">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
 
 ### Why the coldest year came a year later {#why-the-coldest-year-came-a-year-later}
 
@@ -616,15 +643,15 @@ In Europe the damage showed up less as spectacle than as an economic shock. The 
 
 Ireland offers a particularly instructive case, because it shows how weather becomes epidemic. Poor harvests of potatoes and oats, combined with an existing pattern of subsistence dependence and fragile land tenure, produced famine conditions; the overcrowding and movement that followed helped spread typhus, and the resulting "famine fever" epidemics ran from roughly 1816 to 1819<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. The lesson generalises: in a pre-industrial economy, a one-year climatic shock can produce multi-year social harm through prices, credit, migration and disease.
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-dark.svg" | relative_url }}" alt="Mount Tambora 1815 eruption and the Year Without a illustration 2" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Explanatory illustration 2</span></figcaption></figure>
-
 ### Asia: failed monsoons and a cholera pandemic {#asia-failed-monsoons-and-a-cholera-pandemic}
 
 The Asian evidence is thinner but points in the same direction. The eruption is associated with a weakened South Asian monsoon in 1816, and with cold, wet and in places famine conditions in China — including a severe subsistence crisis in Yunnan in the mid-1810s<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, which spread from Bengal across Asia and eventually to Europe and the Americas<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
 The cholera connection is plausible rather than proven. Cholera's rise involved many factors — trade routes, sanitation, colonial troop movements, the ecology of the bacterium — and the eruption cannot be treated as a sole cause. What the record supports is a coincidence in time and a mechanism by which harvest failure and displacement increase vulnerability to infectious disease.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-dark.svg" | relative_url }}" alt="Mount Tambora 1815 eruption and the Year Without a illustration 2" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Explanatory illustration 2</span></figcaption></figure>
 
 ## Famine, migration and the reshaping of ordinary life {#famine-migration-and-the-reshaping-of-ordinary-life}
 
@@ -638,10 +665,6 @@ The Year Without a Summer is often told as a weather story. Its more important l
 
 **Institutional strain.** Local relief systems designed for ordinary bad years were overwhelmed. Where grain storage, charitable institutions and price controls worked, mortality was lower; where they did not, the crisis exposed how thin the margin of subsistence agriculture really was<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
-
-
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
-
 ## Reading the evidence honestly {#reading-the-evidence-honestly}
 
 ### Thermometers, diaries and ships' logs {#thermometers-diaries-and-ships-logs}
@@ -650,15 +673,15 @@ The 1810s sit at the edge of the instrumental record. There were thermometers an
 
 Each has a bias. Diarists notice exceptional weather, not average weather. Price records depend on functioning markets. Colonial reports filter local experience through administrative priorities. Historians therefore treat statements like "snow fell in June" as evidence of a real event but not as a measure of how widespread or how damaging it was<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.almanac.com/year-without-summer-mount-tambora-volcanic-eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: The Old Farmer&#x27;s Almanac">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Old Farmer&#x27;s Almanac</span><span class="citation-popover-title">The Year Without A Summer 1816 \&#124; Mount Tambora Eruption</span></span></span>. The honest summary is that the pattern of an anomalously cold, wet Northern Hemisphere summer in 1816 is well established, while the precise geography of impacts — especially in Asia — remains partly reconstructed.
 
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/lHCh35k74P0" title="The Volcano That Caused A Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lHCh35k74P0" target="_blank" rel="noopener noreferrer">The Volcano That Caused A Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Unpredictable Planet</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lHCh35k74P0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lHCh35k74P0">Open on YouTube</a></p></div></div></div>
+
 ### Tree rings, ice cores and the attribution problem {#tree-rings-ice-cores-and-the-attribution-problem}
 
 Two natural archives extend the record beyond human observation. Tree rings record annual growth, and the 1816 ring is anomalously narrow or otherwise distinctive across many Northern Hemisphere tree-ring series; the effect varies by species and site, so it is used as a regional rather than a global thermometer<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Ice cores from Greenland preserve annual layers of sulfate, and a sulfate spike corresponding to 1815–16 is one of the strongest in the last few centuries — direct physical evidence of the aerosol veil<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/1808_mystery_eruption" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Wikipedia">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">1808 mystery eruption</span></span></span>.
 
 Attribution still depends on climate models. Researchers impose a Tambora-like volcanic forcing in simulations and ask whether the simulated cooling and summer anomalies resemble the reconstructed ones. The answer, in general, is yes: models reproduce post-eruption cooling of the right rough magnitude, which is one reason volcanic eruptions are used as test cases for climate sensitivity<span class="citation-chip-wrap"><a class="citation-chip" href="https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: UCAR Center for Science Education">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCAR Center for Science Education</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>. But models and reconstructions share uncertainties, and separating Tambora from the 1808 eruption, the Dalton Minimum and internal variability is not a solved problem.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-dark.svg" | relative_url }}" alt="1816 Year Without a Summer Impacts" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">1816 Year Without a Summer Impacts</span></figcaption></figure>
 
 ## From a rainy Geneva summer to Frankenstein — and to climate science {#from-a-rainy-geneva-summer-to-frankenstein--and-to-climate-science}
 
@@ -668,15 +691,15 @@ In June 1816, Mary Godwin (later Mary Shelley), Percy Bysshe Shelley, Lord Byron
 
 Shelley's own 1831 introduction recalls "a wet, ungenial summer" and "incessant rain" — a description often quoted as first-hand testimony to the 1816 anomaly<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Climate in Arts and History, Smith College">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate in Arts and History, Smith College</span><span class="citation-popover-title">The Eruption of Mount Tambora (1815–1818</span></span></span>. The causal chain is a reasonable inference rather than a documented fact: Shelley did not attribute the weather to a volcano, and the Geneva summer's cold and wet character, while consistent with the volcanic signal, cannot be traced to Tambora with certainty. The safer claim is that one of the most durable myths of the modern imagination was written during a summer that the eruption helped make miserable.
 
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-dark.svg" | relative_url }}" alt="1816 Year Without a Summer Impacts" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">1816 Year Without a Summer Impacts</span></figcaption></figure>
+
 ### From Franklin's hunch to ice-core proof {#from-franklins-hunch-to-ice-core-proof}
 
 The idea that volcanoes cool climate predates Tambora. Benjamin Franklin, observing the persistent "dry fog" over Europe after the 1783 Laki eruption in Iceland, suggested that volcanic haze might block sunlight and produce a cold summer<span class="citation-chip-wrap"><a class="citation-chip" href="https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: UCAR Center for Science Education">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCAR Center for Science Education</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>. His argument was speculative and largely forgotten; Tambora gave the hypothesis its strongest historical test case, and twentieth-century work on stratospheric aerosols turned it into quantitative science<span class="citation-chip-wrap"><a class="citation-chip" href="https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: UCAR Center for Science Education">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCAR Center for Science Education</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>. Modern volcanic forcing reconstructions, ice-core sulfate records and climate-model experiments now treat Tambora as a benchmark eruption — the event against which the climate system's sensitivity to short-lived radiative shocks is calibrated.
 
 There is a practical edge to this history. Large tropical eruptions remain one of the few natural forces capable of producing a global cooling signal within a single year, and understanding Tambora is part of understanding how the climate system responds to abrupt perturbations — including the deliberate injection of aerosols sometimes discussed as solar geoengineering<span class="citation-chip-wrap"><a class="citation-chip" href="https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: UCAR Center for Science Education">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">UCAR Center for Science Education</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>.
-
-
-
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
 
 ## Visualising Tambora: what to show and why {#visualising-tambora-what-to-show-and-why}
 
@@ -690,6 +713,10 @@ A webpage or exhibition on this subject benefits from a small number of well-cho
 - **Historical scenes:** European harvest and bread-riot illustrations, New England farm diaries, and the Villa Diodati group. These should be captioned as depictions rather than photographs of the events.
 - **A graphic explainer of the eruption and its global consequences,** which is a useful model for how to combine the volcanic and climatic parts of the story in one visual.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Encyclopaedia Britannica">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Encyclopaedia Britannica</span><span class="citation-popover-title">How the 1815 eruption of Mount Tambora produced the &#x27;Year Without a Summer</span></span></span>
 
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_XhT79GZasw" title="Tambora 1815: The Eruption That Caused the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_XhT79GZasw" target="_blank" rel="noopener noreferrer">Tambora 1815: The Eruption That Caused the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: GeoPulse</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_XhT79GZasw" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_XhT79GZasw">Open on YouTube</a></p></div></div></div>
+
 ## Primary sources and further reading {#primary-sources-and-further-reading}
 
 For readers who want to go deeper, four kinds of source are worth pursuing.
@@ -701,6 +728,12 @@ For readers who want to go deeper, four kinds of source are worth pursuing.
 **Data and monitoring.** NASA and NOAA climate research pages, the Global Volcanism Program of the Smithsonian Institution, and the ice-core and tree-ring archives maintained by university and national laboratories provide the underlying data.
 
 **Museum and university material.** Volcanological museums in Indonesia and Europe, and university climate-literacy projects, often have accessible explainers that pair the geology with the human history.<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Climate in Arts and History, Smith College">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate in Arts and History, Smith College</span><span class="citation-popover-title">The Eruption of Mount Tambora (1815–1818</span></span></span>
+
+## Tambora in the wider record {#tambora-in-the-wider-record}
+
+The modern record adds context that earlier summaries often missed. NASA's Earth Observatory image of Sumbawa shows the scale of the caldera left after the 1815 paroxysm<span class="citation-chip-wrap"><a class="citation-chip" href="https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: NASA Earth Observatory, 2009">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NASA Earth Observatory, 2009</span><span class="citation-popover-title">Mount Tambora Volcano, Sumbawa Island, Indonesia</span></span></span>, while NOAA Climate.gov places the eruption in the longer history of volcanic cooling and the 1816 weather anomalies<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: NOAA Climate.gov, 2015">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>. The IPCC's assessment of the Earth's energy budget treats volcanic aerosols as a well-understood short-term natural forcing whose magnitude depends on injection height, sulfur mass and particle microphysics<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span>. The U.S. Geological Survey maintains Tambora as an active volcano with a documented eruptive history and a continuing hazard profile<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.usgs.gov/volcanoes/tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: U.S. Geological Survey, 2023">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">U.S. Geological Survey, 2023</span><span class="citation-popover-title">Tambora</span></span></span>.
+
+Long-form historical accounts and archival collections give the human side of the same event: a volcano that darkened the world and changed the course of 1816<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Internet Archive, 2013">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span>, and a nineteenth-century colonial memoir that preserves eye-witness reports of the sounds and ashfall<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/stream/memoiroflifepubl00raff" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: Internet Archive, 1830">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 1830</span><span class="citation-popover-title">Memoir of the Life and Public Services of Sir Thomas Stamford Raffles</span></span></span>. The classic scientific account by Self and colleagues established the eruption's scale and aftermath for modern volcanology<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.org/doi/abs/10.1126/science.224.4654.1191" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Science, 1984">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Science, 1984</span><span class="citation-popover-title">The Great Tambora Eruption in 1815 and Its Aftermath</span></span></span>, and later reviews have made Tambora a benchmark case for how a single eruption can perturb climate and society<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/articles/ngeo2404" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Nature Geoscience, 2015">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Geoscience, 2015</span><span class="citation-popover-title">The year without a summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.smithsonianmag.com/history/blast-from-the-past-65102374/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: Smithsonian Magazine, 2002">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Smithsonian Magazine, 2002</span><span class="citation-popover-title">Blast from the Past</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.jstor.org/stable/3351140" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: Journal of Asian Studies, 1995">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Journal of Asian Studies, 1995</span><span class="citation-popover-title">Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath</span></span></span>. Taken together, these sources support the central claim of this guide: Tambora is not merely a dramatic eruption story, but one of the best-documented tests of how the Earth system and human institutions respond to abrupt climate forcing.
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
 <div class="fr-section-shell">
@@ -1037,3 +1070,23 @@ For readers who want to go deeper, four kinds of source are worth pursuing.
 11.<a id="endnote-11"></a> "The Eruption of Mount Tambora (1815–1818)," Climate in Arts and History, Smith College. [https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/](https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/) (accessed 2025).
 
 12.<a id="endnote-12"></a> "How the 1815 eruption of Mount Tambora produced the 'Year Without a Summer'," Encyclopaedia Britannica. [https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight](https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight) (accessed 2025).
+
+13.<a id="endnote-13"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+
+14.<a id="endnote-14"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+
+15.<a id="endnote-15"></a> "The Earth's Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/) (accessed 2026).
+
+16.<a id="endnote-16"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
+
+17.<a id="endnote-17"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+
+18.<a id="endnote-18"></a> "Memoir of the Life and Public Services of Sir Thomas Stamford Raffles," Internet Archive, 1830. [https://archive.org/stream/memoiroflifepubl00raff](https://archive.org/stream/memoiroflifepubl00raff) (accessed 2026).
+
+19.<a id="endnote-19"></a> "The Great Tambora Eruption in 1815 and Its Aftermath," Science, 1984. [https://www.science.org/doi/abs/10.1126/science.224.4654.1191](https://www.science.org/doi/abs/10.1126/science.224.4654.1191) (accessed 2026).
+
+20.<a id="endnote-20"></a> "The year without a summer," Nature Geoscience, 2015. [https://www.nature.com/articles/ngeo2404](https://www.nature.com/articles/ngeo2404) (accessed 2026).
+
+21.<a id="endnote-21"></a> "Blast from the Past," Smithsonian Magazine, 2002. [https://www.smithsonianmag.com/history/blast-from-the-past-65102374/](https://www.smithsonianmag.com/history/blast-from-the-past-65102374/) (accessed 2026).
+
+22.<a id="endnote-22"></a> "Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath," Journal of Asian Studies, 1995. [https://www.jstor.org/stable/3351140](https://www.jstor.org/stable/3351140) (accessed 2026).

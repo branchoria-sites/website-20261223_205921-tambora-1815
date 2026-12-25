@@ -4,9 +4,13 @@ basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_e
 parent_basename: Mount_Tambora_1815_eruption_and_th_de9f94
 child_basenames: []
 sibling_basenames:
+- Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+- Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
 - Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578
+- Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
 tags:
 - mount-tambora-1815-eruption-and-the-year-without-a
 - hunger-and-migration
@@ -403,8 +407,6 @@ ui_strings:
   germany_state_map_browse_label: Browse all states
   germany_state_map_label: German states map
   germany_state_map_fallback_summary: Open this German state file from the map.
-date: '2026-12-22 12:17:25'
-last_modified_at: '2026-12-22 12:17:25'
 parent_title: Tambora 1815
 parent_permalink: /mount-tambora-1815-eruption-and-the-year/
 parent_nav_short_title: Tambora 1815
@@ -432,11 +434,31 @@ sibling_links:
   permalink: /evidence-and-models/
   short_title: Evidence and Models
   heading_title: How Do We Know Tambora Caused the Year Without a Summer?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
+  title: 'Science Legacy | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /how-did-tambora-shape-climate-science/
+  short_title: Science Legacy
+  heading_title: How Did Tambora Shape Climate Science?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+  title: 'Sumbawa Aftermath | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-to-sumbawa-after-tambora/
+  short_title: Sumbawa Aftermath
+  heading_title: What Happened to Sumbawa After Tambora?
 - basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
   title: 'Tambora Eruption | Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+  title: 'The Most Famous Literary Response To Tambora | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /the-most-famous-literary-response/
+  short_title: The Most Famous Literary Response To Tambora
+  heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
+  title: 'Weather and Records | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-was-the-weather-like-in-1816/
+  short_title: Weather and Records
+  heading_title: What Was the Weather Like in 1816?
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
@@ -470,10 +492,13 @@ toc_items:
   text: Visualising the cascade
   id: visualising-the-cascade
 - level: 2
+  text: Hunger, relief and the historical record
+  id: hunger-relief-and-the-historical-record
+- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
-branch_nav_suppressed: true
+branch_nav_suppressed: false
 prev_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578
   title: 'Evidence and Models | Mount Tambora, 1815: The Eruption That Stole a Summer'
@@ -481,11 +506,13 @@ prev_link:
   short_title: Evidence and Models
   heading_title: How Do We Know Tambora Caused the Year Without a Summer?
 next_link:
-  basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
-  title: 'Tambora Eruption | Mount Tambora, 1815: The Eruption That Stole a Summer'
-  permalink: /what-happened-when-mount-tambora-blew/
-  short_title: Tambora Eruption
-  heading_title: What Happened When Mount Tambora Blew Apart?
+  basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
+  title: 'Science Legacy | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /how-did-tambora-shape-climate-science/
+  short_title: Science Legacy
+  heading_title: How Did Tambora Shape Climate Science?
+date: '2026-12-25 03:22:51'
+last_modified_at: '2026-12-25 03:22:51'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp
@@ -551,13 +578,13 @@ role_data:
   - Forgetting the local catastrophe. The eruption's immediate death toll on Sumbawa and neighbouring islands dwarfs the European mortality associated with 1816, and the two are often conflated.
   count: 6
   heading: Mount Tambora 1815 eruption and th year without summer hunger
-source_count: 5
+source_count: 22
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 
-For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}), and [What Happened When Mount Tambora Blew Apart]({{ 'what-happened-when-mount-tambora-blew/' | relative_url }}) for a related branch.
+For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}).
 
 
 
@@ -565,7 +592,9 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 
 ## Introduction {#introduction}
 
-The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Understanding the crisis therefore means following a chain rather than pointing at a thermometer: harvest loss, then price shock, then entitlement collapse for the poorest, then migration, then epidemic disease among weakened and displaced people<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
+The cold, wet summer of 1816 ruined harvests across much of Europe and north-eastern North America, but the famine that followed was rarely caused by an absolute absence of food. It was caused by [what happened to]({{ 'what-happened-to-sumbawa-after-tambora/' | relative_url }}) prices, wages, credit, storage and relief once the harvest failed<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Understanding the crisis therefore means following a chain rather than pointing at a thermometer: harvest loss, then price shock, then entitlement collapse for the poorest, then migration, then epidemic disease among weakened and displaced people<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
+
+The cascade, in the order it actually ran:
 
 
 
@@ -578,17 +607,15 @@ The cold, wet summer of 1816 ruined harvests across much of Europe and north-eas
 <h3>More in this section</h3>
 <ul>
 <li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year-without-a/contents/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">All Topics</span><span class="article-branch-link-heading">Mount Tambora 1815 eruption and the Year Without a: All Topics</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
+<li><a href="{{ '/what-happened-to-sumbawa-after-tambora/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sumbawa Aftermath</span><span class="article-branch-link-heading">What Happened to Sumbawa After Tambora?</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
-
-The cascade, in the order it actually ran:
 
 
 <div class="content-enhancement content-enhancement--step-flow" markdown="1">
@@ -617,7 +644,7 @@ The important point for the rest of the story is that failure was patchy. Some d
 
 A regional harvest failure in an integrated market raises prices everywhere the grain can be shipped, so households far from the failed fields can be hit as hard as those in them<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Price series from European and American markets show sharp rises in 1816–17, although the size of the increase varies greatly by locality and by the reliability of the surviving records<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
-This is where famine scholarship is more useful than weather data. Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level: people starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses, not only when the granary is empty<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: SSRN">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN</span><span class="citation-popover-title">Making Famine History</span></span></span>. A labourer whose wages did not rise with bread prices was in trouble even in a county with a decent harvest.
+This is where famine scholarship is more useful than weather data. Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level: people starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses, not only when the granary is empty<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: SSRN">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN</span><span class="citation-popover-title">Making Famine History</span></span></span>. A labourer whose wages did not rise with bread prices was in trouble even in a county with a decent harvest.
 
 For a first-time reader, the practical takeaway is that "famine year" is not a synonym for "no food". It means a year in which the normal routes by which poor households obtained food stopped working at the same time.
 
@@ -641,7 +668,7 @@ Migration was the main household-level response to the crisis, and it took two f
 
 **Transatlantic migration.** In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
-The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: University College Dublin Research Repository">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>. Passage costs money, and the people most at risk are precisely those least able to pay it. Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Climate of the Past">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past</span><span class="citation-popover-title">The Irish famine of 1740–1741: famine vulnerability and &#x27;climate migration</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.12697/aa.2016.2.03" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Ajalooline Ajakiri">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ajalooline Ajakiri</span><span class="citation-popover-title">Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869</span></span></span>. In 1816, the households who emigrated were typically those with some capital, some network abroad and something left to sell; the very poorest stayed and depended on relief.
+The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: University College Dublin Research Repository">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>. Passage costs money, and the people most at risk are precisely those least able to pay it. Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Climate of the Past">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past</span><span class="citation-popover-title">The Irish famine of 1740–1741: famine vulnerability and &#x27;climate migration</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.12697/aa.2016.2.03" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Ajalooline Ajakiri">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ajalooline Ajakiri</span><span class="citation-popover-title">Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869</span></span></span>. In 1816, the households who emigrated were typically those with some capital, some network abroad and something left to sell; the very poorest stayed and depended on relief.
 
 
 
@@ -655,10 +682,6 @@ The Asian evidence is thinner and needs more careful handling. The eruption is a
 
 The cholera connection is plausible rather than proven. Cholera's rise involved trade routes, sanitation, colonial troop movements and the ecology of the bacterium, and the eruption cannot be treated as a sole cause<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. What the record supports is a coincidence in time plus a well-established mechanism by which harvest failure and displacement increase vulnerability to infectious disease.
 
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" alt="Year Without a Summer Misconceptions" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Year Without a Summer Misconceptions</span></figcaption></figure>
-
 ## Pitfalls: where the 1816 story is commonly overstated {#pitfalls-where-the-1816-story-is-commonly-overstated}
 
 Several recurring errors are worth flagging, because they affect how far the evidence can be pushed.
@@ -667,15 +690,15 @@ Several recurring errors are worth flagging, because they affect how far the evi
 <div class="content-enhancement content-enhancement--metric" markdown="1">
 
 - **Treating "Year Without a Summer" as a global freeze.** The cooling was real and Northern Hemisphere summers were anomalous, but the nickname overstates uniformity; impacts varied sharply by region, crop and institution<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
-- **Assuming famine equals no food.** Market integration meant prices rose in places with adequate harvests, so hunger appeared where the weather was not exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: SSRN">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN</span><span class="citation-popover-title">Making Famine History</span></span></span>.
+- **Assuming famine equals no food.** Market integration meant prices rose in places with adequate harvests, so hunger appeared where the weather was not exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: SSRN">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN</span><span class="citation-popover-title">Making Famine History</span></span></span>.
 - **Reading diaries as data.** Much vivid evidence comes from literate, relatively prosperous households that were the least likely to starve; diaries record exceptional weather, not average conditions<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
-- **Treating migration figures as a mortality measure.** Emigration statistics capture those who could afford to leave, not those in greatest danger<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: University College Dublin Research Repository">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>.
+- **Treating migration figures as a mortality measure.** Emigration statistics capture those who could afford to leave, not those in greatest danger<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: University College Dublin Research Repository">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>.
 - **Over-attributing later events.** Linking the 1817 cholera pandemic directly to Tambora is an inference, not a documented causal chain<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 - **Forgetting the local catastrophe.** The eruption's immediate death toll on Sumbawa and neighbouring islands dwarfs the European mortality associated with 1816, and the two are often conflated<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
 
 </div>
 
-The honest summary is that the broad cascade — harvest loss, price shock, hunger, migration, epidemic — is well documented for Europe and eastern North America, while the precise mortality figures and the Asian picture remain partly reconstructed<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>.
+The honest summary is that the broad cascade — harvest loss, price shock, hunger, migration, epidemic — is well documented for Europe and eastern North America, while the precise mortality figures and the Asian picture remain partly reconstructed<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. Historians of famine therefore read 1816 against better-documented later catastrophes — the Chinese famine of 1942–1943<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Wikipedia">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Chinese famine of 1942–1943</span></span></span>, the Holodomor<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Holodomor" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Wikipedia">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Holodomor</span></span></span>, the Great Famine in Ireland<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Great_Famine_%28Ireland%29" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Wikipedia">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Great Famine (Ireland</span></span></span>, the Soviet famine of 1930–1933<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: Wikipedia">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Soviet famine of 1930–1933</span></span></span>, the Bengal famine of 1943<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Bengal_famine_of_1943" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Wikipedia">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Bengal famine of 1943</span></span></span>, comparative surveys of famine<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/List_of_famines" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: Wikipedia">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">List of famines</span></span></span>, and famine in India<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Famine_in_India" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: Wikipedia">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Famine in India</span></span></span> — while keeping the differences in scale, cause and record-keeping in view.
 
 
 
@@ -697,6 +720,16 @@ The honest summary is that the broad cascade — harvest loss, price shock, hung
 
 
 <div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
+
+## Hunger, relief and the historical record {#hunger-relief-and-the-historical-record}
+
+The social history of 1816 is now supported by a substantial body of scholarship and primary material. Book-length accounts trace how the cold and wet summer disrupted harvests across Europe and North America and how governments and communities responded<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Internet Archive, 2013">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span>, while environmental histories place the crisis within the longer Little Ice Age<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/littleiceagehowc0000faga" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Internet Archive, 2000">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2000</span><span class="citation-popover-title">The Little Ice Age: How Climate Made History,</span></span></span>. NOAA's climate summary explains the meteorological background, and historical studies of Switzerland and the Czech Lands document the regional pattern of crop failure, food prices and hunger<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: NOAA Climate.gov, 2015">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: University of Bern, 2011">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Climate of the Past, 2016">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
+
+Ireland's experience shows how weather, land tenure and disease interacted: comparative studies of Irish famine vulnerability and climate migration help explain why scarcity turned into epidemic disease and emigration<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Climate of the Past">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past</span><span class="citation-popover-title">The Irish famine of 1740–1741: famine vulnerability and &#x27;climate migration</span></span></span>. New England's local histories record the frosts, crop losses and the movement of farm families westward<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[18] View source: New England Historical Society, 2014">[18]</a><span class="citation-popover" role="note"><span class="citation-popover-source">New England Historical Society, 2014</span><span class="citation-popover-title">1816: The Year Without a Summer</span></span></span>, and a weather service history of Tambora's global effects provides a European perspective<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[19] View source: Deutscher Wetterdienst, 2016">[19]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Deutscher Wetterdienst, 2016</span><span class="citation-popover-title">Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen</span></span></span>. Contemporary newspaper collections preserve the price notices, relief appeals and weather reports that historians use to reconstruct the crisis<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.loc.gov/collections/chronicling-america/about-this-collection/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[20] View source: Library of Congress">[20]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Library of Congress</span><span class="citation-popover-title">Chronicling America: Historic American Newspapers</span></span></span>, and the BBC's recent explainer summarises the event for general readers<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.bbc.com/weather/articles/c2x3ke0l46ko" target="_blank" rel="noopener noreferrer nofollow" aria-label="[21] View source: BBC Weather, 2024">[21]</a><span class="citation-popover" role="note"><span class="citation-popover-source">BBC Weather, 2024</span><span class="citation-popover-title">When was the worst summer? Was there a year without a summer?</span></span></span>. Reviews of Tambora as a test case for earth-system effects argue that the most important legacy is not a single death toll but the demonstration that a short climatic shock can propagate through markets, migration and institutions<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[22] View source: WIREs Climate Change, 2013">[22]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2013</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" alt="Year Without a Summer Misconceptions" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Year Without a Summer Misconceptions</span></figcaption></figure>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
@@ -1011,19 +1044,46 @@ The honest summary is that the broad cascade — harvest loss, price shock, hung
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> "Year Without a Summer," Wikipedia. [https://en.wikipedia.org/wiki/Year\_Without\_a\_Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer) (accessed December 24, 2026).
+1.<a id="endnote-1"></a> "Year Without a Summer," Wikipedia. [https://en.wikipedia.org/wiki/Year\_Without\_a\_Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer) (accessed December 25, 2026).
 
+2.<a id="endnote-2"></a> "Chinese famine of 1942–1943," Wikipedia. [https://en.wikipedia.org/wiki/Chinese\_famine\_of\_1942%E2%80%931943](https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943) (accessed December 25, 2026).
 
+3.<a id="endnote-3"></a> "Holodomor," Wikipedia. [https://en.wikipedia.org/wiki/Holodomor](https://en.wikipedia.org/wiki/Holodomor) (accessed December 25, 2026).
 
+4.<a id="endnote-4"></a> "Great Famine (Ireland)," Wikipedia. [https://en.wikipedia.org/wiki/Great\_Famine\_%28Ireland%29](https://en.wikipedia.org/wiki/Great_Famine_%28Ireland%29) (accessed December 25, 2026).
 
+5.<a id="endnote-5"></a> "Soviet famine of 1930–1933," Wikipedia. [https://en.wikipedia.org/wiki/Soviet\_famine\_of\_1930%E2%80%931933](https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933) (accessed December 25, 2026).
 
+6.<a id="endnote-6"></a> "Bengal famine of 1943," Wikipedia. [https://en.wikipedia.org/wiki/Bengal\_famine\_of\_1943](https://en.wikipedia.org/wiki/Bengal_famine_of_1943) (accessed December 25, 2026).
 
+7.<a id="endnote-7"></a> "List of famines," Wikipedia. [https://en.wikipedia.org/wiki/List\_of\_famines](https://en.wikipedia.org/wiki/List_of_famines) (accessed December 25, 2026).
 
+8.<a id="endnote-8"></a> "Famine in India," Wikipedia. [https://en.wikipedia.org/wiki/Famine\_in\_India](https://en.wikipedia.org/wiki/Famine_in_India) (accessed December 25, 2026).
 
-2.<a id="endnote-2"></a> "The Irish famine of 1740–1741: famine vulnerability and 'climate migration'," Climate of the Past. [https://doi.org/10.5194/cp-9-1161-2013](https://doi.org/10.5194/cp-9-1161-2013) (accessed December 24, 2026).
+9.<a id="endnote-9"></a> "The Irish famine of 1740–1741: famine vulnerability and 'climate migration'," Climate of the Past. [https://doi.org/10.5194/cp-9-1161-2013](https://doi.org/10.5194/cp-9-1161-2013) (accessed December 25, 2026).
 
-3.<a id="endnote-3"></a> "Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869]," Ajalooline Ajakiri. [https://doi.org/10.12697/aa.2016.2.03](https://doi.org/10.12697/aa.2016.2.03) (accessed December 24, 2026).
+10.<a id="endnote-10"></a> "Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869]," Ajalooline Ajakiri. [https://doi.org/10.12697/aa.2016.2.03](https://doi.org/10.12697/aa.2016.2.03) (accessed December 25, 2026).
 
-4.<a id="endnote-4"></a> "Making Famine History," SSRN. [https://papers.ssrn.com/sol3/Delivery.cfm/SSRN\_ID2764326\_code276385.pdf?abstractid=2764326&mirid=1](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1) (accessed December 24, 2026).
+11.<a id="endnote-11"></a> "Making Famine History," SSRN. [https://papers.ssrn.com/sol3/Delivery.cfm/SSRN\_ID2764326\_code276385.pdf?abstractid=2764326&mirid=1](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1) (accessed December 25, 2026).
 
-5.<a id="endnote-5"></a> "Migration as disaster relief: Lessons from the Great Irish Famine," University College Dublin Research Repository. [http://hdl.handle.net/10197/431](http://hdl.handle.net/10197/431) (accessed December 24, 2026).
+12.<a id="endnote-12"></a> "Migration as disaster relief: Lessons from the Great Irish Famine," University College Dublin Research Repository. [http://hdl.handle.net/10197/431](http://hdl.handle.net/10197/431) (accessed December 25, 2026).
+
+13.<a id="endnote-13"></a> "The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History," Internet Archive, 2013. [https://archive.org/details/yearwithoutsumme00will/page/338](https://archive.org/details/yearwithoutsumme00will/page/338) (accessed 2026).
+
+14.<a id="endnote-14"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).
+
+15.<a id="endnote-15"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+
+16.<a id="endnote-16"></a> "Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816," University of Bern, 2011. [https://boris.unibe.ch/9225/1/s1%282%29.pdf](https://boris.unibe.ch/9225/1/s1%282%29.pdf) (accessed 2026).
+
+17.<a id="endnote-17"></a> "Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands," Climate of the Past, 2016. [https://doi.org/10.5194/cp-12-1361-2016](https://doi.org/10.5194/cp-12-1361-2016) (accessed 2026).
+
+18.<a id="endnote-18"></a> "1816: The Year Without a Summer," New England Historical Society, 2014. [https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/](https://www.newenglandhistoricalsociety.com/1816-year-without-a-summer/) (accessed 2026).
+
+19.<a id="endnote-19"></a> "Der Ausbruch des Vulkans Tambora in Indonesien im Jahr 1815 und seine weltweiten Folgen," Deutscher Wetterdienst, 2016. [https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727\_tambora\_1816\_global.pdf](https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20170727_tambora_1816_global.pdf) (accessed 2026).
+
+20.<a id="endnote-20"></a> "Chronicling America: Historic American Newspapers," Library of Congress. [https://www.loc.gov/collections/chronicling-america/about-this-collection/](https://www.loc.gov/collections/chronicling-america/about-this-collection/) (accessed 2026).
+
+21.<a id="endnote-21"></a> "When was the worst summer? Was there a year without a summer?," BBC Weather, 2024. [https://www.bbc.com/weather/articles/c2x3ke0l46ko](https://www.bbc.com/weather/articles/c2x3ke0l46ko) (accessed 2026).
+
+22.<a id="endnote-22"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change, 2013. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed 2026).

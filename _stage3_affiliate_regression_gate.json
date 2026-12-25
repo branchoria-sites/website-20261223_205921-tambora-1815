@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T21:13:19",
+  "generated_at": "2026-12-25T03:25:23",
   "passed": true,
   "baseline": {
-    "article_pages": 6,
+    "article_pages": 10,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -14,13 +14,31 @@
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Mount_Tambora_1815_eruption_and_th_de9f94_index": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -39,6 +57,12 @@
         "ebay_fallback": false
       },
       "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -47,7 +71,7 @@
     }
   },
   "current": {
-    "article_pages": 6,
+    "article_pages": 10,
     "amazon_specific_pages": 0,
     "amazon_fallback_pages": 0,
     "ebay_specific_pages": 0,
@@ -59,13 +83,31 @@
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Mount_Tambora_1815_eruption_and_th_de9f94_index": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
       },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
       "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4": {
         "amazon_specific": false,
         "amazon_fallback": false,
         "ebay_specific": false,
@@ -88,9 +130,15 @@
         "amazon_fallback": false,
         "ebay_specific": false,
         "ebay_fallback": false
+      },
+      "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
       }
     }
   },
-  "shared_pages_compared": 6,
+  "shared_pages_compared": 10,
   "regressions": []
 }

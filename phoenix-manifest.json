@@ -1,12 +1,12 @@
 {
   "schema_version": "1.2",
   "site": {
-    "id": "captain-20261222-tambora-1815",
-    "identity_source": "legacy_job_id",
+    "id": "tambora-1815",
+    "identity_source": "site_slug",
     "network": "unassigned",
     "title": "Tambora 1815",
-    "canonical_url": "",
-    "description": "Practical guides on Tambora 1815, organized for fast browsing and comparison.",
+    "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815",
+    "description": "An evidence-led guide to the 1815 eruption of Mount Tambora on Sumbawa and the global Year Without a Summer of 1816, covering the eruption chronology,...",
     "primary_focus_id": "history",
     "focus_ids": [
       "history",
@@ -18,27 +18,27 @@
       "event:year-without-a-summer-1816"
     ]
   },
-  "release_id": "release-33e1dd983f4bbbec97e2",
-  "previous_release_id": "release-33e1dd983f4bbbec97e2",
-  "generated_at": "2026-12-24T21:12:51Z",
+  "release_id": "release-0673f021c1e4b3473113",
+  "previous_release_id": "",
+  "generated_at": "2026-12-25T03:24:13Z",
   "entity_entrypoints": [
     {
       "entity_id": "event:mount-tambora-1815",
-      "page_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e",
+      "page_id": "tambora-1815:page:9e8b88ecbc4e288285472a17",
       "role": "canonical_subject_entrypoint"
     },
     {
       "entity_id": "event:year-without-a-summer-1816",
-      "page_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e",
+      "page_id": "tambora-1815:page:9e8b88ecbc4e288285472a17",
       "role": "canonical_subject_entrypoint"
     }
   ],
   "pages": [
     {
-      "id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e",
+      "id": "tambora-1815:page:9e8b88ecbc4e288285472a17",
       "logical_id": "mount-tambora-1815-eruption-and-th-de9f94",
       "identity_source": "article_manifest",
-      "canonical_url": "/mount-tambora-1815-eruption-and-the-year/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/mount-tambora-1815-eruption-and-the-year/",
       "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
       "summary": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period. The blast decapitated the mountain, buried villages under ash and injected sulfurous gas into the stratosphere, where it became a reflective haze.",
       "hierarchy": {
@@ -58,8 +58,8 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:3abf14d1140e30f10a11e410e70358b60708ec6f1ba80af5781adf26640697d5",
-      "reconciliation_fingerprint": "sha256:b7232d3993753d3ba5b9178ed0a5c38512246635e613981689174e9ed66c5732",
-      "updated_at": "2026-12-22T12:17:16Z",
+      "reconciliation_fingerprint": "sha256:54574226c395cdbd36ed52de615adaf4fd470ebf73cb9f5bfb85bf673dbbfce9",
+      "updated_at": "2026-12-25T03:22:28Z",
       "primary_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -70,15 +70,47 @@
       ]
     },
     {
-      "id": "captain-20261222-tambora-1815:page:bc50ff7eccbcaf0cb67e71ad",
-      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94:index",
-      "identity_source": "generated_parent_logical_id",
-      "canonical_url": "/mount-tambora-1815-eruption-and-the-year-without-a/contents/",
-      "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Mount Tambora 1815 eruption and the Year Without a, covering Aerosol Cooling, Tambora Eruption and Evidence and Models and more.",
+      "id": "tambora-1815:page:f6305875dcec0ffb33c10944",
+      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-frankenstein-and-literary-aftermath-c3e4a5",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/the-most-famous-literary-response/",
+      "title": "The Most Famous Literary Response To Tambora",
+      "summary": "How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e"
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
+      },
+      "tags": [
+        "mount-tambora-1815-eruption-and-the-year-without-a",
+        "literary-aftermath"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:a690a535a3526296697eb2b88e591d83e34846edd25ddcbf3e4952e8559d91f6",
+      "reconciliation_fingerprint": "sha256:ad39b37f814cfbfccb73079818d7009f9f6afcfeabccbe51a4641c6e38f7e665",
+      "updated_at": "2026-12-25T03:23:50Z",
+      "contextual_entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ]
+    },
+    {
+      "id": "tambora-1815:page:c4374c5d5a3064468bc891b3",
+      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/mount-tambora-1815-eruption-and-the-year-without-a/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Mount Tambora 1815 eruption and the Year Without a, covering The Most Famous Literary Response To Tambora, Sumbawa Aftermath and Aerosol Cooling and more.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
       },
       "tags": [],
       "entities": [],
@@ -90,24 +122,56 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:4cf51dbce646fb8a244d5d5e1ddb0c9ae4750a5ff35be1270d5743726d6bbb86",
-      "reconciliation_fingerprint": "sha256:b7c123d146be8b8fa32ccd00c907266ed1d1e69e071b3828235abfeff873fc51",
-      "updated_at": "2026-12-24T21:11:33Z",
+      "content_fingerprint": "sha256:f14414b372990acbff6c762e3f60b7b434fbeeba3ed1eb53986b815ebdb20006",
+      "reconciliation_fingerprint": "sha256:eb4d392538546b383f8b2bb3db36c0a0cd4559e3db7e83fc5440e0e7b72ad876",
+      "updated_at": "2026-12-25T03:22:06Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
       ]
     },
     {
-      "id": "captain-20261222-tambora-1815:page:aa078016ea84231218a691e2",
+      "id": "tambora-1815:page:21c280c928c173e8c7184225",
+      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-sumbawa-local-aftermath-and-archaeology-d4f5b6",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/what-happened-to-sumbawa-after-tambora/",
+      "title": "Sumbawa Aftermath",
+      "summary": "The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
+      },
+      "tags": [
+        "mount-tambora-1815-eruption-and-the-year-without-a",
+        "sumbawa-aftermath"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:8b66179094ff2c618ab3a17896ceed6e74b4b40681acfd1e9419073ffbe2698e",
+      "reconciliation_fingerprint": "sha256:9806e290611efb501408bfbc56be2f8de4517f227ae089b2d4e21df43dd8c756",
+      "updated_at": "2026-12-25T03:23:50Z",
+      "contextual_entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ]
+    },
+    {
+      "id": "tambora-1815:page:26fc02da9be7ec531143b423",
       "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-tambora-aerosol-cooling-2dd504",
       "identity_source": "article_manifest",
-      "canonical_url": "/how-did-tamboras-haze-cool-the-whole/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/how-did-tamboras-haze-cool-the-whole/",
       "title": "Aerosol Cooling",
       "summary": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e"
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
       },
       "tags": [
         "mount-tambora-1815-eruption-and-the-year-without-a",
@@ -123,23 +187,55 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:28bc7361c62b6264cacfbfb3e1232755724707551942cbb2a534d6a2738d08d9",
-      "reconciliation_fingerprint": "sha256:57be54867fcc20eb188b137623afc3f7bf7803214f0becb6ac50daa322da9cb0",
-      "updated_at": "2026-12-22T12:17:16Z",
+      "reconciliation_fingerprint": "sha256:16d37eff6db587cf727fa7b87435d09e04c9776497e3db437d864ba4a3cd6552",
+      "updated_at": "2026-12-25T03:22:37Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
       ]
     },
     {
-      "id": "captain-20261222-tambora-1815:page:271c40f5af20cf7f118d0bc4",
+      "id": "tambora-1815:page:6a47b150a63eb499dd333500",
+      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-tambora-climate-science-legacy-b2d3f4",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/how-did-tambora-shape-climate-science/",
+      "title": "Science Legacy",
+      "summary": "From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
+      },
+      "tags": [
+        "mount-tambora-1815-eruption-and-the-year-without-a",
+        "science-legacy"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:dd470bdd4939a7dffc412a573d4183f847da9d6f7eb4daa3b7a9967c60637de5",
+      "reconciliation_fingerprint": "sha256:3590c20d28ea334435f08c0ac95f0f3385cd42d8c74992cbdc3f6316b233f60a",
+      "updated_at": "2026-12-25T03:23:13Z",
+      "contextual_entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ]
+    },
+    {
+      "id": "tambora-1815:page:afdb97c66bab30839c26f44d",
       "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-tambora-eruption-timeline-7b1430",
       "identity_source": "article_manifest",
-      "canonical_url": "/what-happened-when-mount-tambora-blew/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/what-happened-when-mount-tambora-blew/",
       "title": "Tambora Eruption",
       "summary": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e"
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
       },
       "tags": [
         "mount-tambora-1815-eruption-and-the-year-without-a",
@@ -155,23 +251,23 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:df4f00ad365f493987e3a4e76e5ce62e52dd88dffadfa4db9d2fcd982d0a6a66",
-      "reconciliation_fingerprint": "sha256:8d0f1cc6e3844064430da516fb0207262d44885220486f21800818c2e057b680",
-      "updated_at": "2026-12-22T12:17:22Z",
+      "reconciliation_fingerprint": "sha256:914b7605ed352c108ca92be1cda575403f4389df3a909160938426718cb36da7",
+      "updated_at": "2026-12-25T03:22:50Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
       ]
     },
     {
-      "id": "captain-20261222-tambora-1815:page:d7f5a5e8426f1b8729b4ccac",
+      "id": "tambora-1815:page:a2e5e9ff3fa0ac884c4c551c",
       "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-tambora-evidence-attribution-4f4578",
       "identity_source": "article_manifest",
-      "canonical_url": "/evidence-and-models/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/evidence-and-models/",
       "title": "Evidence and Models",
       "summary": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e"
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
       },
       "tags": [
         "mount-tambora-1815-eruption-and-the-year-without-a",
@@ -187,23 +283,23 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:cd68de9ca657b2091271972acafd61478fc3bd2e6f948aeeae682089ffd8d75a",
-      "reconciliation_fingerprint": "sha256:51f52b3171a2631c52180c3223a580ed311889f1de2444ee141bd73537b17223",
-      "updated_at": "2026-12-22T12:17:25Z",
+      "reconciliation_fingerprint": "sha256:0d00ebbf06e9aa659271d6a28fbe7673fc5bddc608d989befe78b061eada1e31",
+      "updated_at": "2026-12-25T03:23:06Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
       ]
     },
     {
-      "id": "captain-20261222-tambora-1815:page:b5b636f7774a1b1d873d8bd2",
+      "id": "tambora-1815:page:7fbc1f02de60d072b8e6a59a",
       "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-hunger-edc375",
       "identity_source": "article_manifest",
-      "canonical_url": "/hunger-and-migration/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/hunger-and-migration/",
       "title": "Hunger and Migration",
       "summary": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.",
       "hierarchy": {
         "level": 2,
-        "parent_id": "captain-20261222-tambora-1815:page:c97f9065ae4387906a58f10e"
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
       },
       "tags": [
         "mount-tambora-1815-eruption-and-the-year-without-a",
@@ -219,8 +315,40 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:f279f3964752b1446462c6242a295cd6d5362152586b924c8b60b8d3073ef13f",
-      "reconciliation_fingerprint": "sha256:cd9b5caf7a57242b8948ca599d713bc3fb4ae2528018c0869066860923874fef",
-      "updated_at": "2026-12-22T12:17:25Z",
+      "reconciliation_fingerprint": "sha256:145ec419d9b529634217ba5cc3143b23708986112144947db5b70b43ed1edbeb",
+      "updated_at": "2026-12-25T03:22:51Z",
+      "contextual_entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ]
+    },
+    {
+      "id": "tambora-1815:page:24e969c4311da49d7f02cb02",
+      "logical_id": "mount-tambora-1815-eruption-and-th-de9f94-year-without-summer-weather-records-1816-a1c2e3",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261223_205921-tambora-1815/what-was-the-weather-like-in-1816/",
+      "title": "Weather and Records",
+      "summary": "How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "tambora-1815:page:9e8b88ecbc4e288285472a17"
+      },
+      "tags": [
+        "mount-tambora-1815-eruption-and-the-year-without-a",
+        "weather-and-records"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "event:mount-tambora-1815",
+        "event:year-without-a-summer-1816"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:ae029d858af72a806d352675e73ac0ca133f00d12c5259ad96241fb7f1d354a3",
+      "reconciliation_fingerprint": "sha256:34166382375d9963b0371a7b68d3d2a15250fc6f36774652a9eec02969097d12",
+      "updated_at": "2026-12-25T03:23:19Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"

@@ -1,14 +1,14 @@
 {
  "schema": "phoenix-knowledge/1",
- "page_count": 5,
+ "page_count": 9,
  "source_count": 0,
  "pages": [
   {
    "url": "/mount-tambora-1815-eruption-and-the-year/",
    "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
    "description": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period.",
-   "word_count": 2854,
-   "section_count": 22,
+   "word_count": 3077,
+   "section_count": 23,
    "sections": [
     {
      "level": 2,
@@ -96,24 +96,125 @@
     },
     {
      "level": 2,
+     "text": "Tambora in the wider record"
+    },
+    {
+     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 100,
+    "statement": 107,
     "reported_fact": 5,
     "inference": 16,
     "speculation": 2
    }
   },
   {
+   "url": "/the-most-famous-literary-response/",
+   "title": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
+   "description": "How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.",
+   "word_count": 1017,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The Villa Diodati summer"
+    },
+    {
+     "level": 2,
+     "text": "What the weather did and did not do"
+    },
+    {
+     "level": 2,
+     "text": "Byron, Polidori and the Gothic response"
+    },
+    {
+     "level": 2,
+     "text": "Frankenstein's afterlife"
+    },
+    {
+     "level": 2,
+     "text": "Why the connection still matters"
+    },
+    {
+     "level": 2,
+     "text": "Visualising the literary aftermath"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 39,
+    "speculation": 2,
+    "reported_fact": 2,
+    "inference": 2
+   }
+  },
+  {
+   "url": "/what-happened-to-sumbawa-after-tambora/",
+   "title": "What Happened to Sumbawa After Tambora?",
+   "description": "The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.",
+   "word_count": 883,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The destruction of the Tambora kingdom"
+    },
+    {
+     "level": 2,
+     "text": "Colonial records and the problem of perspective"
+    },
+    {
+     "level": 2,
+     "text": "Archaeology and the \"Pompeii of the East\""
+    },
+    {
+     "level": 2,
+     "text": "Volcanology of the local event"
+    },
+    {
+     "level": 2,
+     "text": "Recovery, memory and the modern record"
+    },
+    {
+     "level": 2,
+     "text": "Visualising the local aftermath"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 42,
+    "inference": 3,
+    "reported_fact": 1
+   }
+  },
+  {
    "url": "/how-did-tamboras-haze-cool-the-whole/",
    "title": "How Did Tambora's Haze Cool the Whole Planet?",
    "description": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.",
-   "word_count": 1541,
-   "section_count": 12,
+   "word_count": 1802,
+   "section_count": 13,
    "sections": [
     {
      "level": 2,
@@ -161,23 +262,72 @@
     },
     {
      "level": 2,
+     "text": "From Tambora to the observational era"
+    },
+    {
+     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 52,
+    "statement": 62,
     "inference": 5,
     "reported_fact": 6
+   }
+  },
+  {
+   "url": "/how-did-tambora-shape-climate-science/",
+   "title": "How Did Tambora Shape Climate Science?",
+   "description": "From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.",
+   "word_count": 926,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "From anecdote to radiative forcing"
+    },
+    {
+     "level": 2,
+     "text": "Ice cores, tree rings and the dating revolution"
+    },
+    {
+     "level": 2,
+     "text": "Models, ensembles and the Tambora benchmark"
+    },
+    {
+     "level": 2,
+     "text": "Why Tambora matters beyond the past"
+    },
+    {
+     "level": 2,
+     "text": "Visualising the scientific legacy"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 37,
+    "reported_fact": 2,
+    "speculation": 1,
+    "inference": 2
    }
   },
   {
    "url": "/what-happened-when-mount-tambora-blew/",
    "title": "What Happened When Mount Tambora Blew Apart?",
    "description": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.",
-   "word_count": 1707,
-   "section_count": 12,
+   "word_count": 1916,
+   "section_count": 13,
    "sections": [
     {
      "level": 2,
@@ -225,14 +375,18 @@
     },
     {
      "level": 2,
+     "text": "Reassessing the size, toll and aftermath"
+    },
+    {
+     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 63,
-    "inference": 13,
+    "statement": 68,
+    "inference": 17,
     "reported_fact": 4
    }
   },
@@ -240,8 +394,8 @@
    "url": "/evidence-and-models/",
    "title": "How Do We Know Tambora Caused the Year Without a Summer?",
    "description": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.",
-   "word_count": 1698,
-   "section_count": 10,
+   "word_count": 1882,
+   "section_count": 11,
    "sections": [
     {
      "level": 2,
@@ -281,13 +435,17 @@
     },
     {
      "level": 2,
+     "text": "Where the reconstruction stands now"
+    },
+    {
+     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 60,
+    "statement": 68,
     "inference": 7,
     "reported_fact": 3,
     "speculation": 3
@@ -297,8 +455,8 @@
    "url": "/hunger-and-migration/",
    "title": "Who Paid the Price for the Year Without a Summer?",
    "description": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.",
-   "word_count": 1582,
-   "section_count": 9,
+   "word_count": 1843,
+   "section_count": 10,
    "sections": [
     {
      "level": 2,
@@ -334,15 +492,67 @@
     },
     {
      "level": 2,
+     "text": "Hunger, relief and the historical record"
+    },
+    {
+     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 0,
    "unique_sources": 0,
    "modality_counts": {
-    "statement": 70,
-    "inference": 3,
+    "statement": 77,
+    "inference": 4,
     "reported_fact": 2
+   }
+  },
+  {
+   "url": "/what-was-the-weather-like-in-1816/",
+   "title": "What Was the Weather Like in 1816?",
+   "description": "How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?",
+   "word_count": 1052,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "A cold, wet European summer"
+    },
+    {
+     "level": 2,
+     "text": "Frost and snow in North America"
+    },
+    {
+     "level": 2,
+     "text": "Asia, the monsoon and the limits of the record"
+    },
+    {
+     "level": 2,
+     "text": "Reading thermometers, diaries and newspapers"
+    },
+    {
+     "level": 2,
+     "text": "What the records can and cannot prove"
+    },
+    {
+     "level": 2,
+     "text": "Visualising 1816 weather"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 48,
+    "reported_fact": 2,
+    "inference": 1
    }
   }
  ],
@@ -799,8 +1009,232 @@
    "refs": []
   },
   {
-   "page": "/how-did-tamboras-haze-cool-the-whole/",
-   "text": "The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere, where it oxidised into tiny sulfate droplets that reflected a small fraction of incoming sunlight back to space .",
+   "page": "/mount-tambora-1815-eruption-and-the-year/",
+   "text": "NASA's Earth Observatory image of Sumbawa shows the scale of the caldera left after the 1815 paroxysm , while NOAA Climate.gov places the eruption in the longer history of volcanic cooling and the 1816 weather anomalies .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mount-tambora-1815-eruption-and-the-year/",
+   "text": "The IPCC's assessment of the Earth's energy budget treats volcanic aerosols as a well-understood short-term natural forcing whose magnitude depends on injection height, sulfur mass and particle microphysics .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mount-tambora-1815-eruption-and-the-year/",
+   "text": "Geological Survey maintains Tambora as an active volcano with a documented eruptive history and a continuing hazard profile .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mount-tambora-1815-eruption-and-the-year/",
+   "text": "Long-form historical accounts and archival collections give the human side of the same event: a volcano that darkened the world and changed the course of 1816 , and a nineteenth-century colonial memoir that preserves eye-witness reports of the sounds and ashfall .",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mount-tambora-1815-eruption-and-the-year/",
+   "text": "The classic scientific account by Self and colleagues established the eruption's scale and aftermath for modern volcanology , and later reviews have made Tambora a benchmark case for how a single eruption can perturb climate and society .",
+   "modality": "statement",
+   "markers": [
+    19,
+    20,
+    21,
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "In June 1816 Mary Shelley, Percy Bysshe Shelley, Lord Byron and John William Polidori were staying at the Villa Diodati, reading ghost stories and telling tales to pass the time while storms and rain kept them inside .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Mary Shelley later recalled that the weather and the ghost-story challenge prompted her to imagine the story that became Frankenstein; or, The Modern Prometheus .",
+   "modality": "speculation",
+   "markers": [
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "The evidence is more interesting: the weather set the scene and shaped the mood, while the novel's ideas drew on science, philosophy, Romanticism and the political anxieties of the post-Napoleonic world .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "The summer of 1816 was cold and wet in Switzerland, and the Geneva region experienced storms and unsettled weather that kept the household indoors .",
+   "modality": "statement",
+   "markers": [
+    5,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Weather services and climate agencies summarising the year confirm how unusual the European summer was , and satellite-era accounts of the eruption help explain the scale of the event behind it .",
+   "modality": "statement",
+   "markers": [
+    12,
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Reading Fantasmagoriana, a French anthology of ghost stories, gave Byron the idea of a competition: each member of the company would write a supernatural tale .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Polidori produced The Vampyre, which was later published and attributed controversially to Byron, while Byron wrote a fragment of a vampire story and the poem Darkness .",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Mary Shelley initially struggled to find an idea, then dreamed of a pale student who had put together a creature and saw it come to life .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "It created the physical conditions for the storytelling session; it supplied images of cold, storm and isolation that resonate throughout the novel; and it gave Shelley a vivid sense of what a sudden climate shock could do to ordinary life .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Book-length accounts place the Geneva episode inside a wider year of climate disruption and inside the longer history of the Little Ice Age .",
+   "modality": "statement",
+   "markers": [
+    3,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Scholars have also noted the novel's fascination with polar ice, frozen landscapes and the limits of human power over nature, themes that acquire an extra resonance against the backdrop of 1816 .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Shelley's novel grew out of her reading in natural philosophy, her conversations with Percy Shelley and Byron, and the longer Romantic preoccupation with creation, isolation and responsibility .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Its scientific imagination drew on debates about electricity, life and the boundaries of the human, not only on the cold summer .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Byron's Darkness imagines a world in which the sun fails and humanity destroys itself in fear and darkness; it is easy to read the poem alongside the dim summer of 1816, though Byron had been developing apocalyptic imagery before the Geneva stay .",
+   "modality": "speculation",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "The Geneva episode thus produced not one but several lasting works, each turning the atmosphere of 1816 into a different kind of Gothic fiction .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "The writers were responding to a cultural moment as much as to a scientific event, and later critics have warned against turning a richly documented literary episode into a single-cause climate anecdote .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Frankenstein became one of the most influential novels of the modern period, adapted for theatre, film and popular culture and read as a fable about science, technology and social responsibility .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "The novel's own subtitle, The Modern Prometheus, frames the story as a meditation on creation and its costs, themes that continue to be discussed in literary criticism and philosophy .",
+   "modality": "statement",
+   "markers": [
+    4,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "For readers interested in the text itself, modern scholarly editions and public-domain digitised copies make the 1818 and 1831 versions available for comparison .",
    "modality": "statement",
    "markers": [
     1,
@@ -809,11 +1243,268 @@
    "refs": []
   },
   {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Comparing the two editions shows how Shelley revised the novel's style and emphasis after its first publication .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "It is a useful reminder that climate change in 1816 was experienced as weather, mood, fear and uncertainty — not merely as a temperature anomaly .",
+   "modality": "statement",
+   "markers": [
+    5,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "At the same time, historians and literary scholars insist on the distinction between documented chronology, later memory and retrospective metaphor .",
+   "modality": "statement",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Contemporary newspapers and weather reports from 1816 give a sense of how the cold summer was experienced as news, not yet as a climate event .",
+   "modality": "statement",
+   "markers": [
+    9,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/the-most-famous-literary-response/",
+   "text": "Reference accounts of Tambora and its summer connect the literary episode back to the eruption itself .",
+   "modality": "statement",
+   "markers": [
+    8,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "The global story of Tambora is familiar: a tropical eruption cooled the world and helped produce the Year Without a Summer, a crisis narrated in book-length accounts of 1816 .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "On Sumbawa, in what is now Indonesia, the eruption destroyed settlements, buried a kingdom and killed a large share of the island's population .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Recovery took decades, and the archaeological and archival record is still being reconstructed .",
+   "modality": "statement",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "The eruption buried those settlements under pyroclastic flows, ash and pumice, and the kingdom's language and political structure disappeared from the map .",
+   "modality": "statement",
+   "markers": [
+    11,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Direct deaths from the eruption are estimated in the thousands to low tens of thousands, while famine and disease across Sumbawa and neighbouring islands raised the wider death toll substantially .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "The eruption severed local trade routes, contaminated water supplies and destroyed crops and food stores, leaving survivors exposed to hunger and epidemic disease in the months that followed .",
+   "modality": "statement",
+   "markers": [
+    12,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Stamford Raffles, then British Lieutenant-Governor of Java, collected reports of the eruption and included an account in his History of Java (1817) and in later memoirs .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "These sources are indispensable, but they were written from a distance, often by officials with administrative priorities and limited direct knowledge of Sumbawa's interior .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Indonesian and international scholars have therefore read the colonial archive critically, supplementing it with archaeology, oral tradition and volcanological fieldwork .",
+   "modality": "inference",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "National archival collections in the United Kingdom and the United States preserve related administrative and newspaper records that help contextualise the period .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "In 2004 a team led by Haraldur Sigurðsson began excavating a buried settlement about 25 kilometres from the summit, recovering charred timbers, household objects, ceramics and human remains preserved in the ash .",
+   "modality": "inference",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "The site was widely described in the press as a \"Pompeii of the East\" .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Excavation also shows how local communities and their material culture have been preserved by the same deposits that destroyed them .",
+   "modality": "statement",
+   "markers": [
+    13,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Studies of deposit volumes and magma composition have revised estimates of the 1815 eruption's scale, while the Smithsonian's Global Volcanism Program records Tambora's VEI 7 classification and its eruptive history .",
+   "modality": "inference",
+   "markers": [
+    6,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "NASA imagery shows the caldera that remains today , and the U.S.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Geological Survey maintains Tambora as an active volcano with a continuing hazard profile .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Indonesian agencies responsible for volcanology, meteorology and disaster risk continue to monitor the region .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Today the Tambora region is remembered both locally and internationally, and archaeological and historical research continues to uncover evidence of the pre-eruption kingdom .",
+   "modality": "statement",
+   "markers": [
+    9,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "A demanding account keeps both scales in view: the eruption was a global climate event, but it was first of all a local catastrophe for the people of Sumbawa .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-to-sumbawa-after-tambora/",
+   "text": "Reading the local record honestly means acknowledging what the colonial archive omits and what archaeology can and cannot recover , as accessible summaries of the eruption also emphasise .",
+   "modality": "statement",
+   "markers": [
+    1,
+    9,
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "The eruption injected an estimated 50–60 million tonnes of sulfur dioxide into the stratosphere, where it oxidised into tiny sulfate droplets that reflected a small fraction of incoming sunlight back to space .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
    "page": "/how-did-tamboras-haze-cool-the-whole/",
    "text": "The resulting negative radiative forcing is commonly estimated to have lowered global mean surface temperature by roughly 0.4–0.7 °C, with much larger regional anomalies, especially in the Northern Hemisphere summer of 1816 .",
    "modality": "inference",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
@@ -822,8 +1513,8 @@
    "text": "The mechanism matters beyond this one eruption: Tambora is the best-documented natural experiment in how a short-lived atmospheric aerosol layer can cool a planet, and it is used to test climate models and to reason about deliberate stratospheric aerosol injection .",
    "modality": "inference",
    "markers": [
-    6,
-    8
+    9,
+    11
    ],
    "refs": []
   },
@@ -841,7 +1532,7 @@
    "text": "Once in the stratosphere, sulfur dioxide is oxidised to sulfuric acid, chiefly through reaction with the hydroxyl radical and through aqueous chemistry inside existing droplets and particles .",
    "modality": "statement",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -850,7 +1541,7 @@
    "text": "Because these particles are comparable in size to the wavelengths of visible light, they scatter sunlight efficiently rather than simply absorbing it — which is why a modest mass of sulfur can produce a visible, planet-wide haze .",
    "modality": "statement",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -859,7 +1550,7 @@
    "text": "They grow by coagulation, settle under gravity and are gradually removed, giving the stratospheric aerosol layer a characteristic residence time of roughly one to two years after a large eruption .",
    "modality": "inference",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -868,7 +1559,7 @@
    "text": "A tropical eruption such as Tambora delivers aerosol into the tropical stratosphere, from where the large-scale overturning known as the Brewer–Dobson circulation spreads it towards both poles over months to a year .",
    "modality": "statement",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -877,7 +1568,7 @@
    "text": "This is a key contrast with high-latitude eruptions such as Laki in 1783, whose aerosol largely stayed in the Northern Hemisphere and whose climatic fingerprint was correspondingly more regional .",
    "modality": "statement",
    "markers": [
-    5
+    7
    ],
    "refs": []
   },
@@ -886,7 +1577,7 @@
    "text": "The cooling is best described in terms of radiative forcing: a change in the balance between incoming sunlight and outgoing energy at the top of the atmosphere, measured in watts per square metre .",
    "modality": "reported_fact",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -895,7 +1586,7 @@
    "text": "For volcanic sulfate the scattering effect dominates, so the net forcing is negative and the surface cools while the lower stratosphere warms .",
    "modality": "statement",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -904,8 +1595,8 @@
    "text": "Three properties control how strong that forcing is: the mass of sulfur injected, the height at which the aerosol sits, and the size distribution of the particles .",
    "modality": "statement",
    "markers": [
-    6,
-    9
+    9,
+    12
    ],
    "refs": []
   },
@@ -914,7 +1605,7 @@
    "text": "Volcanic aerosol forcing is spatially patterned: it is strongest where the aerosol optical depth is highest, it cools land more than ocean because land has a smaller heat capacity, and it cools summers more than winters because the shortwave effect is greatest when sunlight is strong .",
    "modality": "statement",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
@@ -923,7 +1614,7 @@
    "text": "Cooling the surface while warming the lower stratosphere also changes vertical temperature gradients and can shift atmospheric circulation patterns, which is why some regions experience anomalous wetness or drought rather than a simple temperature drop .",
    "modality": "statement",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
@@ -932,7 +1623,7 @@
    "text": "Part of the explanation is physical: the aerosol layer needed time to spread from the tropics into both hemispheres and to grow to its optically most effective size, so the hemisphere-wide forcing peaked after the eruption rather than on the day of it .",
    "modality": "statement",
    "markers": [
-    9
+    12
    ],
    "refs": []
   },
@@ -941,7 +1632,7 @@
    "text": "The first full Northern Hemisphere summer beneath a fully developed veil was therefore 1816 .",
    "modality": "inference",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
@@ -950,13 +1641,22 @@
    "text": "The 1810s were already cool, and an earlier, unidentified eruption in 1808 had left its own sulfate signature in Greenland ice cores, so Tambora's aerosol was superimposed on an atmosphere that was not clean to begin with .",
    "modality": "statement",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
   {
    "page": "/how-did-tamboras-haze-cool-the-whole/",
    "text": "The decade also fell within the Dalton Minimum, a period of reduced solar activity that added a small additional cooling influence .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "Separating Tambora's contribution from these overlapping factors is a genuine research problem, not a rhetorical hedge, and the same separation of forced from internal variability lies at the heart of modern climate-variability research .",
    "modality": "statement",
    "markers": [
     2
@@ -969,7 +1669,7 @@
    "modality": "statement",
    "markers": [
     1,
-    5
+    7
    ],
    "refs": []
   },
@@ -978,7 +1678,7 @@
    "text": "Tree rings record the growing-season consequences, and documentary sources record the weather people experienced .",
    "modality": "statement",
    "markers": [
-    2
+    3
    ],
    "refs": []
   },
@@ -987,7 +1687,7 @@
    "text": "A dedicated model intercomparison — the VolMIP-Tambora Interactive Stratospheric Aerosol ensemble — found that different models produce materially different aerosol optical depths and radiative forcing for the same nominal eruption, because they treat aerosol microphysics, oxidation and transport differently .",
    "modality": "reported_fact",
    "markers": [
-    6
+    9
    ],
    "refs": []
   },
@@ -996,7 +1696,7 @@
    "text": "That disagreement is the most honest statement of uncertainty available: the sign and rough magnitude of Tambora's cooling are well established, but the precise forcing is model-dependent .",
    "modality": "statement",
    "markers": [
-    6
+    9
    ],
    "refs": []
   },
@@ -1005,7 +1705,7 @@
    "text": "Research on the stratospheric sulfur cycle shows that background climate and atmospheric composition modulate how volcanic sulfate aerosol forms, evolves and forces climate, so a Tambora-scale injection into a warmer, more heavily loaded atmosphere would produce a different radiative response .",
    "modality": "statement",
    "markers": [
-    7
+    10
    ],
    "refs": []
   },
@@ -1014,7 +1714,7 @@
    "text": "Historical eruptions give climate models a natural perturbation with a known approximate timing, and the match between simulated and reconstructed post-eruption cooling is one line of evidence used in assessing how strongly the climate system responds to radiative forcing .",
    "modality": "statement",
    "markers": [
-    6
+    9
    ],
    "refs": []
   },
@@ -1023,8 +1723,17 @@
    "text": "Studies of the 1257 Samalas eruption and the volcanic winter of 536 use the same logic on older events, where the written record is thinner and the ice-core and tree-ring evidence carries more of the argument .",
    "modality": "statement",
    "markers": [
-    3,
-    4
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "The same atmospheric physics also underpins the older cold-war-era analogy of nuclear winter, in which soot aerosols would block sunlight and cool the surface .",
+   "modality": "statement",
+   "markers": [
+    6
    ],
    "refs": []
   },
@@ -1033,7 +1742,7 @@
    "text": "The same physics underlies proposals for stratospheric aerosol injection, in which sulfate or other particles would be deliberately released to offset some warming .",
    "modality": "reported_fact",
    "markers": [
-    8
+    11
    ],
    "refs": []
   },
@@ -1042,7 +1751,276 @@
    "text": "Volcanic eruptions are the closest natural analogue, but the analogy has limits: a continuous engineered injection would produce a different particle size distribution and lifetime from a single explosive pulse, and would carry additional risks such as stratospheric ozone perturbation through chemistry on particle surfaces .",
    "modality": "reported_fact",
    "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "The IPCC assessment summarises the microphysical and radiative processes that control how volcanic sulfur becomes a reflective aerosol layer , and NOAA's climate explainers put the Tambora eruption in the context of the much larger human flux of carbon dioxide and the temporary nature of volcanic cooling .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "Work on the cold decade of 1810-1819 shows that Tambora's aerosol was superimposed on an earlier, unidentified eruption in 1808 whose sulfate signal is visible in ice cores .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "Volcanic forcing reconstructions now combine ice-core sulfur, tree rings and historical observations across two millennia, allowing Tambora's signal to be compared with other large eruptions .",
+   "modality": "statement",
+   "markers": [
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "The radiative effect also depends on latitude and aerosol lifetime: extratropical eruptions can produce disproportionately strong regional forcing, while tropical eruptions spread sulfate into both hemispheres .",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "Historical climate reconstructions and reviews emphasise that the Little Ice Age was a patchwork of regional cooling rather than a single global event , and model studies show that the background climate state changes how sulfate aerosol evolves and how strongly it forces climate .",
+   "modality": "statement",
+   "markers": [
+    10,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "Satellite-era measurements of the caldera and its surroundings also provide a modern baseline for interpreting the scale of the 1815 event .",
+   "modality": "statement",
+   "markers": [
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tamboras-haze-cool-the-whole/",
+   "text": "The cultural reach of the eruption extended beyond Europe: the Amherst Embassy to China, dispatched in 1816, travelled through a year of climate and political disruption that writers have linked to Tambora's shadow .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "It became a foundation case for modern climate science: a well-dated natural experiment in how a short-lived atmospheric aerosol layer changes the Earth's energy balance and perturbs the climate system .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "After Tambora, and especially after twentieth-century ice-core, tree-ring and modelling work, it became a testable physical problem .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Scientific syntheses of the \"year without a summer\" show how the eruption became a bridge between historical climate reconstruction and physical climate dynamics .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "The decisive step was to treat volcanic aerosols as a radiative forcing: sulfate particles in the stratosphere scatter incoming sunlight back to space, reducing the solar energy absorbed at the surface .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "The modern framework describes this as a negative shortwave forcing that lasts for a few years, with a pattern that depends on the latitude, height and sulfur mass of the injection .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "The classic 1984 analysis of the 1815 eruption assembled deposit maps, historical records and atmospheric reasoning to establish Tambora as the largest eruption of the historical period and to link its sulfate loading to the post-eruption cooling .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Later reviews generalised the mechanism to other eruptions and refined the estimates of sulfur mass, aerosol optical depth and radiative forcing .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Agency explainers make the same physics accessible to non-specialists , and they also clarify a common confusion: although volcanoes emit carbon dioxide, their emissions are small compared with the human flux from fossil fuels .",
+   "modality": "statement",
+   "markers": [
+    8,
     9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Polar ice cores preserve annual layers of sulfate, and the Tambora signal is one of the largest volcanic markers in the last millennium .",
+   "modality": "statement",
+   "markers": [
+    12,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Tree rings add evidence of growing-season cooling: narrow rings and frost-damaged wood record the consequences of cold summers even where nobody wrote a diary .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Combining ice cores and tree rings produced a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context .",
+   "modality": "statement",
+   "markers": [
+    3,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "This work also corrected a common misconception: Tambora's cooling was superimposed on an already cool decade, including the effects of an earlier eruption in 1808 and of internal climate variability .",
+   "modality": "statement",
+   "markers": [
+    3,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Given an estimate of sulfur injection, a model can simulate aerosol formation, transport and radiative forcing, then compare the simulated cooling with reconstructions .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "A dedicated model intercomparison of the Tambora eruption found substantial disagreement between models in aerosol optical depth and forcing, driven by different treatments of microphysics, oxidation and transport .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Latitude matters as well: extratropical eruptions can produce disproportionately strong regional forcing, while tropical eruptions spread sulfate into both hemispheres .",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Modelling studies also show that the background climate state modulates how volcanic sulfate aerosol evolves and how strongly it forces climate, so a Tambora-scale eruption today would not behave exactly like the 1815 event .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "First, it demonstrated that a relatively short-lived aerosol pulse can cool the planet enough to move harvests, prices and societies, which makes volcanic forcing a test case for climate impacts .",
+   "modality": "statement",
+   "markers": [
+    5,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Second, it made the case for multi-proxy dating and for treating model uncertainty honestly .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Third, it provides a natural analogy for debates about deliberate stratospheric aerosol injection, while also showing why that analogy has limits: a single explosive pulse differs from sustained engineering in particle size, lifetime and chemical side effects .",
+   "modality": "inference",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Modern scientific agencies and assessments still treat volcanic eruptions as a standard component of the Earth's energy budget and of natural variability .",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/how-did-tambora-shape-climate-science/",
+   "text": "Satellite observations and improved aerosol microphysics continue to reduce the uncertainties that Tambora first made visible .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
    ],
    "refs": []
   },
@@ -1105,7 +2083,7 @@
    "text": "The mountain's human geography has to be reconstructed from Dutch colonial correspondence, later accounts such as Stamford Raffles's History of Java (1817), and archaeology .",
    "modality": "statement",
    "markers": [
-    4
+    5
    ],
    "refs": []
   },
@@ -1168,7 +2146,7 @@
    "text": "Ash fell in thick layers, collapsing roofs, burying fields and contaminating water supplies .",
    "modality": "statement",
    "markers": [
-    4
+    5
    ],
    "refs": []
   },
@@ -1204,7 +2182,7 @@
    "text": "Caldera collapse of this kind is a standard consequence of very large explosive eruptions, but Tambora's scale made the change unusually dramatic .",
    "modality": "statement",
    "markers": [
-    7
+    9
    ],
    "refs": []
   },
@@ -1222,7 +2200,7 @@
    "text": "The Volcanic Explosivity Index ranks eruptions from 0 to 8 using the volume of ejected material, the height of the eruption column and other indicators .",
    "modality": "statement",
    "markers": [
-    8
+    10
    ],
    "refs": []
   },
@@ -1240,8 +2218,8 @@
    "text": "Prehistoric eruptions such as the Bronze Age Minoan eruption in the Aegean and the eruption that formed Mount Mazama in Oregon were of comparable or greater magnitude .",
    "modality": "statement",
    "markers": [
-    5,
-    6
+    7,
+    8
    ],
    "refs": []
   },
@@ -1319,6 +2297,15 @@
   },
   {
    "page": "/what-happened-when-mount-tambora-blew/",
+   "text": "Detailed historical scholarship on the eruption's Indonesian aftermath remains a key reference point for these estimates .",
+   "modality": "inference",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-when-mount-tambora-blew/",
    "text": "The local catastrophe is best understood as a cascade: the eruption destroyed food supplies and settlements, displacement and contaminated water increased vulnerability to disease, and the isolated island economy had limited capacity to absorb the shock .",
    "modality": "statement",
    "markers": [
@@ -1332,7 +2319,7 @@
    "text": "The most detailed near-contemporary accounts come from colonial officials and traders, who were often based at a distance and whose priorities were administrative rather than scientific .",
    "modality": "statement",
    "markers": [
-    4
+    5
    ],
    "refs": []
   },
@@ -1341,7 +2328,7 @@
    "text": "Raffles's History of Java is a key source, but it was written after the event and reflects the information available to a colonial administrator, not a modern volcanological survey .",
    "modality": "statement",
    "markers": [
-    4
+    5
    ],
    "refs": []
   },
@@ -1395,7 +2382,7 @@
    "text": "This explains why the mountain lost its top rather than merely being eroded .",
    "modality": "statement",
    "markers": [
-    7
+    9
    ],
    "refs": []
   },
@@ -1405,6 +2392,51 @@
    "modality": "statement",
    "markers": [
     3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-when-mount-tambora-blew/",
+   "text": "Volcanological estimates of erupted volume and magma composition have been revised using deposit mapping and geochemistry , and the Smithsonian's Global Volcanism Program records Tambora's VEI 7 classification and compares it with other large Holocene eruptions .",
+   "modality": "inference",
+   "markers": [
+    4,
+    17,
+    18,
+    19,
+    20
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-when-mount-tambora-blew/",
+   "text": "NASA's Earth Observatory image makes the present caldera's dimensions visible .",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-when-mount-tambora-blew/",
+   "text": "Excavations on Sumbawa revealed a buried settlement often called a Pompeii of the East , while reporting at the time documented the discovery of a lost kingdom and the human cost of the eruption .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-happened-when-mount-tambora-blew/",
+   "text": "University and museum researchers continue to study the tambora language and the archaeology of the buried culture , and accessible summaries place the event alongside the broader environmental history of the period .",
+   "modality": "statement",
+   "markers": [
+    6,
+    11,
+    12,
+    15
    ],
    "refs": []
   },
@@ -1788,6 +2820,56 @@
    "refs": []
   },
   {
+   "page": "/evidence-and-models/",
+   "text": "The IPCC assessment provides a current synthesis of radiative forcing, climate feedbacks and the uncertainty ranges attached to volcanic perturbations , while NOAA's climate pages explain why volcanic aerosols cool the surface temporarily even as greenhouse gases drive long-term warming .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-and-models/",
+   "text": "Robust volcanic forcing reconstructions now extend across 2,500 years and use multiple ice-core records to date and size eruptions .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-and-models/",
+   "text": "Tree-ring evidence is especially useful for regional growing-season stress: frost rings and narrow rings in long-lived pines record the year of major eruptions, though the signal varies by species and site .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-and-models/",
+   "text": "Ice cores provide the sulfate chronology and allow the 1808 and 1815 layers to be separated , and historical climatology reconstructs the 1816 weather from early instrumental records, diaries and documentary sources .",
+   "modality": "statement",
+   "markers": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/evidence-and-models/",
+   "text": "Reviews of volcanic eruptions and climate explain the physics that links sulfur injection to surface cooling .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
    "page": "/hunger-and-migration/",
    "text": "It was caused by what happened to prices, wages, credit, storage and relief once the harvest failed .",
    "modality": "statement",
@@ -1873,7 +2955,7 @@
    "text": "Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level: people starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses, not only when the granary is empty .",
    "modality": "statement",
    "markers": [
-    4
+    11
    ],
    "refs": []
   },
@@ -1927,7 +3009,7 @@
    "text": "The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go .",
    "modality": "statement",
    "markers": [
-    5
+    12
    ],
    "refs": []
   },
@@ -1936,8 +3018,8 @@
    "text": "Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute .",
    "modality": "statement",
    "markers": [
-    2,
-    3
+    9,
+    10
    ],
    "refs": []
   },
@@ -2001,7 +3083,7 @@
    "modality": "statement",
    "markers": [
     1,
-    4
+    11
    ],
    "refs": []
   },
@@ -2019,7 +3101,7 @@
    "text": "Emigration statistics capture those who could afford to leave, not those in greatest danger .",
    "modality": "statement",
    "markers": [
-    5
+    12
    ],
    "refs": []
   },
@@ -2047,6 +3129,301 @@
    "modality": "statement",
    "markers": [
     1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "Historians of famine therefore read 1816 against better-documented later catastrophes — the Chinese famine of 1942–1943 , the Holodomor , the Great Famine in Ireland , the Soviet famine of 1930–1933 , the Bengal famine of 1943 , comparative surveys of famine , and famine in India — while keeping the differences in scale, cause and record-keeping in view.",
+   "modality": "inference",
+   "markers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "Book-length accounts trace how the cold and wet summer disrupted harvests across Europe and North America and how governments and communities responded , while environmental histories place the crisis within the longer Little Ice Age .",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "NOAA's climate summary explains the meteorological background, and historical studies of Switzerland and the Czech Lands document the regional pattern of crop failure, food prices and hunger .",
+   "modality": "statement",
+   "markers": [
+    15,
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "Ireland's experience shows how weather, land tenure and disease interacted: comparative studies of Irish famine vulnerability and climate migration help explain why scarcity turned into epidemic disease and emigration .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "New England's local histories record the frosts, crop losses and the movement of farm families westward , and a weather service history of Tambora's global effects provides a European perspective .",
+   "modality": "statement",
+   "markers": [
+    18,
+    19
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "Contemporary newspaper collections preserve the price notices, relief appeals and weather reports that historians use to reconstruct the crisis , and the BBC's recent explainer summarises the event for general readers .",
+   "modality": "statement",
+   "markers": [
+    20,
+    21
+   ],
+   "refs": []
+  },
+  {
+   "page": "/hunger-and-migration/",
+   "text": "Reviews of Tambora as a test case for earth-system effects argue that the most important legacy is not a single death toll but the demonstration that a short climatic shock can propagate through markets, migration and institutions .",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "In 1816 the Northern Hemisphere summer was colder and wetter than usual across large parts of Europe and north-eastern North America, while other regions experienced drought, delayed monsoons or entirely ordinary weather .",
+   "modality": "statement",
+   "markers": [
+    1,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Tambora's stratospheric sulfate veil set the stage, but the weather people actually recorded depended on regional circulation, local topography and the quality of the surviving instruments and diaries .",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "The short answer is that the broad pattern is well documented, while many vivid details are local, retrospective or copied from a small number of witnesses .",
+   "modality": "statement",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Grain ripened late or not at all, hay could not be dried, and potatoes rotted in waterlogged ground .",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Switzerland and southern Germany suffered the most severe food shortages, remembered in Swiss German as the Hungerjahr, while parts of France, the Low Countries and Britain recorded cold, cloudy and wet conditions that reduced harvests and raised prices .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Weather diaries and early instrumental series show short warm spells interspersed with sharp cold snaps, and the timing of rain mattered as much as the average temperature .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "A wet June delayed ripening; a cold July damaged the grain that had survived; an early autumn frost could finish the harvest even where the summer had not been exceptional .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Killing frosts struck in June, July and August 1816, and snow fell in parts of northern New England and Quebec in early June .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Farmers in Vermont, New Hampshire and Maine saw maize and other staple crops destroyed, and the year acquired the local nickname \"Eighteen Hundred and Froze to Death\" .",
+   "modality": "statement",
+   "markers": [
+    12,
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Upland communities with short growing seasons and poor transport links were hit hardest, while coastal towns with access to imported grain and fishing could buffer the shock .",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Newspaper notices and local histories from the period record crop failures, price rises and the beginning of westward migration out of marginal farms .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Climate reconstructions link large tropical eruptions to a weakening of the South Asian monsoon, and the 1816 summer has been associated with cool, wet conditions and subsistence crises in parts of China, including a severe famine in Yunnan .",
+   "modality": "statement",
+   "markers": [
+    15,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "In India, drought and crop failure in the Gangetic plain coincided with the outbreak of the first cholera pandemic in 1817, although historians treat the causal link as plausible rather than proven .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Documentary coverage is sparse and uneven, and the attribution of specific famines to Tambora is often an inference from timing and mechanism rather than a direct contemporary statement .",
+   "modality": "statement",
+   "markers": [
+    16,
+    17
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "A handful of European stations, including the Central England Temperature record and observatory series in Germany and France, provide daily or monthly measurements .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Diaries, parish registers, newspapers and administrative reports describe weather and harvests across many more places .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Tree rings, ice cores and lake sediments provide a longer perspective and help confirm that 1816 was unusual in a multi-decadal context .",
+   "modality": "statement",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Paleoclimate archives of these records are curated by national data centres .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "The summer of 1816 was unusually cold and wet in much of Europe and north-eastern North America; harvests failed in many districts; food prices rose; and the crisis was severe enough to produce famine conditions in parts of Switzerland and Germany .",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "They also support the physical explanation: a large stratospheric aerosol veil from Tambora reduced incoming sunlight and cooled the surface for several years .",
+   "modality": "statement",
+   "markers": [
+    2,
+    14
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "The eruption did not produce the same anomaly in every region, and no single diary can stand in for a continent .",
+   "modality": "statement",
+   "markers": [
+    12,
+    16
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Modern assessments therefore treat Tambora as a strong natural forcing superimposed on internal climate variability, not as a switch that determined every local event .",
+   "modality": "inference",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/what-was-the-weather-like-in-1816/",
+   "text": "Overviews of volcanic eruptions and climate from NOAA place Tambora in this broader framework of natural variability .",
+   "modality": "statement",
+   "markers": [
+    18
    ],
    "refs": []
   }

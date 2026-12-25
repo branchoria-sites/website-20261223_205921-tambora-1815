@@ -1,0 +1,682 @@
+---
+level: 2
+basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4
+parent_basename: Mount_Tambora_1815_eruption_and_th_de9f94
+child_basenames: []
+sibling_basenames:
+- Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+- Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
+- Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578
+- Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375
+- Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
+tags:
+- mount-tambora-1815-eruption-and-the-year-without-a
+- science-legacy
+keywords:
+- mount-tambora-1815-eruption-and-the-year-without-a
+- science-legacy
+affiliate_category: mount-tambora-1815-eruption-and-the-year-without-a
+show_ads: true
+description: From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.
+hero_summary: From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.
+layout: default
+permalink: /how-did-tambora-shape-climate-science/
+sidebar_expanded_urls:
+- /mount-tambora-1815-eruption-and-the-year/
+nav_short_title: Science Legacy
+title: How Did Tambora Shape Climate Science?
+title_full: How Did Tambora Shape Climate Science? | Tambora 1815
+display_title_short: Science Legacy
+display_title: Science Legacy
+heading_title: How Did Tambora Shape Climate Science?
+page_heading_title: How Did Tambora Shape Climate Science?
+infographic_count: 3
+site_visual_identity: heritage-amber
+site_visual_identity_confidence: high
+site_visual_motif: horizon
+site_typography_tone: balanced
+site_image_description: A scientific illustration of an ice core, tree-ring sections and a climate model diagram arranged on a researcher table with a...
+planned_sections:
+- From anecdote to radiative forcing
+- Ice cores, tree rings and the dating revolution
+- Models, ensembles and the Tambora benchmark
+focal_unit_type: evidence
+topic_lens: evidence
+topic_granularity: pillar
+search_intent: informational
+content_role: branch_hub
+page_shape: standard_research
+page_shape_version: adaptive_shape_v1
+output_language: English
+lang: en
+locale: en
+text_direction: ltr
+ui_strings:
+  home: Home
+  overview: Overview
+  overview_prefix: 'Overview:'
+  contents: Contents
+  contents_page_description: 'Browse the full structured index of {site}: every report, guide, and topic page in one place.'
+  all_rights_reserved: All rights reserved.
+  close: Close
+  open_contents: Open contents
+  close_contents: Close contents
+  citation_meta_published: 'Published: {text}'
+  citation_meta_accessed: 'Accessed: {text}'
+  citation_view_source: 'View source: {text}'
+  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_open_source_on: Open source on {text}.
+  show_appearance_settings: Show appearance settings
+  appearance_menu_moved_here: The appearance menu has moved here.
+  appearance: Appearance
+  text: Text
+  small: Small
+  standard: Standard
+  large: Large
+  width: Width
+  wide: Wide
+  theme: Theme
+  automatic: Automatic
+  light: Light
+  dark: Dark
+  quick_navigation: Quick navigation
+  parent: Parent
+  search: Search
+  outline: Outline
+  breadcrumb: Breadcrumb
+  within: Within
+  page_highlights: Page highlights
+  key_sections: Key sections
+  inside_this_report: On this page
+  open_report_preview_image: Open preview image
+  page_outline: Page outline
+  jump: Jump
+  jump_by_section: Jump by section
+  on_this_page: On this page
+  expand_all: Expand all
+  collapse_all: Collapse all
+  jump_to_endnotes: Jump to endnotes
+  endnotes_summary_noun_references: references
+  endnotes_summary_noun_endnotes: endnotes
+  endnotes_summary_all_template: Showing all {count} {noun}.
+  endnotes_summary_partial_template: Showing first {visible} of {total} {noun}.
+  endnotes_show_fewer: Show fewer references
+  endnotes_show_more_template: Show {count} more references
+  back_to_top: Back to top
+  search_page_noscript_notice: Search needs JavaScript in this browser, so no results appear here. Every page on this site is published regardless - use the index below to browse.
+  topic_tree: Topic Tree
+  follow_this_branch: Follow this branch
+  parent_topic: Parent topic
+  peer_reports: Related pages
+  child_reports: More on this topic
+  more_in_sidebar: more in sidebar
+  close_page_outline_panel: Close page outline panel
+  topic_tree_navigation: Topic tree navigation
+  search_this_branch: Search
+  search_reports_in_this_branch: Search title, summary, or page text...
+  clear: Clear
+  expand_section: Expand section
+  collapse_section: Collapse section
+  open_report: Read more
+  open_topic: Open topic
+  open_subtopic: Open subtopic
+  open_child_report: Open page
+  children_label: pages
+  branches_label: branches
+  child_reports_under_prefix: Pages under
+  subtopics_under_prefix: Subtopics under
+  primary_navigation: Primary
+  footer_navigation: Footer navigation
+  site_summary: Site summary
+  topic_guide: Topic guide
+  navigate: Navigate
+  browse_reports: Browse pages
+  main_topic: Main topic
+  quick_links: Quick links
+  footer_main_topic_intro: Start with the main overview, then explore the related pages.
+  footer_quick_links_intro: Jump straight into the overview pages that anchor this collection.
+  how_to_use_this_site: How to use this site
+  use_this_site: Use this site
+  footer_use_this_site_copy: Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.
+  built_for_long_form_topic_maps_and_report_collections: Built for long-form topic maps and article collections.
+  affiliate_and_ai_disclosure: Affiliate & AI Disclosure
+  footer_ai_and_affiliate_disclosure: Pages are researched and written with AI assistance and may contain errors. Some outbound links may earn {brand} a commission.
+  learn_more: Learn more.
+  restore_page_outline: Restore page outline
+  restore_contents: Restore contents
+  page_outline_moved_here: The page outline has moved here.
+  contents_panel_moved_here: The contents panel has moved here.
+  switch_theme: Switch theme
+  follow_the_branches_from_overview_topics_to_focused_reports: Start with the overview, then follow the sections that match your goal
+  browse_the_overview_branch_reports_and_focused_explainers: Browse the overview, major sections, and focused guides.
+  research_map: Research Map
+  research_map_single_topic_description: A practical guide to {topic}, from the main overview to focused routes through the topic.
+  research_map_multi_topic_description: Browse the main routes through the research across major topics and focused guides.
+  research_map_default_description: Browse the main routes through the research from overview pages to focused guides.
+  research_map_site_identity_description: Browse the main routes through {site}, across major topics and focused guides.
+  research_structure: Research Structure
+  branch_explorer: Branch Explorer
+  visual_hierarchy: Visual hierarchy
+  cluster_focus_path: Cluster focus path
+  active_branch: Active branch
+  website_contents: All pages
+  vertical_mode: Vertical
+  topics: Topics
+  sources: sources
+  social_image_downloaded: Image download started
+  share_unavailable: Sharing unavailable; link copied
+  share_page: Share
+  share_opened: Share dialog opened
+  search_this_page_empty_hint: Type to search this page.
+  search_this_page: Search this page
+  search_site_placeholder: Search title, summary, or page text...
+  search_results_count_template: '{count} results'
+  search_panel_title: Search
+  search_kind_section_title: Section title
+  search_kind_relevant_snippet: Relevant snippet
+  search_kind_page_title: Page title
+  search_kind_page_summary: Summary of page
+  search_kind_page_location: Page location
+  search_empty_hint: Type to search every page on this site.
+  search_all_pages: Search all pages
+  report_details: Report details
+  report_actions: Report actions
+  published_date: Published
+  print_save: Print / save
+  open_search: Open search
+  no_search_this_page_results: No sections on this page match this search.
+  no_search_results: No pages match this search.
+  link_copied: Link copied
+  graphics: graphics
+  footer_capture_submit: Subscribe
+  footer_capture_heading: Get the briefing
+  footer_capture_email_label: Email address
+  footer_capture_copy: One short email when new research is published. No spam, unsubscribe anytime.
+  footer_capture_consent: By subscribing you agree to the privacy policy.
+  explore_another_branch: Explore another branch
+  embed_consent_play_label: 'Play video: {title}'
+  embed_consent_note: Play loads YouTube only after you consent.
+  download_social_image: Download image
+  copy_link: Copy link
+  copy_failed: Copy failed
+  consent_reject: Reject
+  consent_banner_message: This site uses cookies for audience measurement and ads. Choose Accept to allow them, or Reject to continue without them.
+  consent_accept: Accept
+  close_search: Close search
+  cite_page: Cite page
+  citation_copied: Citation copied
+  preview_branch: Preview branch
+  hover_preview: Hover preview
+  selected_branch: Selected branch
+  pinned_branch: Pinned branch
+  previewing_focus_selected_template: Previewing {focus} while {selected} stays selected.
+  vertical_selected_branch_hint: Tap another branch to switch the selection, or open a page from this branch.
+  horizontal_pinned_branch_hint: Click another branch to pin it, or hover to preview without leaving this branch.
+  vertical_branch_card_hint: Tap a branch card to open its subtopics here.
+  horizontal_branch_card_hint: Hover to preview a branch, then click to pin it in place.
+  pin_branch: Pin Branch
+  back_to_pinned: Back to Pinned
+  back_to_overview: Back to Overview
+  related_reports: Related pages
+  closest_reports: More in this section
+  further_reading: Further Reading
+  open_on_youtube: Open on YouTube
+  topic_tree_site_title_suffix: Topic Tree
+  research_topic_tree: Research Topic Tree
+  site_description_single_topic: Practical guides on {topic}, organized for fast browsing and comparison.
+  site_description_default: Practical guides organized for fast browsing and comparison.
+  test_views: Test views
+  compare_test_views_hint: Compare Auto, Cluster, and Catalog only when you want to inspect alternate homepage layouts.
+  current: Current
+  homepage_view_options: Homepage view options
+  auto_mode: Auto
+  cluster_mode: Tree view
+  catalog_mode: Catalog
+  topic_view: Topic view
+  cycle_homepage_test_view: Cycle homepage test view
+  home_mode_switcher_note: Use QA mode to compare alternate homepage layouts before publishing.
+  scope: Scope
+  search_reports: Search pages
+  search_topic_branch_or_keyword: Search topic, branch, or keyword...
+  no_report_pages_generated: No pages were generated in this run.
+  further_reading_kicker: Amazon book picks
+  further_reading_intro_with_topic: Books and field guides related to {topic}.
+  further_reading_intro_default: Books and field guides related to this page.
+  further_reading_intro_suffix: Use these as the next step if you want deeper reading beyond the article.
+  further_reading_author_prefix: By
+  further_reading_open_book: Open {title} on Amazon
+  further_reading_cover_placeholder: Book
+  further_reading_book_cta: See on Amazon
+  further_reading_browse_more: Browse more on Amazon
+  further_reading_disclosure: As an Amazon Associate I earn from qualifying purchases.
+  further_reading_fallback_intro: No matched book cards were available for {topic}, so this fallback keeps a direct Amazon reading path visible.
+  further_reading_search_primary: Topical books
+  further_reading_search_secondary: Related search
+  further_reading_search_desc: Browse books, explainers and reference titles related to this topic.
+  further_reading_search_cta: Search Amazon
+  youtube_duration_aria: Video length {text}
+  youtube_meta_around: around {text}
+  youtube_meta_channel: 'Channel: {text}'
+  youtube_meta_length: 'Length: {text}'
+  youtube_meta_uploaded: 'Uploaded: {text}'
+  youtube_meta_views: 'Views: {text}'
+  skip_to_content: Skip to content
+  video_media_heading: 'Watch: the video evidence'
+  video_media_intro: Each clip was checked against YouTube before publication. The player loads only when you press play.
+  youtube_unit_hour: hour
+  youtube_unit_hours: hours
+  youtube_unit_minute: minute
+  youtube_unit_minutes: minutes
+  youtube_unit_second: second
+  youtube_unit_seconds: seconds
+  about: About
+  affiliate_program_disclosure: Affiliate program disclosure
+  contact: Contact
+  consent_aria_label: Cookie consent
+  home_browse_or_search: Browse or search
+  home_recommended_starts: Recommended starts
+  home_start_here: Start here
+  home_starting_points_aria_label: Homepage starting points
+  map_focus_region_aria_label: Focus map on {region}
+  map_loading_status: Loading map…
+  map_open_file_cta: Open file
+  map_regions_aria_label: Map regions
+  map_source_label: Map source
+  no_searchable_characters: No results - your search had no searchable characters.
+  privacy_policy: Privacy Policy
+  terms: Terms
+  affiliate_disclosure_amazon: As an Amazon Associate I earn from qualifying purchases.
+  affiliate_disclosure_amazon_ebay: Amazon and eBay links on this page may earn a commission through their respective partner programmes.
+  affiliate_disclosure_ebay: Some eBay links on this page may earn a commission through the eBay Partner Network.
+  affiliate_disclosure_editorial: This curated list is editorial only; no affiliate channel is configured.
+  ebay_browse_cta: Browse more on {domain}
+  ebay_browse_cta_static: Browse more on eBay
+  ebay_cta_browse_similar: Browse similar on eBay
+  ebay_cta_browse_similar_domain: Browse similar on {domain}
+  ebay_cta_check_price: Check current price
+  ebay_cta_see_similar: See similar listings
+  ebay_cta_view_listing: View listing on eBay
+  ebay_disclosure: Example items shown for inspiration; availability and pricing can change. {brand} may earn a commission if you purchase through outbound eBay links.
+  ebay_kicker_current: Current eBay listing
+  ebay_kicker_example: Example eBay result
+  ebay_kicker_related: Related eBay result
+  ebay_market_aria_label: Choose eBay shop location
+  ebay_market_label: Shop location
+  ebay_market_using: Using
+  ebay_search_button: Browse eBay
+  ebay_section_intro: Marketplace listing ideas related to this topic.
+  ebay_section_intro_collector: Collector-focused marketplace searches for second-hand merch, bundles, and display-ready finds related to this topic.
+  ebay_section_intro_coverage: Topic-anchored marketplace searches for visual, collectible, or second-hand items related to this page.
+  ebay_section_intro_examples: Example marketplace items related to this page. Use the search link to explore similar finds on eBay.
+  ebay_section_intro_validated: Live-tested eBay searches with available results related to this page.
+  ebay_section_kicker: eBay marketplace picks
+  ebay_section_title: Marketplace Finds
+  ebay_section_title_collector: Collector Marketplace Finds
+  ebay_section_title_samples: Marketplace Samples
+  ebay_selected_from: Selected from
+  ebay_selected_on: 'on'
+  ebay_seller_prefix: 'Seller: {name}'
+  ebay_ships_from_prefix: 'Located in: {place}'
+  offer_freshness_kicker_stale: Earlier eBay listing
+  offer_freshness_kicker_unproven: eBay listing (price unverified)
+  offer_freshness_kicker_expired: Expired eBay listing
+  offer_freshness_action_check_price: Check current price on eBay
+  offer_freshness_action_see_similar: See similar listings on eBay
+  lead_form_heading: Get the research digest
+  lead_form_copy: One short email when new material is published. No spam, unsubscribe anytime.
+  lead_form_email_label: Email address
+  lead_form_intent_label: What best describes you?
+  lead_form_submit: Request updates
+  lead_form_consent: By subscribing you agree to the privacy policy.
+  network_home: Network home
+  topic_index_buckets: Topic index buckets
+  search_page_description: 'Search every page on this site: titles, summaries, and full text.'
+  atlas_interest_title: Atlas — notify me
+  atlas_interest_copy: The archive's subject index is being rebuilt as a browsable atlas. Leave an address if you want to be told when it opens.
+  not_found_title: Page not found
+  not_found_description: The page you were looking for does not exist or may have moved.
+  not_found_home: Go to the homepage
+  not_found_contents: Browse the full site index
+  home_stat_shape: Topics
+  home_stat_pages: Pages
+  home_stat_depth: Guides
+  home_stat_widest_layer: Sections
+  home_stat_main_branches: Main branches
+  home_stat_major_sections: Major sections
+  topics_label: topics
+  guides_label: guides
+  levels_label: levels
+  items_label: items
+  sections_label: sections
+  hierarchy_level_topic: Topic
+  hierarchy_level_section: Section
+  hierarchy_level_page: Page
+  topic_index_all_topics: All Topics
+  topic_index_description_fallback: Focused pages that expand on {topic}.
+  topic_index_description_guide: Guide to sub-topic pages of {topic}, covering {listing}.
+  topic_index_listing_and: and
+  topic_index_listing_and_more: and more
+  outline_hub_topic_hub: Topic Hub
+  outline_hub_intro: This page is a generated topic hub. Explore the related pages below.
+  outline_hub_subtopic_pages: Subtopic Pages
+  outline_hub_empty: No subtopic pages are currently available.
+  archival_panel_label_document: Original document
+  archival_panel_label_map: Archive map
+  archival_panel_label_person: Person
+  archival_panel_label_place: Place
+  archival_panel_label_default: Archive evidence
+  archival_panel_rights_fallback: Rights information
+  archival_panel_explanation_fallback: Authentic source material related to {title}.
+  archival_panel_view_original: View original record
+  archival_source_entry_label: 'Source for page image:'
+  archival_source_entry_title_fallback: Authentic page image
+  archival_source_entry_rights_fallback: Rights statement on source record
+  home_hierarchy_note_intro: Scan the main sections visually.
+  home_hierarchy_note_smaller: Smaller branches stay expanded so you can scan them without opening a secondary view.
+  home_hierarchy_note_overflow: '{count} items may fold into a focused view on smaller layouts.'
+  home_hierarchy_note_denser: Denser branches may fold into a focused view on smaller layouts.
+  page_description_fallback: Exploring {title} within the context of {topic}.
+  map_panel_title_phrase: Explore {phrase} {unit}
+  map_panel_title_collection: Explore the collection {unit}
+  map_panel_title_by_location: Explore the collection by location
+  map_panel_unit_worldwide: worldwide
+  map_panel_unit_by_state: by state
+  map_panel_unit_by_province: by province
+  map_panel_unit_by_county: by county
+  map_panel_unit_by_department: by department
+  map_panel_unit_by_region: by region
+  country_map_panel_copy: Use the map to explore a country file, or browse the full country list.
+  country_map_browse_label: Browse all countries
+  country_map_label: Interactive country map
+  country_map_fallback_summary: Open this country file from the map.
+  home_static_index_teaser_relation: Part of the {parent} index.
+  us_state_map_panel_copy: Use the map to explore a state file, or browse the full state list.
+  us_state_map_browse_label: Browse all states
+  us_state_map_label: Interactive USA states map
+  us_state_map_fallback_summary: Open this state file from the map.
+  canadian_province_map_panel_copy: Use the map to explore a province or territory file, or browse the full list.
+  canadian_province_map_browse_label: Browse all provinces and territories
+  canadian_province_map_label: Canadian provinces and territories map
+  canadian_province_map_fallback_summary: Open this province or territory file from the map.
+  italy_region_map_panel_copy: Use the map to explore an Italian region file, or browse the full region list.
+  italy_region_map_browse_label: Browse all regions
+  italy_region_map_label: Italian regions map
+  italy_region_map_fallback_summary: Open this Italian region file from the map.
+  germany_state_map_panel_copy: Use the map to explore a German state file, or browse the full state list.
+  germany_state_map_browse_label: Browse all states
+  germany_state_map_label: German states map
+  germany_state_map_fallback_summary: Open this German state file from the map.
+parent_title: Tambora 1815
+parent_permalink: /mount-tambora-1815-eruption-and-the-year/
+parent_nav_short_title: Tambora 1815
+parent_heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+ancestor_links:
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94
+  title: Tambora 1815
+  permalink: /mount-tambora-1815-eruption-and-the-year/
+  short_title: Tambora 1815
+  heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+breadcrumb_links:
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94
+  title: Tambora 1815
+  permalink: /mount-tambora-1815-eruption-and-the-year/
+  short_title: Tambora 1815
+  heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+sibling_links:
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504
+  title: 'Aerosol Cooling | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /how-did-tamboras-haze-cool-the-whole/
+  short_title: Aerosol Cooling
+  heading_title: How Did Tambora's Haze Cool the Whole Planet?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578
+  title: 'Evidence and Models | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /evidence-and-models/
+  short_title: Evidence and Models
+  heading_title: How Do We Know Tambora Caused the Year Without a Summer?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375
+  title: 'Hunger and Migration | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /hunger-and-migration/
+  short_title: Hunger and Migration
+  heading_title: Who Paid the Price for the Year Without a Summer?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+  title: 'Sumbawa Aftermath | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-to-sumbawa-after-tambora/
+  short_title: Sumbawa Aftermath
+  heading_title: What Happened to Sumbawa After Tambora?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430
+  title: 'Tambora Eruption | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-when-mount-tambora-blew/
+  short_title: Tambora Eruption
+  heading_title: What Happened When Mount Tambora Blew Apart?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5
+  title: 'The Most Famous Literary Response To Tambora | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /the-most-famous-literary-response/
+  short_title: The Most Famous Literary Response To Tambora
+  heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
+- basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3
+  title: 'Weather and Records | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-was-the-weather-like-in-1816/
+  short_title: Weather and Records
+  heading_title: What Was the Weather Like in 1816?
+branch_preview_limit: 99
+up_link:
+  basename: Mount_Tambora_1815_eruption_and_th_de9f94
+  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /mount-tambora-1815-eruption-and-the-year/
+  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+toc_items:
+- level: 2
+  text: Introduction
+  id: introduction
+- level: 2
+  text: From anecdote to radiative forcing
+  id: from-anecdote-to-radiative-forcing
+- level: 2
+  text: Ice cores, tree rings and the dating revolution
+  id: ice-cores-tree-rings-and-the-dating-revolution
+- level: 2
+  text: Models, ensembles and the Tambora benchmark
+  id: models-ensembles-and-the-tambora-benchmark
+- level: 2
+  text: Why Tambora matters beyond the past
+  id: why-tambora-matters-beyond-the-past
+- level: 2
+  text: Visualising the scientific legacy
+  id: visualising-the-scientific-legacy
+- level: 2
+  text: Endnotes
+  id: endnotes
+has_inline_related_reports_panel: true
+branch_nav_suppressed: false
+prev_link:
+  basename: Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375
+  title: 'Hunger and Migration | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /hunger-and-migration/
+  short_title: Hunger and Migration
+  heading_title: Who Paid the Price for the Year Without a Summer?
+next_link:
+  basename: Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6
+  title: 'Sumbawa Aftermath | Mount Tambora, 1815: The Eruption That Stole a Summer'
+  permalink: /what-happened-to-sumbawa-after-tambora/
+  short_title: Sumbawa Aftermath
+  heading_title: What Happened to Sumbawa After Tambora?
+date: '2026-12-25 03:23:13'
+last_modified_at: '2026-12-25 03:23:13'
+header:
+  og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
+  preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
+  preview_image_width: 1344
+  preview_image_height: 768
+  hero_media_suppressed: true
+image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
+share_hook: From anecdote to radiative forcing
+social_card_layout: image
+social_image_alt: Preview card for "How Did Tambora Shape Climate Science?", with A scientific illustration of an ice core, tree-ring sections and a climate model diagram arranged on a researcher beside the title.
+archetype: historical
+page_role: cause_effect
+role_data:
+  chains:
+  - cause: Visualising the scientific legacy
+    effect: A timeline of Tambora science from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
+    consequence: ''
+    evidence: A timeline of Tambora science from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
+  - cause: Visualising the scientific legacy
+    effect: An ice-core and tree-ring correlation diagram showing how the 1815 sulfur horizon is matched to narrow growth rings.
+    consequence: ''
+    evidence: An ice-core and tree-ring correlation diagram showing how the 1815 sulfur horizon is matched to narrow growth rings.
+  - cause: Visualising the scientific legacy
+    effect: A model-versus-observation panel comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
+    consequence: ''
+    evidence: A model-versus-observation panel comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
+  - cause: Visualising the scientific legacy
+    effect: A conceptual diagram of volcanic radiative forcing distinguishing scattering, absorption, ozone chemistry and surface response.
+    consequence: ''
+    evidence: A conceptual diagram of volcanic radiative forcing distinguishing scattering, absorption, ozone chemistry and surface response.
+  - cause: Visualising the scientific legacy
+    effect: A "what changed?" table listing what was known in 1815, 1984 and today, and which uncertainties remain open.
+    consequence: ''
+    evidence: A "what changed?" table listing what was known in 1815, 1984 and today, and which uncertainties remain open.
+  - cause: Combining ice cores and tree rings
+    effect: a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context.
+    consequence: ''
+    evidence: Combining ice cores and tree rings produced a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context.
+  count: 6
+  heading: Mount Tambora 1815 eruption and th tambora climate science legacy
+source_count: 17
+---
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+
+<!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
+
+For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}).
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp" | relative_url }}" alt="Overview image for Science Legacy" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+
+
+
+<!-- HIERARCHY_NAV_START -->
+
+<aside class="related-reports" aria-label="Related pages">
+<h2>Follow this branch</h2>
+<div class="related-reports-grid">
+<section class="related-reports-section related-reports-section-closest">
+<h3>More in this section</h3>
+<ul>
+<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
+<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
+</ul>
+</section>
+</div>
+</aside>
+<!-- HIERARCHY_NAV_END -->
+
+## Introduction {#introduction}
+
+Tambora did not merely produce a bad summer. It became a foundation case for modern climate science: a well-dated natural experiment in how a short-lived atmospheric aerosol layer changes the Earth's energy balance and perturbs the climate system<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.org/doi/abs/10.1126/science.224.4654.1191" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Science, 1984">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Science, 1984</span><span class="citation-popover-title">The Great Tambora Eruption in 1815 and Its Aftermath</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span>. Before 1815, volcanic cooling was an old idea supported mainly by anecdote. After Tambora, and especially after twentieth-century ice-core, tree-ring and modelling work, it became a testable physical problem<span class="citation-chip-wrap"><a class="citation-chip" href="http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Reviews of Geophysics, 2000">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics, 2000</span><span class="citation-popover-title">Volcanic eruptions and climate</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Scientific syntheses of the "year without a summer" show how the eruption became a bridge between historical climate reconstruction and physical climate dynamics<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/ngeo2404" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: Nature Geoscience, 2015">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Geoscience, 2015</span><span class="citation-popover-title">The year without a summer</span></span></span>.
+
+This page traces that scientific legacy: how the eruption helped establish volcanic forcing as a real climate mechanism, how ice cores and tree rings turned it into a dated record, and why Tambora remains a benchmark in climate-model evaluation.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-1-dark.svg" | relative_url }}" alt="Tambora Radiative Forcing Mechanism" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">Tambora Radiative Forcing Mechanism</span></figcaption></figure>
+
+## From anecdote to radiative forcing {#from-anecdote-to-radiative-forcing}
+
+Nineteenth-century naturalists linked Tambora to the cold summer of 1816, but the mechanism remained speculative. The decisive step was to treat volcanic aerosols as a radiative forcing: sulfate particles in the stratosphere scatter incoming sunlight back to space, reducing the solar energy absorbed at the surface<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.org/doi/abs/10.1126/science.224.4654.1191" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Science, 1984">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Science, 1984</span><span class="citation-popover-title">The Great Tambora Eruption in 1815 and Its Aftermath</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span>. The modern framework describes this as a negative shortwave forcing that lasts for a few years, with a pattern that depends on the latitude, height and sulfur mass of the injection<span class="citation-chip-wrap"><a class="citation-chip" href="http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Reviews of Geophysics, 2000">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics, 2000</span><span class="citation-popover-title">Volcanic eruptions and climate</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
+
+The classic 1984 analysis of the 1815 eruption assembled deposit maps, historical records and atmospheric reasoning to establish Tambora as the largest eruption of the historical period and to link its sulfate loading to the post-eruption cooling<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.science.org/doi/abs/10.1126/science.224.4654.1191" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Science, 1984">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Science, 1984</span><span class="citation-popover-title">The Great Tambora Eruption in 1815 and Its Aftermath</span></span></span>. Later reviews generalised the mechanism to other eruptions and refined the estimates of sulfur mass, aerosol optical depth and radiative forcing<span class="citation-chip-wrap"><a class="citation-chip" href="http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Reviews of Geophysics, 2000">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics, 2000</span><span class="citation-popover-title">Volcanic eruptions and climate</span></span></span>. Agency explainers make the same physics accessible to non-specialists<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: NOAA Climate.gov, 2015">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span>, and they also clarify a common confusion: although volcanoes emit carbon dioxide, their emissions are small compared with the human flux from fossil fuels<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: NOAA Climate.gov, 2016">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2016</span><span class="citation-popover-title">Which emits more carbon dioxide: volcanoes or human activities?</span></span></span>.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/rX76GJEdI2Q" title="The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer">The Volcano That Caused a Year Without Summer | FULL DOCUMENTARY</a></p><p class="youtube-embed-meta">Channel: Naked Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=rX76GJEdI2Q" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=rX76GJEdI2Q">Open on YouTube</a></p></div></div></div>
+
+## Ice cores, tree rings and the dating revolution {#ice-cores-tree-rings-and-the-dating-revolution}
+
+A major advance came from being able to date volcanic eruptions independently of written history. Polar ice cores preserve annual layers of sulfate, and the Tambora signal is one of the largest volcanic markers in the last millennium<span class="citation-chip-wrap"><a class="citation-chip" href="https://link.springer.com/chapter/10.1007/978-3-642-61113" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Springer, 1996">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Springer, 1996</span><span class="citation-popover-title">The volcanic record in ice cores for the past 2000 years</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/s41467-021-24943-7" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Nature Communications, 2021">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Communications, 2021</span><span class="citation-popover-title">Climate change modulates the stratospheric volcanic sulfate aerosol lifecycle and radiative forcing from tropical eruptions</span></span></span>. Tree rings add evidence of growing-season cooling: narrow rings and frost-damaged wood record the consequences of cold summers even where nobody wrote a diary<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Quaternary Research, 2007">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Quaternary Research, 2007</span><span class="citation-popover-title">Bristlecone pine tree rings and volcanic eruptions over the last 5000 yr</span></span></span>.
+
+Combining ice cores and tree rings produced a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/nature14565" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Nature, 2015">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature, 2015</span><span class="citation-popover-title">Timing and climate forcing of volcanic eruptions for the past 2,500 years</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Geophysical Research Letters, 2009">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Geophysical Research Letters, 2009</span><span class="citation-popover-title">Cold decade (AD 1810-1819) caused by Tambora (1815) and another (1809) stratospheric volcanic eruption</span></span></span>. This work also corrected a common misconception: Tambora's cooling was superimposed on an already cool decade, including the effects of an earlier eruption in 1808 and of internal climate variability<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/nature14565" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Nature, 2015">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature, 2015</span><span class="citation-popover-title">Timing and climate forcing of volcanic eruptions for the past 2,500 years</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/s41467-021-24943-7" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Nature Communications, 2021">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Communications, 2021</span><span class="citation-popover-title">Climate change modulates the stratospheric volcanic sulfate aerosol lifecycle and radiative forcing from tropical eruptions</span></span></span>.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-2-dark.svg" | relative_url }}" alt="Multi-Proxy Volcanic Dating Evidence" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Multi-Proxy Volcanic Dating Evidence</span></figcaption></figure>
+
+## Models, ensembles and the Tambora benchmark {#models-ensembles-and-the-tambora-benchmark}
+
+Climate models turned the eruption into an experiment. Given an estimate of sulfur injection, a model can simulate aerosol formation, transport and radiative forcing, then compare the simulated cooling with reconstructions<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">Short-lived Climate Forcers</span></span></span>. That comparison is now used both to understand past climate and to constrain how sensitive the Earth system is to radiative forcing.
+
+The results also expose uncertainty. A dedicated model intercomparison of the [Tambora eruption]({{ 'what-happened-when-mount-tambora-blew/' | relative_url }}) found substantial disagreement between models in aerosol optical depth and forcing, driven by different treatments of microphysics, oxidation and transport<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Latitude matters as well: extratropical eruptions can produce disproportionately strong regional forcing, while tropical eruptions spread sulfate into both hemispheres<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/s41561" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: Nature Geoscience, 2019">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Geoscience, 2019</span><span class="citation-popover-title">Disproportionately strong climate forcing from extratropical explosive volcanic eruptions</span></span></span>. Modelling studies also show that the background climate state modulates how volcanic sulfate aerosol evolves and how strongly it forces climate, so a Tambora-scale eruption today would not behave exactly like the 1815 event<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1038/s41467-021-24943-7" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: Nature Communications, 2021">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Nature Communications, 2021</span><span class="citation-popover-title">Climate change modulates the stratospheric volcanic sulfate aerosol lifecycle and radiative forcing from tropical eruptions</span></span></span>.
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QYfBY1qgD2I" title="What Really Happened In The Year Without A Summer?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer">What Really Happened In The Year Without A Summer?</a></p><p class="youtube-embed-meta">Channel: History Peaks &amp; Pitfalls</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QYfBY1qgD2I">Open on YouTube</a></p></div></div></div>
+
+## Why Tambora matters beyond the past {#why-tambora-matters-beyond-the-past}
+
+Tambora's scientific value lies in three lasting lessons. First, it demonstrated that a relatively short-lived aerosol pulse can cool the planet enough to move harvests, prices and societies, which makes volcanic forcing a test case for climate impacts<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/littleiceagehowc0000faga" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Internet Archive, 2000">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2000</span><span class="citation-popover-title">The Little Ice Age: How Climate Made History,</span></span></span>. Second, it made the case for multi-proxy dating and for treating model uncertainty honestly<span class="citation-chip-wrap"><a class="citation-chip" href="https://link.springer.com/chapter/10.1007/978-3-642-61113" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Springer, 1996">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Springer, 1996</span><span class="citation-popover-title">The volcanic record in ice cores for the past 2000 years</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Quaternary Research, 2007">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Quaternary Research, 2007</span><span class="citation-popover-title">Bristlecone pine tree rings and volcanic eruptions over the last 5000 yr</span></span></span>. Third, it provides a natural analogy for debates about deliberate stratospheric aerosol injection, while also showing why that analogy has limits: a single explosive pulse differs from sustained engineering in particle size, lifetime and chemical side effects<span class="citation-chip-wrap"><a class="citation-chip" href="http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Reviews of Geophysics, 2000">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Reviews of Geophysics, 2000</span><span class="citation-popover-title">Volcanic eruptions and climate</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span>.
+
+Modern scientific agencies and assessments still treat volcanic eruptions as a standard component of the Earth's energy budget and of natural variability<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">The Earth&#x27;s Energy Budget, Climate Feedbacks and Climate Sensitivity</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: IPCC Sixth Assessment Report, Working Group I, 2021">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">IPCC Sixth Assessment Report, Working Group I, 2021</span><span class="citation-popover-title">Short-lived Climate Forcers</span></span></span>. Satellite observations and improved aerosol microphysics continue to reduce the uncertainties that Tambora first made visible<span class="citation-chip-wrap"><a class="citation-chip" href="https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: NASA Earth Observatory, 2009">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NASA Earth Observatory, 2009</span><span class="citation-popover-title">Mount Tambora Volcano, Sumbawa Island, Indonesia</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.usgs.gov/volcanoes/tambora" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: U.S. Geological Survey, 2023">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">U.S. Geological Survey, 2023</span><span class="citation-popover-title">Tambora</span></span></span>.
+
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-dark.svg" | relative_url }}" alt="Tambora Climate Model Uncertainties" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Tambora Climate Model Uncertainties</span></figcaption></figure>
+
+## Visualising the scientific legacy {#visualising-the-scientific-legacy}
+
+
+<div class="content-enhancement content-enhancement--comparison" markdown="1">
+
+- **A timeline of Tambora science** from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
+- **An ice-core and tree-ring correlation diagram** showing how the 1815 sulfur horizon is matched to narrow growth rings.
+- **A model-versus-observation panel** comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
+- **A conceptual diagram of volcanic radiative forcing** distinguishing scattering, absorption, ozone chemistry and surface response.
+- **A "what changed?" table** listing what was known in 1815, 1984 and today, and which uncertainties remain open.
+
+</div>
+
+
+
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
+
+## Endnotes {#endnotes}
+
+1.<a id="endnote-1"></a> "The Great Tambora Eruption in 1815 and Its Aftermath," Science, 1984. [https://www.science.org/doi/abs/10.1126/science.224.4654.1191](https://www.science.org/doi/abs/10.1126/science.224.4654.1191) (accessed 2026).
+
+2.<a id="endnote-2"></a> "The year without a summer," Nature Geoscience, 2015. [https://doi.org/10.1038/ngeo2404](https://doi.org/10.1038/ngeo2404) (accessed 2026).
+
+3.<a id="endnote-3"></a> "Timing and climate forcing of volcanic eruptions for the past 2,500 years," Nature, 2015. [https://doi.org/10.1038/nature14565](https://doi.org/10.1038/nature14565) (accessed 2026).
+
+4.<a id="endnote-4"></a> "Volcanic eruptions and climate," Reviews of Geophysics, 2000. [http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf](http://climate.envsci.rutgers.edu/pdf/ROG2000.pdf) (accessed 2026).
+
+5.<a id="endnote-5"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change, 2016. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed 2026).
+
+6.<a id="endnote-6"></a> "The Earth's Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/) (accessed 2026).
+
+7.<a id="endnote-7"></a> "Short-lived Climate Forcers," IPCC Sixth Assessment Report, Working Group I, 2021. [https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/) (accessed 2026).
+
+8.<a id="endnote-8"></a> "Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. [https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer](https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer) (accessed 2026).
+
+9.<a id="endnote-9"></a> "Which emits more carbon dioxide: volcanoes or human activities?," NOAA Climate.gov, 2016. [https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities](https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities) (accessed 2026).
+
+10.<a id="endnote-10"></a> "Mount Tambora Volcano, Sumbawa Island, Indonesia," NASA Earth Observatory, 2009. [https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/](https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/) (accessed 2026).
+
+11.<a id="endnote-11"></a> "Tambora," U.S. Geological Survey, 2023. [https://www.usgs.gov/volcanoes/tambora](https://www.usgs.gov/volcanoes/tambora) (accessed 2026).
+
+12.<a id="endnote-12"></a> "The volcanic record in ice cores for the past 2000 years," Springer, 1996. [https://link.springer.com/chapter/10.1007/978-3-642-61113-1\_25](https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25) (accessed 2026).
+
+13.<a id="endnote-13"></a> "Bristlecone pine tree rings and volcanic eruptions over the last 5000 yr," Quaternary Research, 2007. [https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal\_article](https://www.cambridge.org/core/product/identifier/S0033589400004749/type/journal_article) (accessed 2026).
+
+14.<a id="endnote-14"></a> "Cold decade (AD 1810-1819) caused by Tambora (1815) and another (1809) stratospheric volcanic eruption," Geophysical Research Letters, 2009. [https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882) (accessed 2026).
+
+15.<a id="endnote-15"></a> "Climate change modulates the stratospheric volcanic sulfate aerosol lifecycle and radiative forcing from tropical eruptions," Nature Communications, 2021. [https://doi.org/10.1038/s41467-021-24943-7](https://doi.org/10.1038/s41467-021-24943-7) (accessed 2026).
+
+16.<a id="endnote-16"></a> "Disproportionately strong climate forcing from extratropical explosive volcanic eruptions," Nature Geoscience, 2019. [https://doi.org/10.1038/s41561-018-0286-2](https://doi.org/10.1038/s41561-018-0286-2) (accessed 2026).
+
+17.<a id="endnote-17"></a> "The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. [https://archive.org/details/littleiceagehowc0000faga](https://archive.org/details/littleiceagehowc0000faga) (accessed 2026).

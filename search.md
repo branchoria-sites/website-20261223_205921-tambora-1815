@@ -5,7 +5,7 @@ permalink: /search/
 search_page: true
 robots: noindex, nofollow
 sitemap: false
-description: "Practical guides on Tambora 1815, organized for fast browsing and comparison."
+description: "An evidence-led guide to the 1815 eruption of Mount Tambora on Sumbawa and the global Year Without a Summer of 1816, covering the eruption chronology,..."
 ---
 <section class="search-page" data-search-page>
 <h1 class="search-page-title">Search</h1>

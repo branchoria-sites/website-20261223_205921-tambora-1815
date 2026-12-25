@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-24T21:13:16.950134Z",
+  "generated_at_utc": "2026-12-25T03:25:21.149863Z",
   "mode": "warn_only",
   "summary": {
-    "pages_with_stage2_metadata": 5,
+    "pages_with_stage2_metadata": 9,
     "pages_with_zero_infographics": 1,
     "pages_review_recommended": 1,
     "warning_reason_counts": {
@@ -49,6 +49,54 @@
       "warning_reasons": []
     },
     {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5",
+      "title": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "fact_box_sidebar",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Villa Diodati Summer of 1816",
+        "Frankenstein's Climate and Philosophy",
+        "Works from the Geneva Summer"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6",
+      "title": "What Happened to Sumbawa After Tambora?",
+      "infographic_count": 3,
+      "templates": [
+        "process_pipeline",
+        "pyramid_levels",
+        "quadrant"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "Tambora 1815 Local Catastrophe",
+        "Evidence of the Buried Kingdom",
+        "Colonial vs Archaeological Records"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
       "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504",
       "title": "How Did Tambora's Haze Cool the Whole Planet?",
       "infographic_count": 3,
@@ -66,6 +114,30 @@
         "Tambora Stratospheric Sulfur Cycle",
         "Tambora Sulfate Radiative Forcing",
         "Tambora Reconstruction Data Sources"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4",
+      "title": "How Did Tambora Shape Climate Science?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "cards_grid",
+        "comparison_columns"
+      ],
+      "roles": [
+        "process",
+        "summary",
+        "comparison"
+      ],
+      "titles": [
+        "Tambora Radiative Forcing Mechanism",
+        "Multi Proxy Volcanic Dating Evidence",
+        "Tambora Climate Model Uncertainties"
       ],
       "role_diversity_count": 3,
       "max_title_similarity": 0.143,
@@ -141,6 +213,30 @@
       ],
       "role_diversity_count": 3,
       "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3",
+      "title": "What Was the Weather Like in 1816?",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "lighthouse",
+        "timeline_chain"
+      ],
+      "roles": [
+        "comparison",
+        "other",
+        "chronology"
+      ],
+      "titles": [
+        "Regional Weather Impacts of the 1816 Tambora Eruption",
+        "Evidence Sources for the Year Without a Summer",
+        "Agricultural Impacts in New England and Canada"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.1,
       "review_recommended": false,
       "warning_reasons": []
     }
