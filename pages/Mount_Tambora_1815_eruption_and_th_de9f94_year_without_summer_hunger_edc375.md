@@ -489,9 +489,6 @@ toc_items:
   text: 'Pitfalls: where the 1816 story is commonly overstated'
   id: pitfalls-where-the-1816-story-is-commonly-overstated
 - level: 2
-  text: Visualising the cascade
-  id: visualising-the-cascade
-- level: 2
   text: Hunger, relief and the historical record
   id: hunger-relief-and-the-historical-record
 - level: 2
@@ -511,8 +508,8 @@ next_link:
   permalink: /how-did-tambora-shape-climate-science/
   short_title: Science Legacy
   heading_title: How Did Tambora Shape Climate Science?
-date: '2026-12-25 05:30:53'
-last_modified_at: '2026-12-25 05:30:53'
+date: '2026-12-25 05:52:03'
+last_modified_at: '2026-12-25 05:52:03'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp
@@ -681,6 +678,10 @@ The Asian evidence is thinner and needs more careful handling. The eruption is a
 
 The cholera connection is plausible rather than proven. Cholera's rise involved trade routes, sanitation, colonial troop movements and the ecology of the bacterium, and the eruption cannot be treated as a sole cause<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Wikipedia">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Wikipedia</span><span class="citation-popover-title">Year Without a Summer</span></span></span>. What the record supports is a coincidence in time plus a well-established mechanism by which harvest failure and displacement increase vulnerability to infectious disease.
 
+
+
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" alt="Year Without a Summer Misconceptions" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Year Without a Summer Misconceptions</span></figcaption></figure>
+
 ## Pitfalls: where the 1816 story is commonly overstated {#pitfalls-where-the-1816-story-is-commonly-overstated}
 
 Several recurring errors are worth flagging, because they affect how far the evidence can be pushed.
@@ -702,22 +703,6 @@ The honest summary is that the broad cascade — harvest loss, price shock, hung
 
 
 
-## Visualising the cascade {#visualising-the-cascade}
-
-
-<div class="content-enhancement content-enhancement--insight-grid" markdown="1">
-
-- **A map of 1816 harvest failure and price spikes** across Europe and north-eastern North America, with regions shaded by severity and grain-price series plotted alongside.
-- **A bread-price chart** for a Swiss canton and a New England town, showing the 1816–17 spike against the preceding decade.
-- **A migration-flow map** from Swiss and German cantons and New England uplands towards North America and the Ohio valley.
-- **A simple cascade diagram** — harvest, prices, entitlements, migration, disease — with the institutional checkpoints where relief could interrupt the chain.
-- **Historical scenes:** bread riots, a Swiss poor-relief distribution, and an emigrant family on a transatlantic quay, captioned as depictions rather than photographs.
-
-</div>
-
-
-
-
 ## Hunger, relief and the historical record {#hunger-relief-and-the-historical-record}
 
 The social history of 1816 is now supported by a substantial body of scholarship and primary material. Book-length accounts trace how the cold and wet summer disrupted harvests across Europe and North America and how governments and communities responded<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: Internet Archive, 2013">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span>, while environmental histories place the crisis within the longer Little Ice Age<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/littleiceagehowc0000faga" target="_blank" rel="noopener noreferrer nofollow" aria-label="[14] View source: Internet Archive, 2000">[14]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2000</span><span class="citation-popover-title">The Little Ice Age: How Climate Made History,</span></span></span>. NOAA's climate summary explains the meteorological background, and historical studies of Switzerland and the Czech Lands document the regional pattern of crop failure, food prices and hunger<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer" target="_blank" rel="noopener noreferrer nofollow" aria-label="[15] View source: NOAA Climate.gov, 2015">[15]</a><span class="citation-popover" role="note"><span class="citation-popover-source">NOAA Climate.gov, 2015</span><span class="citation-popover-title">Mount Tambora and the Year Without a Summer</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://boris.unibe.ch/9225/1/s1%282%29.pdf" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: University of Bern, 2011">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University of Bern, 2011</span><span class="citation-popover-title">Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp" target="_blank" rel="noopener noreferrer nofollow" aria-label="[17] View source: Climate of the Past, 2016">[17]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2016</span><span class="citation-popover-title">Climatic effects and impacts of the 1815 eruption of Mount Tambora in the Czech Lands</span></span></span>.
@@ -726,7 +711,6 @@ Ireland's experience shows how weather, land tenure and disease interacted: comp
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" alt="Year Without a Summer Misconceptions" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Year Without a Summer Misconceptions</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

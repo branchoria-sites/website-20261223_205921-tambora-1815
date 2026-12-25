@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Tambora 1815."
-last_modified_at: "2026-12-25 05:31:51"
+last_modified_at: "2026-12-25 05:52:56"
 structured_data_article: false
 ---
 Tambora 1815 is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.

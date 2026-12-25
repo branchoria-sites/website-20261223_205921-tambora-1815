@@ -10,49 +10,49 @@
    "id": "/the-most-famous-literary-response/",
    "label": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
    "kind": "page",
-   "words": 910
+   "words": 830
   },
   {
    "id": "/what-happened-to-sumbawa-after-tambora/",
    "label": "What Happened to Sumbawa After Tambora?",
    "kind": "page",
-   "words": 772
+   "words": 693
   },
   {
    "id": "/how-did-tamboras-haze-cool-the-whole/",
    "label": "How Did Tambora's Haze Cool the Whole Planet?",
    "kind": "page",
-   "words": 1699
+   "words": 1549
   },
   {
    "id": "/how-did-tambora-shape-climate-science/",
    "label": "How Did Tambora Shape Climate Science?",
    "kind": "page",
-   "words": 813
+   "words": 730
   },
   {
    "id": "/what-happened-when-mount-tambora-blew/",
    "label": "What Happened When Mount Tambora Blew Apart?",
    "kind": "page",
-   "words": 1803
+   "words": 1632
   },
   {
    "id": "/evidence-and-models/",
    "label": "How Do We Know Tambora Caused the Year Without a Summer?",
    "kind": "page",
-   "words": 1783
+   "words": 1663
   },
   {
    "id": "/hunger-and-migration/",
    "label": "Who Paid the Price for the Year Without a Summer?",
    "kind": "page",
-   "words": 1735
+   "words": 1628
   },
   {
    "id": "/what-was-the-weather-like-in-1816/",
    "label": "What Was the Weather Like in 1816?",
    "kind": "page",
-   "words": 950
+   "words": 864
   }
  ],
  "edges": [
@@ -324,11 +324,6 @@
   {
    "source": "/mount-tambora-1815-eruption-and-the-year/",
    "target": "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer",
-   "kind": "cites"
-  },
-  {
-   "source": "/mount-tambora-1815-eruption-and-the-year/",
-   "target": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
    "kind": "cites"
   },
   {
@@ -1518,31 +1513,6 @@
   },
   {
    "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
-   "kind": "cites"
-  },
-  {
-   "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
-   "kind": "cites"
-  },
-  {
-   "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/Mount_Tambora",
-   "kind": "cites"
-  },
-  {
-   "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/Caldera",
-   "kind": "cites"
-  },
-  {
-   "source": "/what-happened-when-mount-tambora-blew/",
-   "target": "https://en.wikipedia.org/wiki/Mount_Tambora",
-   "kind": "cites"
-  },
-  {
-   "source": "/what-happened-when-mount-tambora-blew/",
    "target": "https://www.jstor.org/stable/3351140",
    "kind": "cites"
   },
@@ -1869,26 +1839,6 @@
   {
    "source": "/evidence-and-models/",
    "target": "https://doi.org/10.1002/wcc.407",
-   "kind": "cites"
-  },
-  {
-   "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
-   "kind": "cites"
-  },
-  {
-   "source": "/evidence-and-models/",
-   "target": "https://en.wikipedia.org/wiki/Little_Ice_Age",
-   "kind": "cites"
-  },
-  {
-   "source": "/evidence-and-models/",
-   "target": "https://doi.org/10.1002/wcc.407",
-   "kind": "cites"
-  },
-  {
-   "source": "/evidence-and-models/",
-   "target": "https://doi.org/10.1162/jinh_a_00379",
    "kind": "cites"
   },
   {

@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 05:31:53"
+last_modified_at: "2026-12-25 05:52:58"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

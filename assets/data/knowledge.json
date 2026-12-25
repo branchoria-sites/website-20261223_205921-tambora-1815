@@ -8,7 +8,7 @@
    "title": "Mount Tambora, 1815: The Eruption That Stole a Summer",
    "description": "In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period.",
    "word_count": 2746,
-   "section_count": 23,
+   "section_count": 22,
    "sections": [
     {
      "level": 2,
@@ -88,10 +88,6 @@
     },
     {
      "level": 2,
-     "text": "Visualising Tambora: what to show and why"
-    },
-    {
-     "level": 2,
      "text": "Primary sources and further reading"
     },
     {
@@ -103,8 +99,8 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 60,
-   "unique_sources": 22,
+   "citation_count": 59,
+   "unique_sources": 21,
    "modality_counts": {
     "statement": 89,
     "reported_fact": 5,
@@ -116,8 +112,8 @@
    "url": "/the-most-famous-literary-response/",
    "title": "How Did Tambora's Summer Haunt Frankenstein and Byron?",
    "description": "How the cold, wet Geneva summer of 1816 and the Villa Diodati ghost-story challenge shaped Frankenstein, The Vampyre and Byron's Darkness.",
-   "word_count": 910,
-   "section_count": 8,
+   "word_count": 830,
+   "section_count": 7,
    "sections": [
     {
      "level": 2,
@@ -145,17 +141,13 @@
     },
     {
      "level": 2,
-     "text": "Visualising the literary aftermath"
-    },
-    {
-     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 41,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 32,
+    "statement": 27,
     "speculation": 2,
     "reported_fact": 2,
     "inference": 2
@@ -165,8 +157,8 @@
    "url": "/what-happened-to-sumbawa-after-tambora/",
    "title": "What Happened to Sumbawa After Tambora?",
    "description": "The local catastrophe on Sumbawa: a buried kingdom, fragmentary colonial records, archaeology and a long recovery.",
-   "word_count": 772,
-   "section_count": 8,
+   "word_count": 693,
+   "section_count": 7,
    "sections": [
     {
      "level": 2,
@@ -194,27 +186,22 @@
     },
     {
      "level": 2,
-     "text": "Visualising the local aftermath"
-    },
-    {
-     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 38,
    "unique_sources": 18,
    "modality_counts": {
-    "statement": 35,
-    "inference": 3,
-    "reported_fact": 1
+    "statement": 31,
+    "inference": 3
    }
   },
   {
    "url": "/how-did-tamboras-haze-cool-the-whole/",
    "title": "How Did Tambora's Haze Cool the Whole Planet?",
    "description": "Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.",
-   "word_count": 1699,
-   "section_count": 13,
+   "word_count": 1549,
+   "section_count": 12,
    "sections": [
     {
      "level": 2,
@@ -258,10 +245,6 @@
     },
     {
      "level": 2,
-     "text": "Visualising the aerosol veil"
-    },
-    {
-     "level": 2,
      "text": "From Tambora to the observational era"
     },
     {
@@ -272,7 +255,7 @@
    "citation_count": 44,
    "unique_sources": 20,
    "modality_counts": {
-    "statement": 54,
+    "statement": 47,
     "inference": 5,
     "reported_fact": 6
    }
@@ -281,8 +264,8 @@
    "url": "/how-did-tambora-shape-climate-science/",
    "title": "How Did Tambora Shape Climate Science?",
    "description": "From nineteenth-century anecdote to ice cores, tree rings and climate-model ensembles, Tambora became a benchmark for volcanic climate forcing.",
-   "word_count": 813,
-   "section_count": 7,
+   "word_count": 730,
+   "section_count": 6,
    "sections": [
     {
      "level": 2,
@@ -306,17 +289,13 @@
     },
     {
      "level": 2,
-     "text": "Visualising the scientific legacy"
-    },
-    {
-     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 35,
    "unique_sources": 17,
    "modality_counts": {
-    "statement": 30,
+    "statement": 25,
     "reported_fact": 2,
     "speculation": 1,
     "inference": 2
@@ -326,8 +305,8 @@
    "url": "/what-happened-when-mount-tambora-blew/",
    "title": "What Happened When Mount Tambora Blew Apart?",
    "description": "The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.",
-   "word_count": 1803,
-   "section_count": 13,
+   "word_count": 1632,
+   "section_count": 12,
    "sections": [
     {
      "level": 2,
@@ -371,10 +350,6 @@
     },
     {
      "level": 2,
-     "text": "Visualising the eruption's scale and destruction"
-    },
-    {
-     "level": 2,
      "text": "Reassessing the size, toll and aftermath"
     },
     {
@@ -382,20 +357,20 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 56,
+   "citation_count": 51,
    "unique_sources": 21,
    "modality_counts": {
-    "statement": 59,
-    "inference": 17,
-    "reported_fact": 4
+    "statement": 54,
+    "inference": 16,
+    "reported_fact": 3
    }
   },
   {
    "url": "/evidence-and-models/",
    "title": "How Do We Know Tambora Caused the Year Without a Summer?",
    "description": "Ice cores, tree rings and climate models let researchers separate Tambora's cooling from other natural variability.",
-   "word_count": 1783,
-   "section_count": 11,
+   "word_count": 1663,
+   "section_count": 10,
    "sections": [
     {
      "level": 2,
@@ -431,10 +406,6 @@
     },
     {
      "level": 2,
-     "text": "Visualising the evidence chain"
-    },
-    {
-     "level": 2,
      "text": "Where the reconstruction stands now"
     },
     {
@@ -442,12 +413,12 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 61,
+   "citation_count": 57,
    "unique_sources": 22,
    "modality_counts": {
-    "statement": 60,
+    "statement": 56,
     "inference": 7,
-    "reported_fact": 3,
+    "reported_fact": 2,
     "speculation": 3
    }
   },
@@ -455,8 +426,8 @@
    "url": "/hunger-and-migration/",
    "title": "Who Paid the Price for the Year Without a Summer?",
    "description": "Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.",
-   "word_count": 1735,
-   "section_count": 10,
+   "word_count": 1628,
+   "section_count": 9,
    "sections": [
     {
      "level": 2,
@@ -488,10 +459,6 @@
     },
     {
      "level": 2,
-     "text": "Visualising the cascade"
-    },
-    {
-     "level": 2,
      "text": "Hunger, relief and the historical record"
     },
     {
@@ -502,7 +469,7 @@
    "citation_count": 49,
    "unique_sources": 22,
    "modality_counts": {
-    "statement": 70,
+    "statement": 65,
     "inference": 4,
     "reported_fact": 2
    }
@@ -511,8 +478,8 @@
    "url": "/what-was-the-weather-like-in-1816/",
    "title": "What Was the Weather Like in 1816?",
    "description": "How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?",
-   "word_count": 950,
-   "section_count": 8,
+   "word_count": 864,
+   "section_count": 7,
    "sections": [
     {
      "level": 2,
@@ -540,17 +507,13 @@
     },
     {
      "level": 2,
-     "text": "Visualising 1816 weather"
-    },
-    {
-     "level": 2,
      "text": "Endnotes"
     }
    ],
    "citation_count": 37,
    "unique_sources": 18,
    "modality_counts": {
-    "statement": 40,
+    "statement": 35,
     "reported_fact": 2,
     "inference": 1
    }
@@ -567,7 +530,7 @@
    "href": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
    "label": "Wikipedia",
    "domain": "en.wikipedia.org",
-   "cited_by": 31
+   "cited_by": 29
   },
   {
    "href": "https://doi.org/10.1002/2015RG000511",
@@ -579,19 +542,7 @@
    "href": "https://doi.org/10.1002/wcc.407",
    "label": "WIREs Climate Change, 2016",
    "domain": "doi.org",
-   "cited_by": 17
-  },
-  {
-   "href": "https://en.wikipedia.org/wiki/Mount_Tambora",
-   "label": "Wikipedia",
-   "domain": "en.wikipedia.org",
-   "cited_by": 11
-  },
-  {
-   "href": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
-   "label": "Wikipedia",
-   "domain": "en.wikipedia.org",
-   "cited_by": 11
+   "cited_by": 16
   },
   {
    "href": "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer",
@@ -600,9 +551,21 @@
    "cited_by": 10
   },
   {
+   "href": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
+   "label": "Wikipedia",
+   "domain": "en.wikipedia.org",
+   "cited_by": 10
+  },
+  {
    "href": "https://www.britannica.com/place/Mount-Tambora",
    "label": "Encyclopaedia Britannica",
    "domain": "britannica.com",
+   "cited_by": 9
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Mount_Tambora",
+   "label": "Wikipedia",
+   "domain": "en.wikipedia.org",
    "cited_by": 9
   },
   {
@@ -642,12 +605,6 @@
    "cited_by": 7
   },
   {
-   "href": "https://en.wikipedia.org/wiki/Little_Ice_Age",
-   "label": "Wikipedia",
-   "domain": "en.wikipedia.org",
-   "cited_by": 7
-  },
-  {
    "href": "https://archive.org/details/littleiceagehowc0000faga",
    "label": "Internet Archive, 2000",
    "domain": "archive.org",
@@ -675,6 +632,12 @@
    "href": "https://www.pure.ed.ac.uk/ws/files/11410401/Magma.pdf",
    "label": "Geophysical Research Letters, 2004",
    "domain": "pure.ed.ac.uk",
+   "cited_by": 6
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Little_Ice_Age",
+   "label": "Wikipedia",
+   "domain": "en.wikipedia.org",
    "cited_by": 6
   },
   {
@@ -732,21 +695,9 @@
    "cited_by": 5
   },
   {
-   "href": "https://doi.org/10.1162/jinh_a_00379",
-   "label": "Journal of Interdisciplinary History",
-   "domain": "doi.org",
-   "cited_by": 5
-  },
-  {
    "href": "https://volcanodb.com/mount-tambora-eruption",
    "label": "VolcanoDB",
    "domain": "volcanodb.com",
-   "cited_by": 4
-  },
-  {
-   "href": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
-   "label": "Encyclopaedia Britannica",
-   "domain": "britannica.com",
    "cited_by": 4
   },
   {
@@ -776,6 +727,12 @@
   {
    "href": "https://doi.org/10.1038/ngeo2404",
    "label": "Nature Geoscience, 2015",
+   "domain": "doi.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://doi.org/10.1162/jinh_a_00379",
+   "label": "Journal of Interdisciplinary History",
    "domain": "doi.org",
    "cited_by": 4
   },
@@ -813,6 +770,12 @@
    "href": "https://www.gutenberg.org/ebooks/84",
    "label": "Project Gutenberg, 1831 edition (ebook 84",
    "domain": "gutenberg.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
+   "label": "Encyclopaedia Britannica",
+   "domain": "britannica.com",
    "cited_by": 3
   },
   {
@@ -924,12 +887,6 @@
    "cited_by": 2
   },
   {
-   "href": "https://en.wikipedia.org/wiki/Caldera",
-   "label": "Wikipedia",
-   "domain": "en.wikipedia.org",
-   "cited_by": 2
-  },
-  {
    "href": "https://www.climate.gov/climate-and-energy-topics/volcanic-eruptions",
    "label": "NOAA Climate.gov",
    "domain": "climate.gov",
@@ -1017,6 +974,12 @@
    "href": "https://doi.org/10.1038/s41561-018-0286-2",
    "label": "Nature Geoscience, 2019",
    "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Caldera",
+   "label": "Wikipedia",
+   "domain": "en.wikipedia.org",
    "cited_by": 1
   },
   {
@@ -1930,18 +1893,18 @@
    "text": "NASA's Earth Observatory image of Sumbawa shows the scale of the caldera left after the 1815 paroxysm , while NOAA Climate.gov places the eruption in the longer history of volcanic cooling and the 1816 weather anomalies .",
    "modality": "statement",
    "markers": [
-    13,
-    14
+    12,
+    13
    ],
    "refs": [
     {
-     "marker": 13,
+     "marker": 12,
      "href": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
      "domain": "science.nasa.gov",
      "label": "NASA Earth Observatory, 2009"
     },
     {
-     "marker": 14,
+     "marker": 13,
      "href": "https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer",
      "domain": "climate.gov",
      "label": "NOAA Climate.gov, 2015"
@@ -1953,11 +1916,11 @@
    "text": "The IPCC's assessment of the Earth's energy budget treats volcanic aerosols as a well-understood short-term natural forcing whose magnitude depends on injection height, sulfur mass and particle microphysics .",
    "modality": "statement",
    "markers": [
-    15
+    14
    ],
    "refs": [
     {
-     "marker": 15,
+     "marker": 14,
      "href": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
      "domain": "ipcc.ch",
      "label": "IPCC Sixth Assessment Report, Working Group I, 2021"
@@ -1969,11 +1932,11 @@
    "text": "Geological Survey maintains Tambora as an active volcano with a documented eruptive history and a continuing hazard profile .",
    "modality": "statement",
    "markers": [
-    16
+    15
    ],
    "refs": [
     {
-     "marker": 16,
+     "marker": 15,
      "href": "https://www.usgs.gov/volcanoes/tambora",
      "domain": "usgs.gov",
      "label": "U.S. Geological Survey, 2023"
@@ -1985,18 +1948,18 @@
    "text": "Long-form historical accounts and archival collections give the human side of the same event: a volcano that darkened the world and changed the course of 1816 , and a nineteenth-century colonial memoir that preserves eye-witness reports of the sounds and ashfall .",
    "modality": "statement",
    "markers": [
-    17,
-    18
+    16,
+    17
    ],
    "refs": [
     {
-     "marker": 17,
+     "marker": 16,
      "href": "https://archive.org/details/yearwithoutsumme00will/page/338",
      "domain": "archive.org",
      "label": "Internet Archive, 2013"
     },
     {
-     "marker": 18,
+     "marker": 17,
      "href": "https://archive.org/stream/memoiroflifepubl00raff",
      "domain": "archive.org",
      "label": "Internet Archive, 1830"
@@ -2008,32 +1971,32 @@
    "text": "The classic scientific account by Self and colleagues established the eruption's scale and aftermath for modern volcanology , and later reviews have made Tambora a benchmark case for how a single eruption can perturb climate and society .",
    "modality": "statement",
    "markers": [
+    18,
     19,
     20,
-    21,
-    22
+    21
    ],
    "refs": [
     {
-     "marker": 19,
+     "marker": 18,
      "href": "https://www.science.org/doi/abs/10.1126/science.224.4654.1191",
      "domain": "science.org",
      "label": "Science, 1984"
     },
     {
-     "marker": 20,
+     "marker": 19,
      "href": "https://www.nature.com/articles/ngeo2404",
      "domain": "nature.com",
      "label": "Nature Geoscience, 2015"
     },
     {
-     "marker": 21,
+     "marker": 20,
      "href": "https://www.smithsonianmag.com/history/blast-from-the-past-65102374/",
      "domain": "smithsonianmag.com",
      "label": "Smithsonian Magazine, 2002"
     },
     {
-     "marker": 22,
+     "marker": 21,
      "href": "https://www.jstor.org/stable/3351140",
      "domain": "jstor.org",
      "label": "Journal of Asian Studies, 1995"
@@ -4647,70 +4610,6 @@
   },
   {
    "page": "/what-happened-when-mount-tambora-blew/",
-   "text": "This makes the regional reach of the eruption immediately legible .",
-   "modality": "statement",
-   "markers": [
-    1
-   ],
-   "refs": [
-    {
-     "marker": 1,
-     "href": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/what-happened-when-mount-tambora-blew/",
-   "text": "A before-and-after profile of the mountain, showing the pre-eruption cone at about 4,300 metres and the modern caldera rim at about 2,850 metres .",
-   "modality": "inference",
-   "markers": [
-    3
-   ],
-   "refs": [
-    {
-     "marker": 3,
-     "href": "https://en.wikipedia.org/wiki/Mount_Tambora",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/what-happened-when-mount-tambora-blew/",
-   "text": "This explains why the mountain lost its top rather than merely being eroded .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": [
-    {
-     "marker": 9,
-     "href": "https://en.wikipedia.org/wiki/Caldera",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/what-happened-when-mount-tambora-blew/",
-   "text": "An archaeological image of the buried site, with charred timbers and household objects, captioned as evidence of the Tambora kingdom rather than as a generic \"Pompeii\" scene .",
-   "modality": "statement",
-   "markers": [
-    3
-   ],
-   "refs": [
-    {
-     "marker": 3,
-     "href": "https://en.wikipedia.org/wiki/Mount_Tambora",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/what-happened-when-mount-tambora-blew/",
    "text": "Volcanological estimates of erupted volume and magma composition have been revised using deposit mapping and geochemistry , and the Smithsonian's Global Volcanism Program records Tambora's VEI 7 classification and compares it with other large Holocene eruptions .",
    "modality": "inference",
    "markers": [
@@ -5495,70 +5394,6 @@
      "href": "https://doi.org/10.1002/wcc.407",
      "domain": "doi.org",
      "label": "WIREs Climate Change"
-    }
-   ]
-  },
-  {
-   "page": "/evidence-and-models/",
-   "text": "An ice-core sulfate profile from Greenland with the 1808, 1815 and 1783 horizons labelled, plus a matching Antarctic profile, showing dating and inter-hemispheric comparison .",
-   "modality": "statement",
-   "markers": [
-    9
-   ],
-   "refs": [
-    {
-     "marker": 9,
-     "href": "https://en.wikipedia.org/wiki/Little_Ice_Age_volcanism",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/evidence-and-models/",
-   "text": "A tree-ring map of the 1816 ring anomaly across Northern Hemisphere sites, with sites showing weak or absent signal left visible rather than smoothed away .",
-   "modality": "statement",
-   "markers": [
-    2
-   ],
-   "refs": [
-    {
-     "marker": 2,
-     "href": "https://en.wikipedia.org/wiki/Little_Ice_Age",
-     "domain": "en.wikipedia.org",
-     "label": "Wikipedia"
-    }
-   ]
-  },
-  {
-   "page": "/evidence-and-models/",
-   "text": "A simulation-versus-reconstruction chart for 1810–1820, plotting model runs with and without Tambora against proxy reconstructions with uncertainty bands .",
-   "modality": "statement",
-   "markers": [
-    10
-   ],
-   "refs": [
-    {
-     "marker": 10,
-     "href": "https://doi.org/10.1002/wcc.407",
-     "domain": "doi.org",
-     "label": "WIREs Climate Change"
-    }
-   ]
-  },
-  {
-   "page": "/evidence-and-models/",
-   "text": "A documentary source excerpt — a dated diary entry or grain-price notice — captioned as one observer's record rather than as a regional average .",
-   "modality": "statement",
-   "markers": [
-    11
-   ],
-   "refs": [
-    {
-     "marker": 11,
-     "href": "https://doi.org/10.1162/jinh_a_00379",
-     "domain": "doi.org",
-     "label": "Journal of Interdisciplinary History"
     }
    ]
   },

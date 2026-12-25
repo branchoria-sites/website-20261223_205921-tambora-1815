@@ -487,9 +487,6 @@ toc_items:
   text: Why the connection still matters
   id: why-the-connection-still-matters
 - level: 2
-  text: Visualising the literary aftermath
-  id: visualising-the-literary-aftermath
-- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
@@ -506,8 +503,8 @@ next_link:
   permalink: /what-was-the-weather-like-in-1816/
   short_title: Weather and Records
   heading_title: What Was the Weather Like in 1816?
-date: '2026-12-25 05:31:26'
-last_modified_at: '2026-12-25 05:31:26'
+date: '2026-12-25 05:52:23'
+last_modified_at: '2026-12-25 05:52:23'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview-social-2a7f0a7ff9.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp
@@ -522,26 +519,6 @@ archetype: historical
 page_role: cause_effect
 role_data:
   chains:
-  - cause: Visualising the literary aftermath
-    effect: A map of Lake Geneva and the Villa Diodati with a short timeline of the June 1816 storytelling session.
-    consequence: ''
-    evidence: A map of Lake Geneva and the Villa Diodati with a short timeline of the June 1816 storytelling session.
-  - cause: Visualising the literary aftermath
-    effect: A side-by-side text panel contrasting the 1818 and 1831 editions of Frankenstein.
-    consequence: ''
-    evidence: A side-by-side text panel contrasting the 1818 and 1831 editions of Frankenstein.
-  - cause: Visualising the literary aftermath
-    effect: A timeline of the works produced that summer
-    consequence: Frankenstein, The Vampyre, Byron's fragment and Darkness.
-    evidence: A timeline of the works produced that summer — Frankenstein, The Vampyre, Byron's fragment and Darkness.
-  - cause: Visualising the literary aftermath
-    effect: A weather-and-writing diagram separating environmental conditions, literary influences and later myth-making.
-    consequence: ''
-    evidence: A weather-and-writing diagram separating environmental conditions, literary influences and later myth-making.
-  - cause: Visualising the literary aftermath
-    effect: A period illustration style of a candlelit salon by the lake, clearly labelled as a later depiction rather than a contemporary image.
-    consequence: ''
-    evidence: A period illustration style of a candlelit salon by the lake, clearly labelled as a later depiction rather than a contemporary image.
   - cause: Later writers have often simplified the episode into "bad weather
     effect: Frankenstein".
     consequence: ''
@@ -554,7 +531,7 @@ role_data:
     effect: it links a global physical event to an intimate creative moment.
     consequence: ''
     evidence: The Tambora–Frankenstein connection endures because it links a global physical event to an intimate creative moment.
-  count: 8
+  count: 3
   heading: How Did Tambora's Summer Haunt Frankenstein and Byron?
 source_count: 17
 ---
@@ -563,10 +540,6 @@ source_count: 17
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
 For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}), and [What Happened When Mount Tambora Blew Apart]({{ 'what-happened-when-mount-tambora-blew/' | relative_url }}) for a related branch.
-
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp" | relative_url }}" alt="Overview image for The Most Famous Literary Response To Tambora" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 
 
@@ -588,6 +561,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp" | relative_url }}" alt="Overview image for The Most Famous Literary Response To Tambora" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -648,19 +625,6 @@ Contemporary newspapers and weather reports from 1816 give a sense of how the co
 
 
 <div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
-
-## Visualising the literary aftermath {#visualising-the-literary-aftermath}
-
-
-<div class="content-enhancement content-enhancement--insight-grid" markdown="1">
-
-- **A map of Lake Geneva and the Villa Diodati** with a short timeline of the June 1816 storytelling session.
-- **A side-by-side text panel** contrasting the 1818 and 1831 editions of *Frankenstein*.
-- **A timeline of the works produced that summer** — *Frankenstein*, *The Vampyre*, Byron's fragment and *Darkness*.
-- **A weather-and-writing diagram** separating environmental conditions, literary influences and later myth-making.
-- **A period illustration style** of a candlelit salon by the lake, clearly labelled as a later depiction rather than a contemporary image.
-
-</div>
 
 ## Endnotes {#endnotes}
 

@@ -487,9 +487,6 @@ toc_items:
   text: Recovery, memory and the modern record
   id: recovery-memory-and-the-modern-record
 - level: 2
-  text: Visualising the local aftermath
-  id: visualising-the-local-aftermath
-- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
@@ -506,8 +503,8 @@ next_link:
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
-date: '2026-12-25 05:31:36'
-last_modified_at: '2026-12-25 05:31:36'
+date: '2026-12-25 05:52:29'
+last_modified_at: '2026-12-25 05:52:29'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview-social-0dd5a86e0b.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp
@@ -519,34 +516,38 @@ share_hook: 'The local catastrophe on Sumbawa: a buried kingdom, fragmentary col
 social_card_layout: image
 social_image_alt: Preview card for "What Happened to Sumbawa After Tambora?", with An archaeological excavation on a tropical volcanic slope with charred timber posts, broken pottery and ash layers, a beside the title.
 archetype: historical
-page_role: cause_effect
+page_role: context_map
 role_data:
-  chains:
-  - cause: Visualising the local aftermath
-    effect: A map of Sumbawa showing the caldera, buried sites and ash-fall footprint, with the extent of audible explosions marked.
-    consequence: ''
-    evidence: A map of Sumbawa showing the caldera, buried sites and ash-fall footprint, with the extent of audible explosions marked.
-  - cause: Visualising the local aftermath
-    effect: An archaeological cutaway of the buried settlement showing ash and pumice layers above household remains.
-    consequence: ''
-    evidence: An archaeological cutaway of the buried settlement showing ash and pumice layers above household remains.
-  - cause: Visualising the local aftermath
-    effect: A timeline from April 1815 through the 1810s, separating eruption impacts, famine and the slow return of agriculture.
-    consequence: ''
-    evidence: A timeline from April 1815 through the 1810s, separating eruption impacts, famine and the slow return of agriculture.
-  - cause: Visualising the local aftermath
-    effect: A before-and-after caldera profile comparing the pre-1815 cone with the modern rim.
-    consequence: ''
-    evidence: A before-and-after caldera profile comparing the pre-1815 cone with the modern rim.
-  - cause: Visualising the local aftermath
-    effect: A source-perspective diagram distinguishing colonial reports, archaeological evidence and local memory, and noting their limits.
-    consequence: ''
-    evidence: A source-perspective diagram distinguishing colonial reports, archaeological evidence and local memory, and noting their limits.
-  - cause: Indonesian and international scholars have
-    effect: read the colonial archive critically, supplementing it with archaeology, oral tradition and volcanological fieldwork.
-    consequence: ''
-    evidence: Indonesian and international scholars have therefore read the colonial archive critically, supplementing it with archaeology, oral tradition and volcanological fieldwork.
-  count: 6
+  places:
+  - name: Sumbawa
+    region: ''
+    note: ''
+    coordinates: ''
+    lat: null
+    lon: null
+    map_url: https://www.openstreetmap.org/search?query=Sumbawa
+  - name: United Kingdom
+    region: ''
+    note: ''
+    coordinates: ''
+    lat: null
+    lon: null
+    map_url: https://www.openstreetmap.org/search?query=United+Kingdom
+  - name: Indonesia
+    region: ''
+    note: ''
+    coordinates: ''
+    lat: null
+    lon: null
+    map_url: https://www.openstreetmap.org/search?query=Indonesia
+  - name: Past
+    region: ''
+    note: ''
+    coordinates: ''
+    lat: null
+    lon: null
+    map_url: https://www.openstreetmap.org/search?query=Past
+  count: 4
   heading: What Happened to Sumbawa After Tambora?
 source_count: 18
 ---
@@ -555,10 +556,6 @@ source_count: 18
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
 For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}).
-
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp" | relative_url }}" alt="Overview image for Sumbawa Aftermath" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 
 
@@ -580,6 +577,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp" | relative_url }}" alt="Overview image for Sumbawa Aftermath" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -640,19 +641,6 @@ Popular accounts often focus on the dramatic global consequences and forget the 
 
 
 <div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6LeXBI00OHs" title="The Year Summer Disappeared: The Tambora Eruption" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer">The Year Summer Disappeared: The Tambora Eruption</a></p><p class="youtube-embed-meta">Channel: Doc ALKR</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6LeXBI00OHs" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6LeXBI00OHs">Open on YouTube</a></p></div></div></div>
-
-## Visualising the local aftermath {#visualising-the-local-aftermath}
-
-
-<div class="content-enhancement content-enhancement--comparison" markdown="1">
-
-- **A map of Sumbawa showing the caldera, buried sites and ash-fall footprint**, with the extent of audible explosions marked.
-- **An archaeological cutaway** of the buried settlement showing ash and pumice layers above household remains.
-- **A timeline from April 1815 through the 1810s**, separating eruption impacts, famine and the slow return of agriculture.
-- **A before-and-after caldera profile** comparing the pre-1815 cone with the modern rim.
-- **A source-perspective diagram** distinguishing colonial reports, archaeological evidence and local memory, and noting their limits.
-
-</div>
 
 ## Endnotes {#endnotes}
 

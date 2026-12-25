@@ -487,9 +487,6 @@ toc_items:
   text: What the records can and cannot prove
   id: what-the-records-can-and-cannot-prove
 - level: 2
-  text: Visualising 1816 weather
-  id: visualising-1816-weather
-- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
@@ -500,8 +497,8 @@ prev_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 05:31:16'
-last_modified_at: '2026-12-25 05:31:16'
+date: '2026-12-25 05:52:16'
+last_modified_at: '2026-12-25 05:52:16'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview-social-1dc6670ed4.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp
@@ -635,19 +632,6 @@ What the records cannot support is a simple one-to-one map from eruption to weat
 
 
 
-
-## Visualising 1816 weather {#visualising-1816-weather}
-
-
-<div class="content-enhancement content-enhancement--comparison" markdown="1">
-
-- **A regional anomaly map** of the 1816 summer, distinguishing well-documented cold/wet areas from regions where the record is thin.
-- **A timeline comparing European and North American observations** month by month, separating instrumental readings from diary and newspaper reports.
-- **A source-quality matrix** showing which stations, newspapers and diaries survive for each region, and where claims depend on a single witness.
-- **A thermometer-versus-diary panel** illustrating how local experience and regional averages can diverge.
-- **A simple attribution diagram** separating the volcanic forcing from circulation variability and local weather noise.
-
-</div>
 
 ## Endnotes {#endnotes}
 

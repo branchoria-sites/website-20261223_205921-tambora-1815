@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 181,
+  "links_scanned": 180,
   "unreadable_destination_total": 23,
   "links": [
     {
@@ -84,13 +84,6 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
       "anchor": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
       "target": "https://www.science.smith.edu/climatelit/the-eruption-of-mount-tambora-1815-1818/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
-      "anchor": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
-      "target": "https://www.britannica.com/story/the-eruption-of-mount-tambora-animated-infographic-spotlight",
       "generic": false,
       "probable_mismatch": false
     },

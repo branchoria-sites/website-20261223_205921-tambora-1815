@@ -484,9 +484,6 @@ toc_items:
   text: Why Tambora matters beyond the past
   id: why-tambora-matters-beyond-the-past
 - level: 2
-  text: Visualising the scientific legacy
-  id: visualising-the-scientific-legacy
-- level: 2
   text: Endnotes
   id: endnotes
 has_inline_related_reports_panel: true
@@ -503,8 +500,8 @@ next_link:
   permalink: /what-happened-to-sumbawa-after-tambora/
   short_title: Sumbawa Aftermath
   heading_title: What Happened to Sumbawa After Tambora?
-date: '2026-12-25 05:31:18'
-last_modified_at: '2026-12-25 05:31:18'
+date: '2026-12-25 05:52:18'
+last_modified_at: '2026-12-25 05:52:18'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
@@ -519,31 +516,11 @@ archetype: historical
 page_role: cause_effect
 role_data:
   chains:
-  - cause: Visualising the scientific legacy
-    effect: A timeline of Tambora science from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
-    consequence: ''
-    evidence: A timeline of Tambora science from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
-  - cause: Visualising the scientific legacy
-    effect: An ice-core and tree-ring correlation diagram showing how the 1815 sulfur horizon is matched to narrow growth rings.
-    consequence: ''
-    evidence: An ice-core and tree-ring correlation diagram showing how the 1815 sulfur horizon is matched to narrow growth rings.
-  - cause: Visualising the scientific legacy
-    effect: A model-versus-observation panel comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
-    consequence: ''
-    evidence: A model-versus-observation panel comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
-  - cause: Visualising the scientific legacy
-    effect: A conceptual diagram of volcanic radiative forcing distinguishing scattering, absorption, ozone chemistry and surface response.
-    consequence: ''
-    evidence: A conceptual diagram of volcanic radiative forcing distinguishing scattering, absorption, ozone chemistry and surface response.
-  - cause: Visualising the scientific legacy
-    effect: A "what changed?" table listing what was known in 1815, 1984 and today, and which uncertainties remain open.
-    consequence: ''
-    evidence: A "what changed?" table listing what was known in 1815, 1984 and today, and which uncertainties remain open.
   - cause: Combining ice cores and tree rings
     effect: a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context.
     consequence: ''
     evidence: Combining ice cores and tree rings produced a 2,500-year reconstruction of volcanic eruptions and climate forcing, revealing not only Tambora but also a cluster of large eruptions in the 1810s and the wider Little Ice Age context.
-  count: 6
+  count: 1
   heading: How Did Tambora Shape Climate Science?
 source_count: 17
 ---
@@ -552,10 +529,6 @@ source_count: 17
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 
 For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'how-did-tamboras-haze-cool-the-whole/' | relative_url }}).
-
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp" | relative_url }}" alt="Overview image for Science Legacy" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 
 
@@ -577,6 +550,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp" | relative_url }}" alt="Overview image for Science Legacy" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -615,6 +592,9 @@ The results also expose uncertainty. A dedicated model intercomparison of the [T
 
 
 
+
+
+
 <div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/QYfBY1qgD2I" title="What Really Happened In The Year Without A Summer?" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer">What Really Happened In The Year Without A Summer?</a></p><p class="youtube-embed-meta">Channel: History Peaks &amp; Pitfalls</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=QYfBY1qgD2I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=QYfBY1qgD2I">Open on YouTube</a></p></div></div></div>
 
 ## Why Tambora matters beyond the past {#why-tambora-matters-beyond-the-past}
@@ -626,22 +606,6 @@ Modern scientific agencies and assessments still treat volcanic eruptions as a s
 
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-dark.svg" | relative_url }}" alt="Tambora Climate Model Uncertainties" data-theme-src-dark="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Tambora Climate Model Uncertainties</span></figcaption></figure>
-
-## Visualising the scientific legacy {#visualising-the-scientific-legacy}
-
-
-<div class="content-enhancement content-enhancement--comparison" markdown="1">
-
-- **A timeline of Tambora science** from nineteenth-century anecdote through ice-core dating, the 1984 synthesis and modern model intercomparisons.
-- **An ice-core and tree-ring correlation diagram** showing how the 1815 sulfur horizon is matched to narrow growth rings.
-- **A model-versus-observation panel** comparing simulated cooling and reconstructed temperature anomalies, with uncertainty bands labelled.
-- **A conceptual diagram of volcanic radiative forcing** distinguishing scattering, absorption, ozone chemistry and surface response.
-- **A "what changed?" table** listing what was known in 1815, 1984 and today, and which uncertainties remain open.
-
-</div>
-
-
-
 
 ## Endnotes {#endnotes}
 

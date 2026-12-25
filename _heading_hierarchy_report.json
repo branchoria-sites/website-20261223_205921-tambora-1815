@@ -19,7 +19,7 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 375,
+            "position": 837,
             "id": null
           },
           {
@@ -29,21 +29,21 @@
             "id": null
           },
           {
-            "level": 3,
-            "text": "From tremors to caldera collapse",
-            "position": 4178,
-            "id": null
-          },
-          {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5684,
+            "position": 4242,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5829,
+            "position": 4387,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "From tremors to caldera collapse",
+            "position": 5917,
             "id": null
           },
           {
@@ -97,7 +97,7 @@
           {
             "level": 3,
             "text": "Asia: failed monsoons and a cholera pandemic",
-            "position": 26301,
+            "position": 27033,
             "id": null
           },
           {
@@ -109,13 +109,13 @@
           {
             "level": 2,
             "text": "Reading the evidence honestly",
-            "position": 32405,
+            "position": 33391,
             "id": null
           },
           {
             "level": 3,
             "text": "Thermometers, diaries and ships' logs",
-            "position": 32444,
+            "position": 33430,
             "id": null
           },
           {
@@ -127,13 +127,13 @@
           {
             "level": 2,
             "text": "From a rainy Geneva summer to Frankenstein — and to climate science",
-            "position": 37808,
+            "position": 38579,
             "id": null
           },
           {
             "level": 3,
             "text": "Villa Diodati, June 1816",
-            "position": 37885,
+            "position": 38656,
             "id": null
           },
           {
@@ -144,26 +144,20 @@
           },
           {
             "level": 2,
-            "text": "Visualising Tambora: what to show and why",
-            "position": 43973,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Primary sources and further reading",
-            "position": 47146,
+            "position": 44947,
             "id": null
           },
           {
             "level": 2,
             "text": "Tambora in the wider record",
-            "position": 48978,
+            "position": 46779,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 55059,
+            "position": 52860,
             "id": null
           }
         ],
@@ -176,7 +170,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 26,
+          "total_headings": 25,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -196,13 +190,13 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 1090,
+            "position": 591,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1235,
+            "position": 736,
             "id": null
           },
           {
@@ -243,14 +237,8 @@
           },
           {
             "level": 2,
-            "text": "Visualising the literary aftermath",
-            "position": 32542,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 33373,
+            "position": 32542,
             "id": null
           }
         ],
@@ -263,7 +251,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 10,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -316,13 +304,13 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 901,
+            "position": 425,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1046,
+            "position": 570,
             "id": null
           },
           {
@@ -363,14 +351,8 @@
           },
           {
             "level": 2,
-            "text": "Visualising the local aftermath",
-            "position": 30993,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 31806,
+            "position": 30993,
             "id": null
           }
         ],
@@ -383,7 +365,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 10,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -402,20 +384,20 @@
           },
           {
             "level": 2,
-            "text": "Introduction",
-            "position": 830,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Follow this branch",
-            "position": 3888,
+            "position": 894,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 4033,
+            "position": 1039,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2566,
             "id": null
           },
           {
@@ -474,20 +456,14 @@
           },
           {
             "level": 2,
-            "text": "Visualising the aerosol veil",
+            "text": "From Tambora to the observational era",
             "position": 29735,
             "id": null
           },
           {
             "level": 2,
-            "text": "From Tambora to the observational era",
-            "position": 31831,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 38471,
+            "position": 37165,
             "id": null
           }
         ],
@@ -500,7 +476,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 16,
+          "total_headings": 15,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -520,13 +496,13 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 888,
+            "position": 424,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 1033,
+            "position": 569,
             "id": null
           },
           {
@@ -561,14 +537,8 @@
           },
           {
             "level": 2,
-            "text": "Visualising the scientific legacy",
-            "position": 28015,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 28903,
+            "position": 28015,
             "id": null
           }
         ],
@@ -581,7 +551,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 10,
+          "total_headings": 9,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -667,25 +637,19 @@
           {
             "level": 2,
             "text": "Reading the local record honestly",
-            "position": 26552,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visualising the eruption's scale and destruction",
-            "position": 29102,
+            "position": 27428,
             "id": null
           },
           {
             "level": 2,
             "text": "Reassessing the size, toll and aftermath",
-            "position": 33217,
+            "position": 29978,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 40762,
+            "position": 37523,
             "id": null
           }
         ],
@@ -698,7 +662,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 16,
+          "total_headings": 15,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -777,20 +741,14 @@
           },
           {
             "level": 2,
-            "text": "Visualising the evidence chain",
+            "text": "Where the reconstruction stands now",
             "position": 36031,
             "id": null
           },
           {
             "level": 2,
-            "text": "Where the reconstruction stands now",
-            "position": 38875,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 44960,
+            "position": 42116,
             "id": null
           }
         ],
@@ -803,7 +761,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 14,
+          "total_headings": 13,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -871,25 +829,19 @@
           {
             "level": 2,
             "text": "Pitfalls: where the 1816 story is commonly overstated",
-            "position": 21312,
-            "id": null
-          },
-          {
-            "level": 2,
-            "text": "Visualising the cascade",
-            "position": 29384,
+            "position": 22189,
             "id": null
           },
           {
             "level": 2,
             "text": "Hunger, relief and the historical record",
-            "position": 30355,
+            "position": 30261,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 37971,
+            "position": 37000,
             "id": null
           }
         ],
@@ -902,7 +854,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 13,
+          "total_headings": 12,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -969,14 +921,8 @@
           },
           {
             "level": 2,
-            "text": "Visualising 1816 weather",
-            "position": 28836,
-            "id": null
-          },
-          {
-            "level": 2,
             "text": "Endnotes",
-            "position": 29715,
+            "position": 28836,
             "id": null
           }
         ],
@@ -989,7 +935,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 11,
+          "total_headings": 10,
           "violation_count": 0,
           "h1_count": 1
         }
