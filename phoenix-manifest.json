@@ -20,7 +20,7 @@
   },
   "release_id": "release-0673f021c1e4b3473113",
   "previous_release_id": "",
-  "generated_at": "2026-12-26T06:20:13Z",
+  "generated_at": "2026-12-26T07:55:49Z",
   "entity_entrypoints": [
     {
       "entity_id": "event:mount-tambora-1815",
@@ -59,7 +59,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:3abf14d1140e30f10a11e410e70358b60708ec6f1ba80af5781adf26640697d5",
       "reconciliation_fingerprint": "sha256:54574226c395cdbd36ed52de615adaf4fd470ebf73cb9f5bfb85bf673dbbfce9",
-      "updated_at": "2026-12-26T06:19:19Z",
+      "updated_at": "2026-12-26T07:54:44Z",
       "primary_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -95,7 +95,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:a690a535a3526296697eb2b88e591d83e34846edd25ddcbf3e4952e8559d91f6",
       "reconciliation_fingerprint": "sha256:ad39b37f814cfbfccb73079818d7009f9f6afcfeabccbe51a4641c6e38f7e665",
-      "updated_at": "2026-12-26T06:19:47Z",
+      "updated_at": "2026-12-26T07:55:15Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -124,7 +124,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:f14414b372990acbff6c762e3f60b7b434fbeeba3ed1eb53986b815ebdb20006",
       "reconciliation_fingerprint": "sha256:eb4d392538546b383f8b2bb3db36c0a0cd4559e3db7e83fc5440e0e7b72ad876",
-      "updated_at": "2026-12-26T06:18:45Z",
+      "updated_at": "2026-12-26T07:54:26Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -156,7 +156,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:8b66179094ff2c618ab3a17896ceed6e74b4b40681acfd1e9419073ffbe2698e",
       "reconciliation_fingerprint": "sha256:9806e290611efb501408bfbc56be2f8de4517f227ae089b2d4e21df43dd8c756",
-      "updated_at": "2026-12-26T06:19:58Z",
+      "updated_at": "2026-12-26T07:55:20Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -188,7 +188,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:28bc7361c62b6264cacfbfb3e1232755724707551942cbb2a534d6a2738d08d9",
       "reconciliation_fingerprint": "sha256:16d37eff6db587cf727fa7b87435d09e04c9776497e3db437d864ba4a3cd6552",
-      "updated_at": "2026-12-26T06:19:31Z",
+      "updated_at": "2026-12-26T07:54:49Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -220,7 +220,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:dd470bdd4939a7dffc412a573d4183f847da9d6f7eb4daa3b7a9967c60637de5",
       "reconciliation_fingerprint": "sha256:3590c20d28ea334435f08c0ac95f0f3385cd42d8c74992cbdc3f6316b233f60a",
-      "updated_at": "2026-12-26T06:19:47Z",
+      "updated_at": "2026-12-26T07:55:10Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -252,7 +252,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:df4f00ad365f493987e3a4e76e5ce62e52dd88dffadfa4db9d2fcd982d0a6a66",
       "reconciliation_fingerprint": "sha256:914b7605ed352c108ca92be1cda575403f4389df3a909160938426718cb36da7",
-      "updated_at": "2026-12-26T06:19:19Z",
+      "updated_at": "2026-12-26T07:54:54Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -284,7 +284,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:cd68de9ca657b2091271972acafd61478fc3bd2e6f948aeeae682089ffd8d75a",
       "reconciliation_fingerprint": "sha256:0d00ebbf06e9aa659271d6a28fbe7673fc5bddc608d989befe78b061eada1e31",
-      "updated_at": "2026-12-26T06:19:33Z",
+      "updated_at": "2026-12-26T07:55:02Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -316,7 +316,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:f279f3964752b1446462c6242a295cd6d5362152586b924c8b60b8d3073ef13f",
       "reconciliation_fingerprint": "sha256:145ec419d9b529634217ba5cc3143b23708986112144947db5b70b43ed1edbeb",
-      "updated_at": "2026-12-26T06:19:33Z",
+      "updated_at": "2026-12-26T07:54:58Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"
@@ -348,7 +348,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:ae029d858af72a806d352675e73ac0ca133f00d12c5259ad96241fb7f1d354a3",
       "reconciliation_fingerprint": "sha256:34166382375d9963b0371a7b68d3d2a15250fc6f36774652a9eec02969097d12",
-      "updated_at": "2026-12-26T06:19:45Z",
+      "updated_at": "2026-12-26T07:55:07Z",
       "contextual_entity_ids": [
         "event:mount-tambora-1815",
         "event:year-without-a-summer-1816"

@@ -463,9 +463,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: Mount Tambora 1815 eruption and the Year Without a
+  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: Mount Tambora 1815 eruption and the Year Without a
+  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -500,8 +500,8 @@ next_link:
   permalink: /what-happened-to-sumbawa-after-tambora/
   short_title: Sumbawa Aftermath
   heading_title: What Happened to Sumbawa After Tambora?
-date: '2026-12-26 06:19:47'
-last_modified_at: '2026-12-26 06:19:47'
+date: '2026-12-26 07:55:10'
+last_modified_at: '2026-12-26 07:55:10'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
@@ -597,10 +597,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More from this archive</h3>
 <ul>
-<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
-<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
+<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>

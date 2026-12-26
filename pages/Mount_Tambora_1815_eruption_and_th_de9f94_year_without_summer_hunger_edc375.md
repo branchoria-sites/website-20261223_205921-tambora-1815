@@ -511,8 +511,8 @@ next_link:
   permalink: /how-did-tambora-shape-climate-science/
   short_title: Science Legacy
   heading_title: How Did Tambora Shape Climate Science?
-date: '2026-12-26 06:19:33'
-last_modified_at: '2026-12-26 06:19:33'
+date: '2026-12-26 07:54:58'
+last_modified_at: '2026-12-26 07:54:58'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp
@@ -543,70 +543,70 @@ role_data:
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=North+America
+    map_url: ''
   - name: Ireland
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Ireland
+    map_url: ''
   - name: Europe
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Europe
+    map_url: ''
   - name: Atlantic
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Atlantic
+    map_url: ''
   - name: Switzerland
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Switzerland
+    map_url: ''
   - name: Vermont
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Vermont
+    map_url: ''
   - name: China
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=China
+    map_url: ''
   - name: Yunnan
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Yunnan
+    map_url: ''
   - name: Bengal
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Bengal
+    map_url: ''
   - name: Asia
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Asia
+    map_url: ''
   count: 10
   key_facts:
   - Harvest loss — cold, wet and frost-damaged growing seasons cut yields of grain, potatoes and hay.

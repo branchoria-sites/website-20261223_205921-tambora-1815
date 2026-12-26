@@ -658,11 +658,6 @@
   },
   {
    "source": "/the-most-famous-literary-response/",
-   "target": "/what-was-the-weather-like-in-1816/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-most-famous-literary-response/",
    "target": "https://doi.org/10.1080/10509585.2013.766402",
    "kind": "cites"
   },
@@ -1344,6 +1339,11 @@
   {
    "source": "/how-did-tambora-shape-climate-science/",
    "target": "/hunger-and-migration/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-did-tambora-shape-climate-science/",
+   "target": "/mount-tambora-1815-eruption-and-the-year/",
    "kind": "links_to"
   },
   {

@@ -500,8 +500,8 @@ prev_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-26 06:19:45'
-last_modified_at: '2026-12-26 06:19:45'
+date: '2026-12-26 07:55:07'
+last_modified_at: '2026-12-26 07:55:07'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview-social-1dc6670ed4.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-overview.webp
@@ -633,7 +633,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More from this archive</h3>
 <ul>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
+<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>

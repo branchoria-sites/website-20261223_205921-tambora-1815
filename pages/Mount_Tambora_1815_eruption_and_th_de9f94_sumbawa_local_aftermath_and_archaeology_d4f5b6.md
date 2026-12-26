@@ -503,8 +503,8 @@ next_link:
   permalink: /what-happened-when-mount-tambora-blew/
   short_title: Tambora Eruption
   heading_title: What Happened When Mount Tambora Blew Apart?
-date: '2026-12-26 06:19:58'
-last_modified_at: '2026-12-26 06:19:58'
+date: '2026-12-26 07:55:20'
+last_modified_at: '2026-12-26 07:55:20'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview-social-0dd5a86e0b.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6-overview.webp
@@ -535,28 +535,28 @@ role_data:
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Sumbawa
+    map_url: ''
   - name: Indonesia
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Indonesia
+    map_url: ''
   - name: Tambora's
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Tambora%27s
+    map_url: ''
   - name: Britain
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: https://www.openstreetmap.org/search?query=Britain
+    map_url: ''
   count: 4
   key_facts:
   - The world remembers Tambora for the cold year that followed.
@@ -641,7 +641,7 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <h3>More from this archive</h3>
 <ul>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
+<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
 <li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
