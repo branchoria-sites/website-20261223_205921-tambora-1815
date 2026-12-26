@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of Mount Tambora 1815 eruption and the Yea
   Without a, covering The Most Famous Literary Response To Tambora, Sumbawa Aftermath
   and Aerosol Cooling and more.
 breadcrumb_title: 'Mount Tambora 1815 eruption and the Year Without a: All Topics'
-date: '2026-12-25 22:03:03'
-last_modified_at: '2026-12-25 22:03:03'
+date: '2026-12-25 23:33:19'
+last_modified_at: '2026-12-25 23:33:19'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -56,21 +56,21 @@ site_identity:
     permalink: /how-did-tamboras-haze-cool-the-whole/
     role: cause_effect
     current: false
+  - title: Evidence and Models
+    permalink: /evidence-and-models/
+    role: cause_effect
+    current: false
   - title: The Most Famous Literary Response To Tambora
     permalink: /the-most-famous-literary-response/
     role: cause_effect
     current: false
-  - title: Evidence and Models
-    permalink: /evidence-and-models/
-    role: primary_sources
-    current: false
   - title: Hunger and Migration
     permalink: /hunger-and-migration/
-    role: primary_sources
+    role: context_map
     current: false
   - title: Sumbawa Aftermath
     permalink: /what-happened-to-sumbawa-after-tambora/
-    role: primary_sources
+    role: context_map
     current: false
   - title: Weather and Records
     permalink: /what-was-the-weather-like-in-1816/

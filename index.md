@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 22:05:07"
+last_modified_at: "2026-12-25 23:35:48"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,9 +370,9 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-a78385afab.jpg
-  preview_image: /assets/images/social-preview-social-a78385afab.jpg
-image: /assets/images/social-preview-social-a78385afab.jpg
+  og_image: /assets/images/social-preview-social-c7000b12e3.jpg
+  preview_image: /assets/images/social-preview-social-c7000b12e3.jpg
+image: /assets/images/social-preview-social-c7000b12e3.jpg
 site_image_description: Aerial view of Mount Tambora's wide caldera with layered volcanic ridges, a pale mist rising from the crater floor and distant...
 social_image_alt: 'Preview card for "Mount Tambora, 1815: The Eruption That Stole a Summer", with the article title in Tambora 1815 branding.'
 social_card_layout: image

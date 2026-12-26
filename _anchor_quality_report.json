@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 134,
-  "unreadable_destination_total": 27,
+  "links_scanned": 137,
+  "unreadable_destination_total": 24,
   "links": [
     {
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
@@ -70,6 +70,13 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
       "anchor": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
       "target": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL040882",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94.md",
+      "anchor": "Tambora Eruption",
+      "target": "/what-happened-when-mount-tambora-blew/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -280,6 +287,13 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
       "anchor": "https://www.jstor.org/stable/3351140",
       "target": "https://www.jstor.org/stable/3351140",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_sumbawa_local_aftermath_and_archaeology_d4f5b6.md",
+      "anchor": "Tambora eruption",
+      "target": "/what-happened-when-mount-tambora-blew/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -665,6 +679,13 @@
       "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
       "anchor": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1\\_25",
       "target": "https://link.springer.com/chapter/10.1007/978-3-642-61113-1_25",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578.md",
+      "anchor": "Tambora eruption",
+      "target": "/what-happened-when-mount-tambora-blew/",
       "generic": false,
       "probable_mismatch": false
     },
