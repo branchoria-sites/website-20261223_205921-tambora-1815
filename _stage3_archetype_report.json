@@ -70,11 +70,12 @@
     "brief_chars": 1280,
     "confidence": "high",
     "scores": {
-      "consumer_research": 1.7999999999999998,
+      "consumer_research": 0.6,
       "decision": 0.0,
       "educational": 0.5,
       "historical": 13.9
     },
+    "site_plan_found": false,
     "source": "brief",
     "workflow_config_found": true
   }

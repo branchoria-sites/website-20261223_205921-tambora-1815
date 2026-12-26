@@ -500,8 +500,8 @@ next_link:
   permalink: /what-happened-to-sumbawa-after-tambora/
   short_title: Sumbawa Aftermath
   heading_title: What Happened to Sumbawa After Tambora?
-date: '2026-12-25 23:35:09'
-last_modified_at: '2026-12-25 23:35:09'
+date: '2026-12-26 00:22:54'
+last_modified_at: '2026-12-26 00:22:54'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
@@ -581,7 +581,7 @@ site_identity:
     role: ''
     current: true
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: curated-research-pack model=verified-sources mode=evidence-led -->
 

@@ -511,8 +511,8 @@ next_link:
   permalink: /evidence-and-models/
   short_title: Evidence and Models
   heading_title: How Do We Know Tambora Caused the Year Without a Summer?
-date: '2026-12-25 23:34:34'
-last_modified_at: '2026-12-25 23:34:34'
+date: '2026-12-26 00:22:31'
+last_modified_at: '2026-12-26 00:22:31'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview-social-d4f8ee7b1d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-overview.webp
@@ -620,7 +620,7 @@ site_identity:
     role: ''
     current: false
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 

@@ -520,8 +520,8 @@ next_link:
   permalink: /the-most-famous-literary-response/
   short_title: The Most Famous Literary Response To Tambora
   heading_title: How Did Tambora's Summer Haunt Frankenstein and Byron?
-date: '2026-12-25 23:34:39'
-last_modified_at: '2026-12-25 23:34:39'
+date: '2026-12-26 00:22:37'
+last_modified_at: '2026-12-26 00:22:37'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview-social-ea5b7c3536.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-overview.webp
@@ -658,7 +658,7 @@ site_identity:
     role: ''
     current: false
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 

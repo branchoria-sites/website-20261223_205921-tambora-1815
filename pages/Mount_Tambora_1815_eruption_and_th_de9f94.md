@@ -519,8 +519,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 23:34:28'
-last_modified_at: '2026-12-25 23:34:28'
+date: '2026-12-26 00:22:20'
+last_modified_at: '2026-12-26 00:22:20'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview-social-bbbc2ca3ff.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-overview.webp
@@ -601,7 +601,7 @@ site_identity:
     role: ''
     current: false
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash:free mode=thinking+web_search requested_mode=thinking+web_search retrieval=disabled grounding=ungrounded citations=model-generated-not-retrieved -->
 

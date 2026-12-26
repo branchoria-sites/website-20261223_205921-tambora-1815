@@ -5,7 +5,7 @@ page_heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 heading_title: "Mount Tambora, 1815: The Eruption That Stole a Summer"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 23:35:48"
+last_modified_at: "2026-12-26 00:23:26"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -428,21 +428,9 @@ site_identity:
 <img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94-Illustration-1-dark.svg' | relative_url }}" alt="In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}">Mount Tambora 1815 eruption and the Year Without a</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}">Mount Tambora, 1815: The Eruption That Stole a Summer</a></h3>
 <p class="ed-home-card-summary">In April 1815 Mount Tambora, a volcano on the island of Sumbawa in what is now Indonesia, produced the largest eruption of the historical period.</p>
-</div>
-</article>
-</li>
-<li class="ed-home-step">
-<article class="ed-home-card">
-<figure class="ed-home-card-media">
-<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-Illustration-1-dark.svg' | relative_url }}" alt="Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years." loading="lazy" decoding="async">
-</figure>
-<div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}">Aerosol Cooling</a></h3>
-<p class="ed-home-card-summary">Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.</p>
 </div>
 </article>
 </li>
@@ -452,8 +440,8 @@ site_identity:
 <img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_eruption_timeline_7b1430-Illustration-1-dark.svg' | relative_url }}" alt="The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}">Tambora Eruption</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Timeline</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}">What Happened When Mount Tambora Blew Apart?</a></h3>
 <p class="ed-home-card-summary">The eruption began on 5 April 1815, climaxed on 10-11 April and ended with a caldera collapse that destroyed the Tambora kingdom.</p>
 </div>
 </article>
@@ -461,12 +449,12 @@ site_identity:
 <li class="ed-home-step">
 <article class="ed-home-card">
 <figure class="ed-home-card-media">
-<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-Illustration-1-dark.svg' | relative_url }}" alt="Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger…" loading="lazy" decoding="async">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_aerosol_cooling_2dd504-Illustration-1-dark.svg' | relative_url }}" alt="Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/hunger-and-migration/' | relative_url }}">Hunger and Migration</a></h3>
-<p class="ed-home-card-summary">Cold, wet weather in 1816 ruined harvests and pushed families in Switzerland, Germany, Ireland and New England into hunger and migration.</p>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Cause and effect</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}">How Did Tambora&#x27;s Haze Cool the Whole Planet?</a></h3>
+<p class="ed-home-card-summary">Sulfur dioxide from Tambora formed a reflective stratospheric haze that lowered global temperatures for several years.</p>
 </div>
 </article>
 </li>
@@ -476,9 +464,21 @@ site_identity:
 <img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_evidence_attribution_4f4578-Illustration-1-dark.svg' | relative_url }}" alt="Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/evidence-and-models/' | relative_url }}">Evidence and Models</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Cause and effect</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/evidence-and-models/' | relative_url }}">How Do We Know Tambora Caused the Year Without a Summer?</a></h3>
 <p class="ed-home-card-summary">Ice cores, tree rings and climate models let researchers separate Tambora&#x27;s cooling from other natural variability.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_weather_records_1816_a1c2e3-Illustration-1-dark.svg' | relative_url }}" alt="How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Primary sources</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}">What Was the Weather Like in 1816?</a></h3>
+<p class="ed-home-card-summary">How cold, wet, frosty or dry was 1816 in Europe, North America and Asia, and what do the surviving records actually show?</p>
 </div>
 </article>
 </li>
