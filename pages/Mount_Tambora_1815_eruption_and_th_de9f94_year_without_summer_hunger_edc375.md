@@ -511,8 +511,8 @@ next_link:
   permalink: /how-did-tambora-shape-climate-science/
   short_title: Science Legacy
   heading_title: How Did Tambora Shape Climate Science?
-date: '2026-12-26 00:22:39'
-last_modified_at: '2026-12-26 00:22:39'
+date: '2026-12-26 06:19:33'
+last_modified_at: '2026-12-26 06:19:33'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview-social-a4752b3224.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_year_without_summer_hunger_edc375-overview.webp
@@ -543,70 +543,70 @@ role_data:
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=North+America
   - name: Ireland
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Ireland
   - name: Europe
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Europe
   - name: Atlantic
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Atlantic
   - name: Switzerland
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Switzerland
   - name: Vermont
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Vermont
   - name: China
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=China
   - name: Yunnan
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Yunnan
   - name: Bengal
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Bengal
   - name: Asia
     region: ''
     note: ''
     coordinates: ''
     lat: null
     lon: null
-    map_url: ''
+    map_url: https://www.openstreetmap.org/search?query=Asia
   count: 10
   key_facts:
   - Harvest loss — cold, wet and frost-damaged growing seasons cut yields of grain, potatoes and hay.
@@ -738,7 +738,7 @@ The important point for the rest of the story is that failure was patchy. Some d
 
 A regional harvest failure in an integrated market raises prices everywhere the grain can be shipped, so households far from the failed fields can be hit as hard as those in them<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Price series from European and American markets show sharp rises in 1816–17, although the size of the increase varies greatly by locality and by the reliability of the surviving records<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
 
-This is where famine scholarship is more useful than weather data. Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level. People starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses. An empty granary is not the only cause<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN. , 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN. , 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>. A labourer whose wages did not rise with bread prices was in trouble even in a county with a decent harvest.
+This is where famine scholarship is more useful than weather data. Work on the economics and history of famine has repeatedly shown that food availability at the aggregate level explains far less than access to food at the household level. People starve when their entitlement to food — through wages, land, credit, kinship or relief — collapses. An empty granary is not the only cause<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN, 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN, 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>. A labourer whose wages did not rise with bread prices was in trouble even in a county with a decent harvest.
 
 For a first-time reader, the practical takeaway is that "famine year" is not a synonym for "no food". It means a year in which the normal routes by which poor households obtained food stopped working at the same time.
 
@@ -761,7 +761,7 @@ Migration was the main household-level response to the crisis, and it took two f
 
 **Transatlantic migration.** In Europe, the crisis pushed Swiss and German families towards emigration, with a measurable rise in departures to North America in 1817<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
 
-The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository. , 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository. , 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>. Passage costs money, and the people most at risk are precisely those least able to pay it. Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp-9-1161-2013" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Climate of the Past, 2013">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2013</span><span class="citation-popover-title">The Irish famine of 1740–1741: famine vulnerability and &#x27;climate migration</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.12697/aa.2016.2.03" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Ajalooline Ajakiri. , 2016">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ajalooline Ajakiri. , 2016</span><span class="citation-popover-title">Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869</span></span></span>. In 1816, the households who emigrated were typically those with some capital, some network abroad and something left to sell; the very poorest stayed and depended on relief.
+The comparative literature is clear that migration in famine conditions saves lives by connecting hungry people to food rather than by removing surplus mouths, but it also shows that the poorest usually cannot go<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository, 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository, 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>. Passage costs money, and the people most at risk are precisely those least able to pay it. Studies of climate-driven famine migration in other periods make the same point: movement is a coping strategy of the moderately poor, not the destitute<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.5194/cp-9-1161-2013" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Climate of the Past, 2013">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Climate of the Past, 2013</span><span class="citation-popover-title">The Irish famine of 1740–1741: famine vulnerability and &#x27;climate migration</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.12697/aa.2016.2.03" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Ajalooline Ajakiri, 2016">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ajalooline Ajakiri, 2016</span><span class="citation-popover-title">Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869</span></span></span>. In 1816, the households who emigrated were typically those with some capital, some network abroad and something left to sell; the very poorest stayed and depended on relief.
 
 
 
@@ -784,7 +784,7 @@ The cholera connection is plausible rather than proven. Cholera's rise involved 
 | --- | --- | --- |
 | Harvest loss | Cold, wet and frost-damaged growing seasons | Maize, potatoes and grain failed in many districts<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Internet Archive, 2013">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span> |
 | Price shock | Grain moved to the highest price, not the hungriest household | Sharp price rises in 1816–17 markets<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Internet Archive, 2013">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span> |
-| Entitlement collapse | Wages, credit and relief could not keep up with prices | Hunger appeared even where harvests were adequate<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN. , 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN. , 2007</span><span class="citation-popover-title">Making Famine History</span></span></span> |
+| Entitlement collapse | Wages, credit and relief could not keep up with prices | Hunger appeared even where harvests were adequate<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN, 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN, 2007</span><span class="citation-popover-title">Making Famine History</span></span></span> |
 | Migration | Families moved to find work, land or relief | Measurable rise in departures to North America in 1817<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Internet Archive, 2013">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span> |
 | Epidemic disease | Crowding and movement spread typhus and dysentery | "Famine fever" epidemics ran from about 1816 to 1819<span class="citation-chip-wrap"><a class="citation-chip" href="https://archive.org/details/yearwithoutsumme00will/page/338" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Internet Archive, 2013">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Internet Archive, 2013</span><span class="citation-popover-title">The Year Without Summer: 1816 and the Volcano That Darkened the World and Changed History</span></span></span> |
 
@@ -796,13 +796,13 @@ The cholera connection is plausible rather than proven. Cholera's rise involved 
 Several recurring errors are worth flagging, because they affect how far the evidence can be pushed.
 
 - **Treating "Year Without a Summer" as a global freeze.** The cooling was real and Northern Hemisphere summers were anomalous, but the nickname overstates uniformity; impacts varied sharply by region, crop and institution<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
-- **Assuming famine equals no food.** Market integration meant prices rose in places with adequate harvests, so hunger appeared where the weather was not exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN. , 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN. , 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>.
+- **Assuming famine equals no food.** Market integration meant prices rose in places with adequate harvests, so hunger appeared where the weather was not exceptional<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN, 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN, 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>.
 - **Reading diaries as data.** Much vivid evidence comes from literate, relatively prosperous households that were the least likely to starve; diaries record exceptional weather, not average conditions<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
-- **Treating migration figures as a mortality measure.** Emigration statistics capture those who could afford to leave, not those in greatest danger<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository. , 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository. , 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>.
+- **Treating migration figures as a mortality measure.** Emigration statistics capture those who could afford to leave, not those in greatest danger<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository, 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository, 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>.
 - **Over-attributing later events.** Linking the 1817 cholera pandemic directly to Tambora is an inference, not a documented causal chain<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
 - **Forgetting the local catastrophe.** The eruption's immediate death toll on Sumbawa and neighbouring islands dwarfs the European mortality associated with 1816, and the two are often conflated<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>.
 
-The honest summary is that the broad cascade — harvest loss, price shock, hunger, migration, epidemic — is well documented for Europe and eastern North America, while the precise mortality figures and the Asian picture remain partly reconstructed<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Historians of famine therefore read 1816 against better-documented later catastrophes. These include the Chinese famine of 1942–1943, the Holodomor, the Great Famine in Ireland<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository. , 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository. , 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>, the Soviet famine of 1930–1933, the Bengal famine of 1943 and famine in India. Comparative famine history warns that scale, cause and record-keeping all differ<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN. , 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN. , 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>.
+The honest summary is that the broad cascade — harvest loss, price shock, hunger, migration, epidemic — is well documented for Europe and eastern North America, while the precise mortality figures and the Asian picture remain partly reconstructed<span class="citation-chip-wrap"><a class="citation-chip" href="https://doi.org/10.1002/wcc.407" target="_blank" rel="noopener noreferrer nofollow" aria-label="[5] View source: WIREs Climate Change, 2016">[5]</a><span class="citation-popover" role="note"><span class="citation-popover-source">WIREs Climate Change, 2016</span><span class="citation-popover-title">Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects</span></span></span>. Historians of famine therefore read 1816 against better-documented later catastrophes. These include the Chinese famine of 1942–1943, the Holodomor, the Great Famine in Ireland<span class="citation-chip-wrap"><a class="citation-chip" href="http://hdl.handle.net/10197/431" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: University College Dublin Research Repository, 1997">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">University College Dublin Research Repository, 1997</span><span class="citation-popover-title">Migration as disaster relief: Lessons from the Great Irish Famine</span></span></span>, the Soviet famine of 1930–1933, the Bengal famine of 1943 and famine in India. Comparative famine history warns that scale, cause and record-keeping all differ<span class="citation-chip-wrap"><a class="citation-chip" href="https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&amp;mirid=1" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: SSRN, 2007">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">SSRN, 2007</span><span class="citation-popover-title">Making Famine History</span></span></span>.
 
 
 
@@ -827,11 +827,11 @@ Ireland's experience shows how weather, land tenure and disease interacted: comp
 
 5. <a id="endnote-5"></a> "Tambora 1815 as a test case for high impact volcanic eruptions: Earth system effects," WIREs Climate Change, 2016. [https://doi.org/10.1002/wcc.407](https://doi.org/10.1002/wcc.407) (accessed 2026).
 
-6. <a id="endnote-6"></a> "Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869]," Ajalooline Ajakiri. [https://doi.org/10.12697/aa.2016.2.03](https://doi.org/10.12697/aa.2016.2.03), 2016. (accessed 2026).
+6. <a id="endnote-6"></a> "Nälg ja ränne: 1868.–1869. aasta väljarändeliikumine Eestimaa kubermangus [Famine and migration: the migration movement in the province of Estland in 1868–1869]," Ajalooline Ajakiri, 2016. [https://doi.org/10.12697/aa.2016.2.03](https://doi.org/10.12697/aa.2016.2.03) (accessed 2026).
 
-7. <a id="endnote-7"></a> "Making Famine History," SSRN. [https://papers.ssrn.com/sol3/Delivery.cfm/SSRN\_ID2764326\_code276385.pdf?abstractid=2764326&mirid=1](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1), 2007. (accessed 2026).
+7. <a id="endnote-7"></a> "Making Famine History," SSRN, 2007. [https://papers.ssrn.com/sol3/Delivery.cfm/SSRN\_ID2764326\_code276385.pdf?abstractid=2764326&mirid=1](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2764326_code276385.pdf?abstractid=2764326&mirid=1) (accessed 2026).
 
-8. <a id="endnote-8"></a> "Migration as disaster relief: Lessons from the Great Irish Famine," University College Dublin Research Repository. [http://hdl.handle.net/10197/431](http://hdl.handle.net/10197/431), 1997. (accessed 2026).
+8. <a id="endnote-8"></a> "Migration as disaster relief: Lessons from the Great Irish Famine," University College Dublin Research Repository, 1997. [http://hdl.handle.net/10197/431](http://hdl.handle.net/10197/431) (accessed 2026).
 
 9. <a id="endnote-9"></a> "Perceiving, explaining, and observing climatic changes: An historical case study of the year without a summer 1816," University of Bern, 2011. [https://boris.unibe.ch/9225/1/s1%282%29.pdf](https://boris.unibe.ch/9225/1/s1%282%29.pdf) (accessed 2026).
 

@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Tambora 1815."
-last_modified_at: "2026-12-26 00:23:24"
+last_modified_at: "2026-12-26 06:20:14"
 structured_data_article: false
 toc_items:
   - level: 2

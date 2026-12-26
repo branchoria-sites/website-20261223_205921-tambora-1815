@@ -3,7 +3,7 @@ layout: default
 title: "About Tambora 1815"
 permalink: /about/
 description: "What Tambora 1815 covers and how its content is produced."
-last_modified_at: "2026-12-26 00:23:24"
+last_modified_at: "2026-12-26 06:20:14"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -32,11 +32,11 @@ overview_data:
   intro: "Published by Tambora 1815. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   summary: "Published by Tambora 1815. Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication. No individual byline is used; the publisher named here is accountable for the site."
   key_facts:
-    - "2026-12-26: Site generated and published. See the project repository for the source history."
     - "Published by Tambora 1815."
     - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
     - "No individual byline is used; the publisher named here is accountable for the site."
     - "Research starts from primary and secondary sources, and each page cites its sources in endnotes so claims can be checked against the original material."
+    - "Automated checks verify citation links, source formatting and page structure before publication; editorial review checks that the cited source actually supports the claim it is attached to."
 ---
 Tambora 1815 is an independently published reference site.
 
@@ -71,3 +71,29 @@ Pages are reviewed and revised as the site is updated over time; the version pub
 ## Contact {#contact}
 
 Corrections and feedback are welcome via [the public issue tracker](https://github.com/branchoria-sites/website-20261223_205921-tambora-1815/issues).
+
+<section class="provenance-block" aria-labelledby="provenance-heading">
+<h2 id="provenance-heading">How this guide was made</h2>
+<p class="provenance-title">Tambora 1815</p>
+<p class="provenance-summary">An evidence-led guide to the 1815 eruption of Mount Tambora, its stratospheric haze, and the global Year Without a Summer of 1816.</p>
+<p class="provenance-last-updated">Last updated: 26 December 2026</p>
+<p class="provenance-source-summary">Sources reviewed: 0 across 0 domains</p>
+<h3>How sources were selected</h3>
+<p class="provenance-selection-method">Sources were selected for relevance to the guide's questions, preferring primary, official and academic material; each claim links to the source that supports it.</p>
+<h3>What was checked</h3>
+<ul class="provenance-checks">
+<li>Every endnote link was checked for liveness at publication.</li>
+<li>Each page was checked for citation coverage, readability and accessibility.</li>
+</ul>
+<h3>What this guide does not cover</h3>
+<ul class="provenance-limitations">
+<li>This guide is general information, not professional advice for your circumstances.</li>
+</ul>
+<h3>How AI was used</h3>
+<p class="provenance-ai-disclosure">Pages are researched and written with AI assistance and may contain errors. Outbound retailer links are not affiliate-tracked.</p>
+<h3>Report an error</h3>
+<p class="provenance-report-an-error">Use the site's contact page to report an error or suggest a correction.</p>
+<h3>Update log</h3>
+<ul class="provenance-update-log">
+</ul>
+</section>

@@ -463,9 +463,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: Mount Tambora 1815 eruption and the Year Without a
+  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: Mount Tambora 1815 eruption and the Year Without a
+  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -503,8 +503,8 @@ next_link:
   permalink: /what-was-the-weather-like-in-1816/
   short_title: Weather and Records
   heading_title: What Was the Weather Like in 1816?
-date: '2026-12-26 00:23:08'
-last_modified_at: '2026-12-26 00:23:08'
+date: '2026-12-26 06:19:47'
+last_modified_at: '2026-12-26 06:19:47'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview-social-2a7f0a7ff9.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_frankenstein_and_literary_aftermath_c3e4a5-overview.webp
@@ -624,11 +624,11 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More from this archive</h3>
 <ul>
-<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/how-did-tamboras-haze-cool-the-whole/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Aerosol Cooling</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Haze Cool the Whole Planet?</span></a></li>
-<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
 <li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
 <li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>
 </div>
@@ -657,6 +657,7 @@ Polidori produced *The Vampyre*, which was later published and attributed contro
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tDcyn7q90D0" title="Tambora 1815: The Volcano Behind the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tDcyn7q90D0" target="_blank" rel="noopener noreferrer">Tambora 1815: The Volcano Behind the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: The Story Door</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tDcyn7q90D0" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tDcyn7q90D0">Open on YouTube</a></p></div></div></div>
 
 ## What the weather did and did not do {#what-the-weather-did-and-did-not-do}
 
@@ -676,7 +677,6 @@ The relationship between weather and writing was not mechanical. The writers wer
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/kuGzyFW6kno" title="The Year Without a Summer — How One Volcano Froze 1816" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer">The Year Without a Summer — How One Volcano Froze 1816</a></p><p class="youtube-embed-meta">Channel: Forgotten Fronts</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=kuGzyFW6kno">Open on YouTube</a></p></div></div></div>
 
 ## Frankenstein's afterlife {#frankensteins-afterlife}
 
@@ -696,7 +696,7 @@ Contemporary newspapers and weather reports from 1816 give a sense of how the co
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/5EicRBJKtW8" title="Mount Tambora 1815 and the Year Without a Summer" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer">Mount Tambora 1815 and the Year Without a Summer</a></p><p class="youtube-embed-meta">Channel: Annals Of The Odd</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=5EicRBJKtW8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=5EicRBJKtW8">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/kuGzyFW6kno" title="The Year Without a Summer — How One Volcano Froze 1816" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer">The Year Without a Summer — How One Volcano Froze 1816</a></p><p class="youtube-embed-meta">Channel: Forgotten Fronts</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=kuGzyFW6kno" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=kuGzyFW6kno">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

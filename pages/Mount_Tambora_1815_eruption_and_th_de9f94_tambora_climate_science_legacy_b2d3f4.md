@@ -463,9 +463,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Mount_Tambora_1815_eruption_and_th_de9f94
-  title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  title: Mount Tambora 1815 eruption and the Year Without a
   permalink: /mount-tambora-1815-eruption-and-the-year/
-  short_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
+  short_title: Mount Tambora 1815 eruption and the Year Without a
   heading_title: 'Mount Tambora, 1815: The Eruption That Stole a Summer'
 toc_items:
 - level: 2
@@ -500,8 +500,8 @@ next_link:
   permalink: /what-happened-to-sumbawa-after-tambora/
   short_title: Sumbawa Aftermath
   heading_title: What Happened to Sumbawa After Tambora?
-date: '2026-12-26 00:22:54'
-last_modified_at: '2026-12-26 00:22:54'
+date: '2026-12-26 06:19:47'
+last_modified_at: '2026-12-26 06:19:47'
 header:
   og_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview-social-7846ef805d.jpg
   preview_image: /assets/images/Mount_Tambora_1815_eruption_and_th_de9f94_tambora_climate_science_legacy_b2d3f4-overview.webp
@@ -514,11 +514,11 @@ social_card_layout: image
 social_image_alt: Preview card for "How Did Tambora Shape Climate Science?", with A scientific illustration of an ice core, tree-ring sections and a climate model diagram arranged on a researcher beside the title.
 overview_data:
   key_facts:
-  - '"The Little Ice Age: How Climate Made History, 1300-1850," Internet Archive, 2000. https://archive.org/details/littleiceagehowc0000faga_p6g1 (accessed 2026).'
-  - '"The Earth''s Energy Budget, Climate Feedbacks and Climate Sensitivity," IPCC Sixth Assessment Report, Working Group I, 2021. https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/ (accessed 2026).'
-  - '"Short-lived Climate Forcers," IPCC Sixth Assessment Report, Working Group I, 2021. https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-6/ (accessed 2026).'
-  - '"Mount Tambora and the Year Without a Summer," NOAA Climate.gov, 2015. https://www.climate.gov/news-features/event-tracker/mount-tambora-and-year-without-summer (accessed 2026).'
-  - '"Which emits more carbon dioxide: volcanoes or human activities?," NOAA Climate.gov, 2016. https://www.climate.gov/news-features/climate-qa/which-emits-more-carbon-dioxide-volcanoes-or-human-activities (accessed 2026).'
+  - Tambora did more than spoil one summer.
+  - It became a founding case for modern climate science.
+  - The eruption was a well-dated natural test.
+  - It showed how a thin layer of particles high in the air can change the Earth's heat balance and shift the climate.
+  - Before 1815, people had long linked volcanoes to cold spells.
   summary: Tambora did more than spoil one summer. It became a founding case for modern climate science. The eruption was a well-dated natural test. It showed how a thin layer of particles high in the air can change the Earth's heat balance and shift the climate.
   intro: Tambora did more than spoil one summer. It became a founding case for modern climate science. The eruption was a well-dated natural test. It showed how a thin layer of particles high in the air can change the Earth's heat balance and shift the climate.
   heading: How Did Tambora Shape Climate Science?
@@ -597,10 +597,10 @@ For the wider context, see [How Did Tambora's Haze Cool the Whole Planet]({{ 'ho
 <section class="related-reports-section related-reports-section-closest">
 <h3>More from this archive</h3>
 <ul>
-<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
-<li><a href="{{ '/mount-tambora-1815-eruption-and-the-year/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mount Tambora 1815 eruption and the Year Without a</span><span class="article-branch-link-heading">Mount Tambora, 1815: The Eruption That Stole a Summer</span></a></li>
-<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
 <li><a href="{{ '/evidence-and-models/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Evidence and Models</span><span class="article-branch-link-heading">How Do We Know Tambora Caused the Year Without a Summer?</span></a></li>
+<li><a href="{{ '/what-happened-when-mount-tambora-blew/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Tambora Eruption</span><span class="article-branch-link-heading">What Happened When Mount Tambora Blew Apart?</span></a></li>
+<li><a href="{{ '/the-most-famous-literary-response/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The Most Famous Literary Response To Tambora</span><span class="article-branch-link-heading">How Did Tambora&#x27;s Summer Haunt Frankenstein and Byron?</span></a></li>
+<li><a href="{{ '/hunger-and-migration/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Hunger and Migration</span><span class="article-branch-link-heading">Who Paid the Price for the Year Without a Summer?</span></a></li>
 <li><a href="{{ '/what-was-the-weather-like-in-1816/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Weather and Records</span><span class="article-branch-link-heading">What Was the Weather Like in 1816?</span></a></li>
 </ul>
 </section>

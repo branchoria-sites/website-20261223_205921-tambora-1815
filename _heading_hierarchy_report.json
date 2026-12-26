@@ -35,27 +35,27 @@
             "id": null
           },
           {
+            "level": 3,
+            "text": "How big was it, and how certain are the numbers?",
+            "position": 7026,
+            "id": null
+          },
+          {
             "level": 2,
             "text": "Continue through the archive",
-            "position": 6339,
+            "position": 9060,
             "id": null
           },
           {
             "level": 3,
             "text": "More from this archive",
-            "position": 6494,
-            "id": null
-          },
-          {
-            "level": 3,
-            "text": "How big was it, and how certain are the numbers?",
-            "position": 8782,
+            "position": 9215,
             "id": null
           },
           {
             "level": 3,
             "text": "The kingdom buried under the ash",
-            "position": 14449,
+            "position": 13672,
             "id": null
           },
           {
@@ -73,19 +73,19 @@
           {
             "level": 3,
             "text": "Why the coldest year came a year later",
-            "position": 19930,
+            "position": 18958,
             "id": null
           },
           {
             "level": 2,
             "text": "1816 on the ground: three continents, three kinds of disaster",
-            "position": 22387,
+            "position": 21415,
             "id": null
           },
           {
             "level": 3,
             "text": "New England and Canada: frost in every summer month",
-            "position": 22458,
+            "position": 21486,
             "id": null
           },
           {
@@ -103,67 +103,91 @@
           {
             "level": 2,
             "text": "Famine, migration and the reshaping of ordinary life",
-            "position": 30584,
+            "position": 29852,
             "id": null
           },
           {
             "level": 2,
             "text": "Reading the evidence honestly",
-            "position": 34592,
+            "position": 33860,
             "id": null
           },
           {
             "level": 3,
             "text": "Thermometers, diaries and ships' logs",
-            "position": 34631,
+            "position": 33899,
             "id": null
           },
           {
             "level": 3,
             "text": "Tree rings, ice cores and the attribution problem",
-            "position": 37634,
+            "position": 36655,
             "id": null
           },
           {
             "level": 2,
             "text": "From a rainy Geneva summer to Frankenstein — and to climate science",
-            "position": 40307,
+            "position": 39328,
             "id": null
           },
           {
             "level": 3,
             "text": "Villa Diodati, June 1816",
-            "position": 40384,
+            "position": 39405,
             "id": null
           },
           {
             "level": 3,
             "text": "From Franklin's hunch to ice-core proof",
-            "position": 43838,
+            "position": 43067,
             "id": null
           },
           {
             "level": 2,
             "text": "Primary sources and further reading",
-            "position": 46481,
+            "position": 45710,
             "id": null
           },
           {
             "level": 2,
             "text": "Tambora in the wider record",
-            "position": 49257,
+            "position": 47542,
             "id": null
           },
           {
             "level": 2,
             "text": "The 1815 eruption in numbers",
-            "position": 55408,
+            "position": 54464,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Glossary of key terms",
+            "position": 58031,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Frequently asked questions",
+            "position": 66582,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Test your understanding",
+            "position": 73039,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Sources at a glance",
+            "position": 77075,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 58975,
+            "position": 85662,
             "id": null
           }
         ],
@@ -176,7 +200,7 @@
           "no_subsection_after_h1": []
         },
         "summary": {
-          "total_headings": 26,
+          "total_headings": 30,
           "violation_count": 0,
           "h1_count": 1
         }
@@ -208,43 +232,43 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 3081,
+            "position": 3066,
             "id": null
           },
           {
             "level": 2,
             "text": "The Villa Diodati summer",
-            "position": 8054,
+            "position": 8039,
             "id": null
           },
           {
             "level": 2,
             "text": "What the weather did and did not do",
-            "position": 13368,
+            "position": 14321,
             "id": null
           },
           {
             "level": 2,
             "text": "Byron, Polidori and the Gothic response",
-            "position": 18596,
+            "position": 19549,
             "id": null
           },
           {
             "level": 2,
             "text": "Frankenstein's afterlife",
-            "position": 22270,
+            "position": 22261,
             "id": null
           },
           {
             "level": 2,
             "text": "Why the connection still matters",
-            "position": 26616,
+            "position": 26607,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 32151,
+            "position": 32153,
             "id": null
           }
         ],
@@ -322,43 +346,43 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2888,
+            "position": 2843,
             "id": null
           },
           {
             "level": 2,
             "text": "The destruction of the Tambora kingdom",
-            "position": 6889,
+            "position": 6844,
             "id": null
           },
           {
             "level": 2,
             "text": "Colonial records and the problem of perspective",
-            "position": 10463,
+            "position": 10418,
             "id": null
           },
           {
             "level": 2,
             "text": "Archaeology and the \"Pompeii of the East\"",
-            "position": 15506,
+            "position": 15461,
             "id": null
           },
           {
             "level": 2,
             "text": "Volcanology of the local event",
-            "position": 19374,
+            "position": 19329,
             "id": null
           },
           {
             "level": 2,
             "text": "Recovery, memory and the modern record",
-            "position": 23665,
+            "position": 23620,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 27714,
+            "position": 27669,
             "id": null
           }
         ],
@@ -409,67 +433,67 @@
           {
             "level": 2,
             "text": "Sulfur dioxide becomes a stratospheric aerosol",
-            "position": 6011,
+            "position": 6007,
             "id": null
           },
           {
             "level": 3,
             "text": "The chemistry of the veil",
-            "position": 6067,
+            "position": 6063,
             "id": null
           },
           {
             "level": 3,
             "text": "Size, lifetime and poleward spread",
-            "position": 9296,
+            "position": 9292,
             "id": null
           },
           {
             "level": 2,
             "text": "How a thin haze cools a whole planet",
-            "position": 11663,
+            "position": 11659,
             "id": null
           },
           {
             "level": 3,
             "text": "Radiative forcing, not shade",
-            "position": 11709,
+            "position": 11705,
             "id": null
           },
           {
             "level": 3,
             "text": "Why the cooling is uneven",
-            "position": 14716,
+            "position": 14708,
             "id": null
           },
           {
             "level": 2,
             "text": "Why 1816 was colder than 1815",
-            "position": 16170,
+            "position": 16162,
             "id": null
           },
           {
             "level": 2,
             "text": "Where the estimates come from, and why models disagree",
-            "position": 20307,
+            "position": 20299,
             "id": null
           },
           {
             "level": 2,
             "text": "Tambora as a natural experiment for aerosol forcing",
-            "position": 24822,
+            "position": 24806,
             "id": null
           },
           {
             "level": 2,
             "text": "From Tambora to the observational era",
-            "position": 28621,
+            "position": 28601,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 35931,
+            "position": 35903,
             "id": null
           }
         ],
@@ -514,37 +538,37 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 2933,
+            "position": 2887,
             "id": null
           },
           {
             "level": 2,
             "text": "From anecdote to radiative forcing",
-            "position": 6995,
+            "position": 6949,
             "id": null
           },
           {
             "level": 2,
             "text": "Ice cores, tree rings and the dating revolution",
-            "position": 11839,
+            "position": 11793,
             "id": null
           },
           {
             "level": 2,
             "text": "Models, ensembles and the Tambora benchmark",
-            "position": 16974,
+            "position": 16928,
             "id": null
           },
           {
             "level": 2,
             "text": "Why Tambora matters beyond the past",
-            "position": 20540,
+            "position": 20494,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 27184,
+            "position": 27138,
             "id": null
           }
         ],
@@ -700,73 +724,73 @@
           {
             "level": 2,
             "text": "Continue through the archive",
-            "position": 3650,
+            "position": 3638,
             "id": null
           },
           {
             "level": 3,
             "text": "More from this archive",
-            "position": 3805,
+            "position": 3793,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 1: ice cores fix the date and the sulfur dose",
-            "position": 10247,
+            "position": 10211,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 2: tree rings and written records establish the anomaly",
-            "position": 14769,
+            "position": 14725,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 3: models turn sulfur into radiative forcing and cooling",
-            "position": 18087,
+            "position": 18035,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 4: compare simulations with reconstructions to test attribution",
-            "position": 23284,
+            "position": 23208,
             "id": null
           },
           {
             "level": 2,
             "text": "Decision guide: which evidence can settle which question",
-            "position": 26794,
+            "position": 26710,
             "id": null
           },
           {
             "level": 2,
             "text": "Pitfalls when reading Tambora reconstructions",
-            "position": 34593,
+            "position": 34481,
             "id": null
           },
           {
             "level": 2,
             "text": "Edge cases: the 1810s were not a clean experiment",
-            "position": 38930,
+            "position": 38802,
             "id": null
           },
           {
             "level": 2,
             "text": "Background: why Tambora became the benchmark",
-            "position": 42969,
+            "position": 42833,
             "id": null
           },
           {
             "level": 2,
             "text": "Where the reconstruction stands now",
-            "position": 45185,
+            "position": 45041,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 51144,
+            "position": 50996,
             "id": null
           }
         ],
@@ -829,43 +853,43 @@
           {
             "level": 2,
             "text": "Step 3: the Hungerjahr in Switzerland and Germany",
-            "position": 12151,
+            "position": 12147,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 4: migration as survival, not adventure",
-            "position": 14725,
+            "position": 14721,
             "id": null
           },
           {
             "level": 2,
             "text": "Step 5: disease follows scarcity and movement",
-            "position": 19367,
+            "position": 19355,
             "id": null
           },
           {
             "level": 2,
             "text": "The hunger cascade at a glance",
-            "position": 23141,
+            "position": 23129,
             "id": null
           },
           {
             "level": 2,
             "text": "Pitfalls: where the 1816 story is commonly overstated",
-            "position": 26499,
+            "position": 26483,
             "id": null
           },
           {
             "level": 2,
             "text": "Hunger, relief and the historical record",
-            "position": 34071,
+            "position": 34039,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 40833,
+            "position": 40801,
             "id": null
           }
         ],
@@ -910,25 +934,25 @@
           {
             "level": 2,
             "text": "Introduction",
-            "position": 3003,
+            "position": 3007,
             "id": null
           },
           {
             "level": 2,
             "text": "A cold, wet European summer",
-            "position": 6671,
+            "position": 6675,
             "id": null
           },
           {
             "level": 2,
             "text": "Frost and snow in North America",
-            "position": 11555,
+            "position": 11559,
             "id": null
           },
           {
             "level": 2,
             "text": "Asia, the monsoon and the limits of the record",
-            "position": 15695,
+            "position": 15699,
             "id": null
           },
           {
@@ -952,7 +976,7 @@
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 35600,
+            "position": 35596,
             "id": null
           }
         ],
